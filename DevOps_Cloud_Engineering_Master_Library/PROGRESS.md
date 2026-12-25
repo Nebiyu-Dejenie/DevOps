@@ -5,8 +5,8 @@
 | # | Content | Documents | Status |
 |---|---|---|---|
 | **1** | Foundations, in the order you requested: competency matrix, server lifecycle, Linux, SSH, networking, database and storage | 00, 16, 17, 18, 29, 30, 31–33, 39, 40–42 (foundation), 44 (foundation) | **Done** |
-| 2 | Mobile money: products, transaction architecture, reconciliation, troubleshooting runbooks | 19, 20, 23, 24 | Next |
-| 3 | Mobile apps, data analysis, business analytics | 21, 22, 25 | Planned |
+| 2 | Mobile money: products, transaction architecture, reconciliation, troubleshooting runbooks | 19, 20, 23, 24 | **Done** |
+| 3 | Mobile apps, data analysis, business analytics | 21, 22, 25 | Next |
 | 4 | Operating systems and platforms | 34–38, 43, 45, 49 | Planned |
 | 5 | Automation, CI/CD, application deployment | 02, 03, 46, 47 | Planned |
 | 6 | Containers, monitoring, logging | 05, 06, 48 | Planned |
@@ -25,6 +25,8 @@ The status of each document is in the workbook, sheet *Coverage*.
 | SSH lab | OpenSSH 9.6, Ubuntu 24.04 | Pass |
 | Network lab with VLAN tags | Ubuntu 24.04 VM, kernel 6.8 | Pass |
 | LVM, RAID, service, incident simulator, server health check | Ubuntu 24.04 VM, kernel 6.8 | Pass |
+| Demo wallet API (10 tests, 30 crossing transfers), partner timeout, signed callback | Python 3.12, PostgreSQL 16 | Pass. A real deadlock was found and corrected (Document 20, 5.5) |
+| Runbook queries R1–R10, reconciliation tool | PostgreSQL 16, Python 3.12 | Pass, 35 planted exceptions, bridge closes to zero |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
 **Not tested:** any other distribution (including openEuler and the RHEL family), ARM64, Proxmox itself, Huawei hardware, iBMC, VRP switches, Windows and Oracle. Commands for these are marked in the documents.

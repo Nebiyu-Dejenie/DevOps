@@ -217,6 +217,28 @@ A strong answer: *"Technically we can start it. Two of nine tests are open, both
 
 It contains the facts, the risk in business words, a recommendation, an alternative and a clear owner of the decision. It is neither "no" nor "yes, somehow".
 
+# 14A. Inside: why the processes work
+
+![How the ITIL practices feed each other](../assets/in_itil.svg)
+
+**The loop.** An incident practice alone makes you a good fire brigade. Only the way *problem → change → knowledge* makes the number of fires smaller.
+
+**The arithmetic of tickets (Little's law).** Open tickets = new tickets per day × days until one is closed. Example: 20 per day × 3 days = 60 open. You can make this number smaller only by fewer new tickets (repair causes) or shorter time (fewer hand-overs). More pressure on people changes neither of them.
+
+**Where does the time of an incident go?** Divide it: *began → noticed → right person → cause known → repaired → confirmed*. In many teams the biggest parts are "noticed" and "right person", not the repair. Measure your last ten incidents with these five parts before you buy a tool.
+
+**Why small changes are safer.** One change with ten parts has ten suspects when it fails, and going back removes nine good parts. Ten changes with one part each have one suspect.
+
+**Why blame costs money.** If a mistake is punished, the next one is hidden, and you lose the first 30 minutes of the timeline. Ask *"What made this step look right at that moment?"*.
+
+> **Memory sentence.** *Restore, learn, change, remember.*
+
+**Expert questions**
+
+1. *MTTR (mean time to repair) became better, the customers are still angry. Why?* A mean hides one very long outage, and MTTR often begins at the alarm, not at the fault. Show the longest incident and the lost transactions.
+2. *Your change board rejects nothing. Is that good?* It is probably only a delay. Make small, repeated, tested changes *standard* (approved in advance) and use the time for the risky ones.
+3. *Two managers want two different priorities. What do you do?* I show effect and urgency in one table, propose one order, and ask for **one** decision with a name and a time.
+
 # 15. Revise and prove it
 
 > **Memory sentence.** *Incident: put out the fire. Problem: find the matches. Change: move furniture with a plan.*

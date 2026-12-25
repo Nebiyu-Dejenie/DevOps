@@ -201,6 +201,33 @@ Write the result as five sentences: *This is a … with … CPUs and … memory.
 
 **Continue** with `labs/incident_simulator.sh`: it breaks a small lab service, and you find the cause.
 
+# 8A. Inside: what the kernel does for one request
+
+![One request inside a Linux server](../assets/in_request.svg)
+
+**One sentence:** a program can calculate alone, but for everything else (network, disk, time, other programs) it must ask the kernel with a **system call**.
+
+**1. The connection.** The kernel does the TCP handshake **alone**, before your program knows anything. The finished connection waits in the **accept queue**. If the program is too slow, this queue becomes full. Then the port is "open", but new customers wait.
+
+```bash
+ss -ltn        # for LISTEN: Recv-Q = waiting now, Send-Q = size of the queue
+nstat -az TcpExtListenOverflows    # rises? connections were thrown away
+```
+
+**2. The write.** `write()` only copies into memory (**page cache**). The program continues, the disk gets the data some seconds later. Only `fsync()` waits for the disk. A database calls it at each `COMMIT`. That is why slow disks make payments slow, but not web pages.
+
+**3. The waiting.** A process that waits for a disk is in **state D**. It uses no CPU, but it counts for the *load*. So a load of 40 with an idle CPU means: storage or NFS.
+
+**4. The free memory.** The kernel uses all free memory as page cache and gives it back in a moment. So read *available*, never *free*.
+
+> **Memory sentence.** *Queue, cache, wait: most "strange" slowness is one of these three.*
+
+**Expert questions**
+
+1. *The port check is green, but customers get timeouts. How?* The kernel answers the handshake although the program hangs. A port check proves only the kernel. Check a real page.
+2. *The program said "saved", then the power failed, and the file is empty. Why?* It was only in the page cache. The program needs `fsync()` on the file, and on the directory if the file is new.
+3. *Why does a server feel slow after a restart?* The page cache is empty, so everything comes from the disk. Warm it up before you give it customers.
+
 # 9. Test: may you go on?
 
 Answer aloud, then open the answers.

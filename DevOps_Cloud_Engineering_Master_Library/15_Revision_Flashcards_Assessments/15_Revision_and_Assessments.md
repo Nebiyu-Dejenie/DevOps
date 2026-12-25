@@ -1,6 +1,6 @@
 ---
 title: "Revision Flashcards and Assessments"
-subtitle: "237 cards, 34 weekly tests, 8 monthly projects, and how to remember"
+subtitle: "317 cards, 34 weekly tests, 8 monthly projects, and how to remember"
 ---
 
 # How to use this document
@@ -31,6 +31,7 @@ Learning has two enemies: **forgetting** and **self-deception**. Cards work agai
 |---|---|---|
 | `flashcards_phase1.csv` | 47 | Linux, network, storage, SQL, DBA |
 | `flashcards_phase2.csv` | 70 | Payments, apps, data, automation, containers, monitoring, security, recovery, cloud, servers |
+| `flashcards_expert.csv` | 80 | What experts ask: mechanisms, first steps, traps |
 | `flashcards_glossary.csv` | 120 | The terms of Document 14 |
 
 **Write your own cards.** A card from your own mistake is worth ten of mine. Rules: one question, one answer; short; ask for the *reason* or for the *first step*; never a list of seven things.

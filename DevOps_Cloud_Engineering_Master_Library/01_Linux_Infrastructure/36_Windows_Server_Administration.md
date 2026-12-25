@@ -266,6 +266,33 @@ Never turn the firewall off "for a test". Create one precise rule. Document 45 h
 - **Integration with Linux:** SSSD or `realm join` connects Linux to AD, so that one leaving employee is blocked everywhere at once.
 - **Cost:** count the cores before you add a host to the cluster.
 
+# 12A. Inside: how a Windows login really works
+
+![Kerberos: tickets and not passwords](../assets/in_kerberos.svg)
+
+**Analogy.** You show your passport once in the morning and get a day ticket. For each ride you show the day ticket and get a ride ticket. The driver never sees your passport.
+
+This is **Kerberos**. It explains nearly all strange login problems:
+
+| What you see | Mechanism | Proof |
+|---|---|---|
+| Nobody can log in, "clock skew" | Tickets have a time. More than 5 minutes difference is refused (default) | `w32tm /query /status` |
+| You were added to a group, still *access denied* | The groups are in the ticket. The old ticket is still valid | Log off and on, or `klist purge` |
+| By name it works, by IP address not | Tickets are for **names** (SPN, service principal name). By address Windows falls back to the older NTLM, which is often forbidden | `klist`, `setspn -L ACCOUNT` |
+| One computer: *trust relationship failed* | The computer has its own password in the domain. After an old snapshot it does not fit any more | `Test-ComputerSecureChannel` |
+
+**The order of group policies:** local → site → domain → organisational unit. The **last** one wins, except when one is *enforced*. Do not guess: `gpresult /h report.html` shows which policy won.
+
+**Why DNS is everything.** A computer finds its domain controller by DNS records (`_ldap._tcp.dc._msdcs.DOMAIN`). A server with the DNS of the internet provider cannot find its domain. In a Windows network with "strange" faults, test DNS first, then the time.
+
+> **Memory sentence.** *Name, time, ticket.*
+
+**Expert questions**
+
+1. *Why should you not restore a domain controller from an old snapshot?* The other controllers already know newer changes. Modern systems detect this, older ones become silently different. Restore by the documented way, or build a new one and let it copy the data.
+2. *What is dangerous about a service account with a service name (SPN) and a weak password?* Every user can get a ticket for it and try passwords offline. Use *group managed service accounts*.
+3. *Only one office has slow logins. Why?* It uses a controller far away. Check *Sites and Services*: is the network of this office assigned to a site?
+
 # 13. Revise and prove it
 
 **Memory: A-G-DL-P** for permissions, **L-S-D-OU** for policies, "**DNS first**" for each Active Directory problem.

@@ -354,6 +354,33 @@ The gain is only 40%, because the password check of each new client connection s
 
 Each step costs more and is harder to undo than the one before. Many teams start with step 9, because it needs no thinking.
 
+# B9. Inside: how the database chooses
+
+![From the SQL text to the pages](../assets/in_planner.svg)
+
+**The planner is a calculator.** It does not try the ways. It **estimates** rows with statistics (`ANALYZE`), multiplies with costs, and takes the cheapest number. So a bad plan is mostly a bad *estimate*.
+
+**Look for the first wrong estimate.** In `EXPLAIN (ANALYZE, BUFFERS)` compare *estimated rows* with *actual rows*, from the inside to the outside. A factor above 10 is your suspect. Everything above it is only a consequence.
+
+| Why is the estimate wrong? | Repair |
+|---|---|
+| Statistics are old after a big import | `ANALYZE table` |
+| Two columns depend on each other (city and region) | `CREATE STATISTICS ... (dependencies)` |
+| A function around the column | Expression index, or change the condition |
+| A very uneven value (`status = 'PENDING'` is 0.1 %) | Partial index |
+
+**Why is the index not used?** Because reading 30 % of a table by index means jumping. Reading everything in order is cheaper. For a small table it is the same. That is correct, not a fault.
+
+**Why does the table grow without new rows?** Each `UPDATE` writes a new row version and leaves the old one (MVCC, multi-version concurrency control). `VACUUM` makes the place usable again. One transaction that is open for hours stops this cleaning **in the whole database**.
+
+> **Memory sentence.** *Wrong estimate, wrong plan. Find the first lie.*
+
+**Expert questions**
+
+1. *The same query is fast in `psql` and slow in the application. Why?* Other parameters, a generic plan of a prepared statement, another `search_path` or settings, or it waits for a lock. Use `auto_explain` or `pg_stat_statements`, do not guess.
+2. *Is a new index free?* No. It slows down each insert, needs space and memory, and can prevent HOT updates (updates without index work). Delete unused indexes (`idx_scan = 0` over a full month).
+3. *Is a report correct because the query has no error?* No. Compare with a second way: ledger against transactions, and yesterday's closed total against today's calculation of yesterday.
+
 # Revise and prove it
 
 **Memory: V-C-T-S-R for analysis** *(Validate, Clean, Transform, Show, Recommend)*, and "**Replica ≠ backup, cache ≠ truth, average ≠ customer**".

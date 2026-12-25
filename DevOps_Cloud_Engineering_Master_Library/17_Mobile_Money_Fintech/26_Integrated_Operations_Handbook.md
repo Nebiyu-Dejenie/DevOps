@@ -181,6 +181,38 @@ Model, version and compatibility always come from the official support page for 
 3. **Reduce unknowns.** Each question in chapter 5 or 8 that you confirm makes the next night shorter.
 4. **Write for the person at 03:00.** That is often you.
 
+# 9A. Inside: where is the truth when something breaks?
+
+![The same crash at different moments](../assets/in_crash.svg)
+
+A server can stop at **any** line of the program. The moment decides what is true. This table is the bridge between both professions: the system person sees "restart at 14:02", the payment person must know what that means for the money.
+
+| The break is | What is true | What saves you |
+|---|---|---|
+| Before the first `COMMIT` | Nothing happened. The database takes all back | Transaction (all or nothing) |
+| After `COMMIT`, before the answer | **Paid**, the customer thinks "failed" and tries again | Idempotency key: the second call returns the first result |
+| After the call to the partner, before its answer | **Unknown.** Neither success nor failure | Status PENDING, status query, never a blind repetition |
+| Partner has answered, our end is not saved | The partner has the money moved, we still say PENDING | Callback again, job that asks, daily reconciliation |
+| The callback comes twice | One payment | Unique reference: the second one is ignored |
+
+**So after each restart of a payment server** you do not only look at green lights. You count: PENDING rows of the minutes around the restart, and compare them with the partner.
+
+```sql
+-- read-only: the minutes around a restart
+select status, count(*), sum(amount) from transactions
+where created_at between timestamptz '2026-12-25 14:00+00' and timestamptz '2026-12-25 14:05+00' group by status;
+```
+
+**Why not one transaction over both companies?** Because then our database would hold locks until the partner answers. If the partner is slow, all our customers wait. So the world uses *local transaction + reliable message + reconciliation*.
+
+> **Memory sentence.** *Green servers do not prove correct money. Count after each restart.*
+
+**Expert questions**
+
+1. *Can we have "exactly once"?* Not over a network. We have "at least once" plus "the second time does nothing". The effect is the same.
+2. *May I restart the worker while 300 payments are PENDING?* Yes, if it can stop cleanly (it finishes the current one), the queue is on disk, and it uses the same reference again. Test this in the lab, do not believe it.
+3. *Which one number shows both worlds?* The age of the oldest PENDING payment. It rises for a broken partner, a full queue, a dead worker and a lock.
+
 # 10. Revise and prove it
 
 **Memory sentence:** *Payment – system – payment.*

@@ -170,6 +170,34 @@ grep '^\[' /etc/yum.repos.d/*.repo  # names of the repositories
 
 **Senior decision.** openEuler makes sense for Kunpeng hardware, if the regulator or strategy prefers it, or if Huawei supports the solution on it. It is not a goal by itself. Ask: *who answers the telephone at 03:00?*
 
+# 10A. Inside: what is different on a big ARM server
+
+![NUMA: near and far memory](../assets/in_numa.svg)
+
+Most work is the same as on every Linux system. Four things are different and explain most surprises. **[VERIFY]** each number with the manual of your real server.
+
+**1. Many cores, several memory groups (NUMA, non-uniform memory access).** Memory has a near and a far side. A database that runs on group 0 and has its memory on group 1 is slower without any error message.
+
+```bash
+lscpu | grep -i numa ; numactl -H       # how many groups, which CPUs, how "far"
+numastat -p PID                         # is the memory of a process near or far?
+cat /sys/class/net/eth0/device/numa_node    # to which group is the network card connected?
+```
+
+**2. Page size.** Memory is given in pages. x86-64 uses 4 KiB. An ARM64 kernel can be built for 4 KiB **or 64 KiB**. Some programs were built for only one of them and end with *"Unsupported system page size"*. Look **before** a migration: `getconf PAGESIZE`.
+
+**3. Different instructions.** A binary for x86-64 answers *"cannot execute binary file: Exec format error"*. Containers are the same: the image must contain `linux/arm64`. Java, Python and shell move easily, but look for hidden native parts: `find . -name '*.so' -exec file {} +`.
+
+**4. Weaker memory order.** An ARM processor may show writes to other cores in another order than x86-64. Correct programs use locks and do not notice it. A program with a hidden mistake runs for years on x86-64 and fails rarely on ARM. So a migration needs a **load test for days**, not only a function test.
+
+> **Memory sentence.** *Near, page, binary, order.*
+
+**Expert questions**
+
+1. *The new server has 128 cores, but the program is not faster than on 32. Why?* One lock, or memory far away, or the program is limited by the disk. Measure one group with `numactl --cpunodebind=0 --membind=0` and compare.
+2. *Is a container image from the internet ready for this server?* `docker manifest inspect NAME` shows the architectures. Build your own for both with `docker buildx`.
+3. *Who supports you?* EulerOS is a commercial product, openEuler a community project, and several companies sell distributions that are based on it. Write into the service document **which one** you have, and until which date it gets repairs. **[CONFIRM]**
+
 # 11. Revise and prove it
 
 **Memory: "Open recipe, closed kitchen."** openEuler = public recipe. EulerOS = Huawei's kitchen. First question always: **A-V-S** = Architecture, Version, Support.

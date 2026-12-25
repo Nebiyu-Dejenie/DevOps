@@ -323,6 +323,10 @@ ansible-playbook site.yml --check --diff --limit one-server
 
 ☐ For ten error messages I can say the meaning and the first step without looking
 
+# Find by error message
+
+`quick_find.csv` holds 104 situations: *what you see → what it means → first command → document*. Three ways to use it: the page **Find** in the Daily engineer app (key `/`), `ops.py find WORDS` in the terminal, or a filter in Excel. Lines of the type *changes something* need an approved change in production. Add a line each time you solve something new: after one year this is your most valuable file.
+
 # References
 
 - IANA list of ports: https://www.iana.org/assignments/service-names-port-numbers/

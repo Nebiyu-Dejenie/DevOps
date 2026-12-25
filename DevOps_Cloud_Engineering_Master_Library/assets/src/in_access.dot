@@ -1,0 +1,19 @@
+digraph g { rankdir=TB; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.28,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10];
+ n [label="Packet",fillcolor="white"];
+ f [label="Firewall",fillcolor="#E8F0FA"];
+ s [label="SSH: key?",fillcolor="#E8F0FA"];
+ p [label="PAM: account,\ntime, limits",fillcolor="#E8F0FA"];
+ d [label="Owner and mode",fillcolor="#FFE8C2"];
+ m [label="SELinux or\nAppArmor",fillcolor="#FFE8C2"];
+ a [label="File",fillcolor="#DDF0DD"];
+ l [label="Audit log",fillcolor="#F9DDDD"];
+ n->f;
+ f->s;
+ s->p;
+ p->d;
+ d->m;
+ m->a;
+ s->l;
+ p->l;
+ m->l;
+}

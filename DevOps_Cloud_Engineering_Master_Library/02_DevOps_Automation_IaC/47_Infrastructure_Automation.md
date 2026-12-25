@@ -206,6 +206,36 @@ A cron job deletes files older than 30 days in `/data/exports`. One night the mo
 - Automate the **diagnosis** first, the **repair** later. Automatic repair needs a limit: at most one restart per hour, then a human.
 - Delete old automation. Nobody dares to touch a script without an owner, and it holds rights for ever.
 
+# 11A. Inside: what all good automation has in common
+
+![The loop of automation](../assets/in_loop.svg)
+
+Terraform, Ansible, Kubernetes and a good Bash script do the same thing: **read, compare, change the difference, prove**. When you know this loop, each new tool is only new words.
+
+| Tool | Wish | Real state | When does it look? |
+|---|---|---|---|
+| Terraform | `.tf` files | API + state file | When you start it |
+| Ansible | Playbook | Asked by each module | When you start it |
+| Kubernetes | Object in etcd | Reported by the nodes | Always |
+| Flux, Argo CD | Git | Cluster | Every few minutes |
+
+**Six hard problems, and the usual answer**
+
+1. **It stops in the middle.** Write to a new file, then `mv` (rename in the same filesystem is one step). A reader sees the old or the new file, never a half one.
+2. **It runs twice at the same time.** `flock -n /run/lock/job.lock command`.
+3. **It must be repeated.** Wait longer each time, with a random part: 1, 2, 4, 8 seconds ± chance. Without chance, 500 servers come back in the same second and break the service again.
+4. **It fails silently.** Alarm on *missing success*: the job writes the time of its last success, the monitoring checks the age.
+5. **`set -e` does not see everything.** It is ignored in `if`, `&&`, `||`, and in `local x=$(command)`. Write `local x; x=$(command)`.
+6. **It is right for one and wrong for a thousand.** First one server, then 5 %, then all. Stop automatically when more than a few fail.
+
+> **Memory sentence.** *Read, compare, change, prove, write.*
+
+**Expert questions**
+
+1. *When is a script worse than doing it by hand?* When nobody else understands it, when it has all rights and no limit, or when it takes longer to maintain than the work itself.
+2. *Terraform wants to change something that nobody touched in Git. What happened?* Drift (somebody changed it by hand), a new default of the provider, or a value that the cloud itself changes (then `ignore_changes`). Look first, then decide who is right.
+3. *How do you test automation that you cannot try in production?* The same code in a throw-away copy, a dry run in production with a second reader, then one canary.
+
 # 12. Revise and prove it
 
 **Memory: L-P-D** (*look, propose, do*). "**Silence is not success.**"

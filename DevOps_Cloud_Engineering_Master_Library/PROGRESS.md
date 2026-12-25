@@ -61,9 +61,17 @@ The status of each document is in the workbook, sheet *Coverage*.
 | MySQL replication with GTID, backup, removal of one mistake | MySQL 8.4 containers | Pass |
 | NFS, SMB, iSCSI with two paths, one cut during a write | Ubuntu 24.04 VM | Pass |
 | Normal forms, solutions of the SQL test (Document 27) | PostgreSQL 16 | Pass |
+| Daily tool `ops.py`, all commands, refused writes, faults found (`10/ops_tool`) | Python 3.12, Ubuntu 24.04 VM, PostgreSQL 16 | Pass. It found a real fault: DNS server dead after a restart. Repaired in `server_role.sh` |
+| Shell kit (`10/ops_tool/shell_kit.sh`) | Bash 5.2 | Pass |
+| 14 break-and-repair drills (`11/labs/drill.sh`): broken, noticed, repaired | Ubuntu 24.04 VM | Pass, all 14 |
+| Three expert experiments (`11/labs/expert_lab.sh`) | Python, Docker, PostgreSQL 16 | Pass |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
 **Not tested:** Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.
+
+## Depth check
+
+Each document was checked for picture, mechanism, analogy, expert questions and practice. 14 documents had no picture and did not explain *how it works inside*. They now have a chapter "Inside" (01, 09, 21, 22, 25, 26, 34, 35, 36, 37, 45, 47, 48, 49). These chapters explain, they are not test reports: commands in them for AIX, Solaris, Windows, ARM64 and Huawei hardware were **not** run here. New: Document 51, 80 expert cards, 104 lines for *Find*, 12 more plan days in the app.
 
 ## Final gap check
 

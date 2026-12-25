@@ -261,6 +261,20 @@ V.proof = () => {
   $("#rsb").onclick = () => { try { const x = JSON.parse($("#rs").value); if (x.app !== "daily-engineer" || !isObj(x.data)) throw 0; for (const n in x.data) if (/^(meta|cards|own|skills|d-\d{4}-\d\d-\d\d)$/.test(n) && isObj(x.data[n])) { S[n] = merge(get(n), x.data[n]); save(n); } render(); say("Backup restored"); } catch { say("This text is not a backup of this page"); } };
 };
 
+let found = "";
+V.find = () => {
+  main.innerHTML = `<h1>What do you see?</h1><p class="soft">Type an error message or one word: <i>502</i>, <i>disk</i>, <i>refused</i>, <i>pending</i>. You get the meaning and the first command. Commands marked in pink change something: in production they need an approved change.</p>
+  <label><span>Error or word</span><input id="find" type="search" autocomplete="off" value="${esc(found)}"></label><div class="row" id="areas" role="group" aria-label="Area">${[...new Set(FIND.map(f => f[0]))].map(a => `<button data-area="${esc(a)}">${esc(a)}</button>`).join("")}</div><p id="count" class="soft" role="status"></p><div id="hits"></div>`;
+  const show = () => {
+    const w = found.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [], r = FIND.map(f => { const a = (f[0] + " " + f[1]).toLowerCase(), b = f.join(" ").toLowerCase(); return [w.reduce((n, x) => n + (a.includes(x) ? 3 : b.includes(x) ? 1 : 0), 0), f]; }).filter(x => x[0]).sort((a, b) => b[0] - a[0]).slice(0, 15).map(x => x[1]);
+    for (const b of main.querySelectorAll("[data-area]")) b.setAttribute("aria-pressed", b.dataset.area === found);
+    $("#count").textContent = !w.length ? `${FIND.length} situations are stored` : r.length ? `${r.length}${r.length === 15 ? " best" : ""} result${r.length > 1 ? "s" : ""}` : "Nothing found. Try one word of the message. When you have solved it, write your own card on the Cards page.";
+    $("#hits").innerHTML = r.map((f, i) => `<section><h2>${esc(f[1])}</h2><p>${esc(f[2])}</p><pre>${esc(f[3])}</pre>${f[5] === "reads only" ? "" : `<p class="warn">This changes something. In production only with an approved change.</p>`}<div class="row"><button data-copy="${i}">Copy the command</button><button data-card="${i}">Save as a card</button><small>${esc(f[0])}, Document ${esc(f[4])}</small></div></section>`).join("");
+    on("[data-copy]", b => copy(r[b.dataset.copy][3])); on("[data-card]", b => { const f = r[b.dataset.card]; addCard(f[1] + ": meaning and first command?", f[2] + ". " + f[3], f[0]); b.disabled = true; b.textContent = "Saved"; });
+  };
+  $("#find").oninput = e => { found = e.target.value; show(); }; on("[data-area]", b => { found = found === b.dataset.area ? "" : b.dataset.area; $("#find").value = found; show(); }); show();
+};
+
 function on(sel, f) { if (f) for (const b of main.querySelectorAll(sel)) b.onclick = () => f(b); }
 const view = () => V[location.hash.slice(1)] ? location.hash.slice(1) : "today";
 function render() {
@@ -273,6 +287,7 @@ function softRender() { // never rebuild while the person types, or while an ans
 }
 addEventListener("hashchange", () => { open = false; render(); scrollTo(0, 0); });
 addEventListener("keydown", e => {
+  if (e.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) { e.preventDefault(); if (view() === "find") $("#find").focus(); else { addEventListener("hashchange", () => $("#find")?.focus(), { once: true }); location.hash = "find"; } return; }
   if (view() !== "cards" || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
   if (e.key === " " && $("#turn") && e.target.tagName !== "BUTTON") { e.preventDefault(); $("#turn").click(); }
   else if (open && /^[1-4]$/.test(e.key)) main.querySelector(`[data-g="${e.key - 1}"]`)?.click();

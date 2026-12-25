@@ -731,6 +731,15 @@ git log --since=yesterday --oneline -- terraform/
 
 **9. Questions for the root cause analysis.** Which dependency was a surprise? What could work without this service? Contract credit requested?
 
+# Break and repair: 14 drills
+
+`labs/drill.sh` breaks **one** thing on the lab server of Document 50 and shows you only the ticket of the customer. You repair it with these runbooks, and the script grades you. Faults: website, firewall, forbidden, certificate, secret, memory, balancer, lock, connections, dns, deleted, backup, login, monitoring. All 14 were tested (broken, noticed, repaired). How to train with it: Document 51, chapter 6.
+
+Two lessons from building it:
+
+- **Two faults at once are normal.** In the backup drill the timer is off *and* the script cannot be executed. After each repair test the whole way, not only the part that you repaired.
+- **`set -o pipefail` and `grep -q` do not like each other.** `grep -q` stops at the first match, the program before it gets a broken pipe, and a correct result is reported as a failure. My firewall check was wrong because of this, not the firewall.
+
 # Practice
 
 Work in pairs. One person reads a situation and answers questions as "the system". The other one leads the incident aloud.

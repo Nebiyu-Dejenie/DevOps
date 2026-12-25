@@ -101,6 +101,38 @@ All read-only, in this order:
 
 **Senior advice:** do not migrate system *and* application version *and* database version in one night. One variable at a time, or a parallel run with comparison of the results.
 
+# 7A. Inside: two ideas that are different
+
+![AIX with ODM, Solaris with zones and ZFS](../assets/in_unix.svg)
+
+**AIX: the configuration is in a database, not in files.** It is called ODM (Object Data Manager). A Linux person edits a file, sees no effect, and does not understand why. In AIX you change the **object**:
+
+```bash
+# illustrative, AIX
+lsattr -El en0                    # attributes of the network interface
+chdev -l en0 -a mtu=9000 -P       # -P = only in the ODM, active after the next start
+```
+
+So there are **two** states: active now, and stored for the next start. The classic fault: somebody changed only one of them, and months later a restart brings the surprise. Compare both after each change.
+
+**Solaris: a file system that never overwrites.** ZFS writes new data to a free place and then changes the pointer (*copy on write*). Three results:
+
+1. After a power cut the old or the new state is there, never a half one.
+2. A snapshot costs nothing at first: it only keeps the old pointers. But deleted files **stay** in it. *"I deleted 200 GB and nothing became free"* means: look at `zfs list -t snapshot`.
+3. Each block has a checksum. ZFS notices silent damage and repairs it from the mirror (`zpool scrub`, `zpool status -v`).
+
+ZFS becomes slow when the pool is more than about 80–90 % full, because it finds no large free places.
+
+**Solaris services are a graph (SMF).** A service in *maintenance* waits for you: `svcs -xv` shows the reason and the log, `svcadm clear NAME` starts it again after the repair.
+
+> **Memory sentence.** *AIX: ask the database. Solaris: ask the snapshot.*
+
+**Expert questions**
+
+1. *A UNIX server ran for 1,100 days. Is that good?* It is a risk. Nobody knows if it starts again. Plan a restart with a backup, a list of services and the vendor's telephone number ready.
+2. *What is the most frequent mistake in a move to Linux?* The byte order. POWER with AIX and SPARC are big-endian, x86-64 is little-endian. Binary data files cannot be copied. Export and import, then compare sums.
+3. *You have no experience with this system and it is broken. First step?* Only read: `errpt | head` (AIX) or `svcs -xv; fmadm faulty` (Solaris). Save the output, call the vendor, change nothing.
+
 # 8. Revise and prove it
 
 **Memory: "Name, Errors, Disk, Processes, Cluster"** for the first five minutes. **"errpt, svcs, journalctl"** = AIX, Solaris, Linux.

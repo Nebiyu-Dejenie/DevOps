@@ -196,6 +196,38 @@ Together the agents received about 612,000 more cash than they paid out. So thei
 - **Unit economics:** fee − agent commission − SMS − partner cost − infrastructure cost per transaction. A growing product with a negative unit result loses faster.
 - **Guard the metric.** If agents are paid per deposit, they will split deposits. *When a measure becomes a target, it stops being a good measure* (Goodhart's law).
 
+# 10A. Inside: take a number apart
+
+![The tree of the revenue](../assets/in_metric.svg)
+
+**One sentence:** a business number is a *tree*. When the top moves, one leaf moved first. Find the leaf before you discuss reasons.
+
+Fee income = active customers × payments per customer × average value × fee rate. If income falls by 9 %, calculate the change of each of the four. Mostly one or two explain nearly all.
+
+**The trap of the mixture (Simpson's paradox).** Success rate of two weeks:
+
+| Channel | Week 1 | Week 2 |
+|---|---|---|
+| App | 882 of 900 = 98.0 % | 591 of 600 = 98.5 % |
+| USSD | 80 of 100 = 80.0 % | 328 of 400 = 82.0 % |
+| **All** | **962 of 1,000 = 96.2 %** | **919 of 1,000 = 91.9 %** |
+
+Both channels became **better**, but the total became **worse**, because more people used the weaker channel. The headline "quality falls" would be wrong. The correct question is: *why did customers leave the app?*
+
+**Three rules against wrong conclusions**
+
+1. Always show the number of cases. 100 % of 3 payments says nothing.
+2. Compare the same weekday, the same part of the month, and look for holidays and salary days.
+3. *After* is not *because*. Look for a group that did not get the change, and compare.
+
+> **Memory sentence.** *Split first, explain second.*
+
+**Expert questions**
+
+1. *Payments grow by 20 %, income is flat. Which three reasons do you check?* More free or small payments, a campaign without a fee, and more payments by a channel with a high agent commission.
+2. *Management wants one number for "health". What do you give?* The number of customers who successfully paid this week. It falls for outages, bad service and lost customers.
+3. *How do you say that the campaign did not work?* First the result with a comparison group, then what we learned, then one proposal. No adjectives.
+
 # 11. Revise and prove it
 
 **Memory: A-A-R-R-R** *(Acquisition, Activation, Retention, Referral, Revenue)*.

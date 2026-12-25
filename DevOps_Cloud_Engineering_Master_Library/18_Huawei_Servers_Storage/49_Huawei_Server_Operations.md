@@ -167,6 +167,30 @@ Firmware is a **risky, slow and useful** change. Reasons to do it: a known fault
 - **Lifetime:** after the warranty, risk and price of spare parts rise. Plan the replacement in year 4, not after the failure in year 6.
 - **Power and cooling** are part of the service: Kunpeng and x86 have different performance per watt for different loads. Measure with *your* application.
 
+# 10A. Inside: how a server reports its own faults
+
+![The way of a hardware message](../assets/in_bmc.svg)
+
+This is general server knowledge, valid for all large vendors. Names and limits of your model: **[VERIFY]** in the official manual, **[CONFIRM]** in your company.
+
+**1. A small computer in the computer.** The management controller (Huawei: iBMC) has its own processor, memory and network port. It lives as long as power is connected, also when the server is off. So "iBMC answers" does not mean "the system runs", and the other way round.
+
+**2. Memory repairs itself, until it does not.** ECC memory corrects one wrong bit (*correctable error*). One per month is normal. **Many in one day at the same module** is the announcement of an *uncorrectable* error, and that one stops the server. So plan the exchange when the rate rises.
+
+**3. Why the server is suddenly slow after a battery message.** The RAID controller answers "written" as soon as the data is in its memory, protected by a battery or capacitor (*write-back*). When the protection fails, it waits for the disks (*write-through*). Nothing is lost, but a database can become many times slower. The customer says "the application is slow", the cause is a part for the price of a dinner.
+
+**4. Disks die in groups.** They are from the same production, the same age, and a rebuild reads **all** other disks completely. So the time of a rebuild is the most dangerous time. RAID 6 or RAID 10 for large disks, a hot spare, and a backup before you start.
+
+**5. Two power supplies are not automatically two power lines.** Follow the cables to two different distribution units. Test it with the data centre, not with hope.
+
+> **Memory sentence.** *The controller lives alone. Rising correctable errors talk about tomorrow.*
+
+**Expert questions**
+
+1. *All lights are green, but the database is slow since 03:00. What do you ask the hardware?* Cache mode of the RAID controller, state of its battery, a rebuild or patrol read, CPU speed (power limit after a power supply fault), temperature.
+2. *The server does not start after the exchange of a module. First thought?* The new part: correct position, correct type, correctly seated. Go back to the last known state, do not exchange a second part at the same time.
+3. *Which data do you collect before you call the vendor?* Serial number, model, firmware versions, exact time, event log and diagnostic package, the light codes as a photo, and what was changed in the last days. Remove customer data first.
+
 # 11. Revise and prove it
 
 **Memory: "Read, Impact, Compare, Save, Look up, Decide, Do, Verify"**, and "**two sources before one screw**".

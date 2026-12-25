@@ -27,6 +27,8 @@ The folder `10_Daily_Operations_Handbook/daily_app` contains a small app, **Dail
 
 **Privacy:** write only numbers and general words. No customer data, server names, addresses, passwords or company procedures. When the app is opened as a file, the record stays in that browser. Use *Proof, Copy backup* every week.
 
+> **Faster:** `ops.py morning`, `note` and `report` (Document 51) fill most of this list. Use the paper list where you may not run your own tool.
+
 # 1. Morning opening checks (about 30 minutes)
 
 | # | Check | Why | Command or tool | Healthy | Abnormal → next step | Escalate to |

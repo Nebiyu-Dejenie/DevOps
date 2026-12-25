@@ -2,7 +2,7 @@
 
 A study library for mobile money maintenance, enterprise infrastructure and DevOps. It starts at zero, uses simple English, and asks for **practical evidence** before a skill counts as learned.
 
-> **Status: all 51 documents (00 to 50) are written.** That does not mean that *you* are finished: the library is complete when your workbook contains evidence. [PROGRESS.md](PROGRESS.md) shows what was tested and what was **not** tested.
+> **Status: all documents (00 to 51) are written.** That does not mean that *you* are finished: the library is complete when your workbook contains evidence. [PROGRESS.md](PROGRESS.md) shows what was tested and what was **not** tested.
 
 ## Start here
 
@@ -26,7 +26,7 @@ A study library for mobile money maintenance, enterprise infrastructure and DevO
 
 ## All documents
 
-Each one exists as .md, .docx and .pdf. Documents 16 to 50 are stored in the folder of their subject.
+Each one exists as .md, .docx and .pdf. Documents 16 to 51 are stored in the folder of their subject.
 
 <!-- index -->
 | No. | Document | Read | Folder of the labs |
@@ -42,7 +42,7 @@ Each one exists as .md, .docx and .pdf. Documents 16 to 50 are stored in the fol
 | 08 | [Backup, Disaster Recovery and Business Continuity](08_Backup_DR_BCP/08_Backup_Disaster_Recovery_and_Business_Continuity.md) | [PDF](08_Backup_DR_BCP/08_Backup_Disaster_Recovery_and_Business_Continuity.pdf) | [labs](08_Backup_DR_BCP/labs) |
 | 09 | [Enterprise IT Operations and Leadership](09_IT_Operations_Leadership/09_Enterprise_IT_Operations_and_Leadership.md) | [PDF](09_IT_Operations_Leadership/09_Enterprise_IT_Operations_and_Leadership.pdf) |  |
 | 10 | [Daily DevOps Operations Handbook](10_Daily_Operations_Handbook/10_Daily_DevOps_Operations_Handbook.md) | [PDF](10_Daily_Operations_Handbook/10_Daily_DevOps_Operations_Handbook.pdf) |  |
-| 11 | [Enterprise Runbooks and Troubleshooting](11_Runbooks_Troubleshooting/11_Enterprise_Runbooks_and_Troubleshooting.md) | [PDF](11_Runbooks_Troubleshooting/11_Enterprise_Runbooks_and_Troubleshooting.pdf) |  |
+| 11 | [Enterprise Runbooks and Troubleshooting](11_Runbooks_Troubleshooting/11_Enterprise_Runbooks_and_Troubleshooting.md) | [PDF](11_Runbooks_Troubleshooting/11_Enterprise_Runbooks_and_Troubleshooting.pdf) | [labs](11_Runbooks_Troubleshooting/labs) |
 | 12 | [Practical Projects Portfolio](12_Practical_Projects/12_Practical_Projects_Portfolio.md) | [PDF](12_Practical_Projects/12_Practical_Projects_Portfolio.pdf) | [labs](12_Practical_Projects/labs) |
 | 13 | [Senior Interview Preparation Handbook](13_Interview_Preparation/13_Senior_Interview_Handbook.md) | [PDF](13_Interview_Preparation/13_Senior_Interview_Handbook.pdf) |  |
 | 14 | [Glossary and Quick Reference](14_Glossary_Quick_Reference/14_Glossary_and_Quick_Reference.md) | [PDF](14_Glossary_Quick_Reference/14_Glossary_and_Quick_Reference.pdf) |  |
@@ -78,6 +78,7 @@ Each one exists as .md, .docx and .pdf. Documents 16 to 50 are stored in the fol
 | 48 | [Enterprise Infrastructure Monitoring and Maintenance](06_Observability_Monitoring/48_Infrastructure_Monitoring_and_Maintenance.md) | [PDF](06_Observability_Monitoring/48_Infrastructure_Monitoring_and_Maintenance.pdf) | [labs](06_Observability_Monitoring/labs) |
 | 49 | [Huawei Server Production Operations and Troubleshooting](18_Huawei_Servers_Storage/49_Huawei_Server_Operations.md) | [PDF](18_Huawei_Servers_Storage/49_Huawei_Server_Operations.pdf) | [labs](18_Huawei_Servers_Storage/labs) |
 | 50 | [End-to-End Enterprise Infrastructure Deployment Projects](02_DevOps_Automation_IaC/50_End_to_End_Deployment_Projects.md) | [PDF](02_DevOps_Automation_IaC/50_End_to_End_Deployment_Projects.pdf) | [labs](02_DevOps_Automation_IaC/labs) |
+| 51 | [Daily Cockpit and Expert Path](10_Daily_Operations_Handbook/51_Daily_Cockpit_and_Expert_Path.md) | [PDF](10_Daily_Operations_Handbook/51_Daily_Cockpit_and_Expert_Path.pdf) |  |
 <!-- /index -->
 
 Document 30 is the [competency workbook](00_Master_Roadmap/Competency_Matrix_and_Tracker.xlsx). The flashcards for Anki are CSV files in [folder 15](15_Revision_Flashcards_Assessments).

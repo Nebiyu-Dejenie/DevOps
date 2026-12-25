@@ -106,6 +106,10 @@ At three hours per day, five days a week, plus one weekly test. The durations ar
 
 **Weekly test (Saturday, 90 min):** 10 cards at random, one lab without notes, one planted fault. **Monthly:** one project with acceptance criteria. Below 80%: repeat the topic. That is normal and not a failure.
 
+# From this plan to expert
+
+When the lab server of Document 50 runs, use **Document 51** beside this roadmap: one tool for the working day (`ops.py`), 14 repair drills with points, 16 effects that experts know, and a plan for 90 days. Reading makes you informed. Repairing makes you an expert.
+
 # 9. English for engineers
 
 | Often written | Better | Why |

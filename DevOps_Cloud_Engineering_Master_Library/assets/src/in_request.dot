@@ -1,0 +1,11 @@
+digraph g { rankdir=TB; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.28,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10];
+ c [label="Customer",fillcolor="white"];
+ k [label="Kernel: handshake,\naccept queue",fillcolor="#E8F0FA"];
+ a [label="Program: takes one\nconnection, works",fillcolor="#E8F0FA"];
+ p [label="Page cache\n(memory)",fillcolor="#FFE8C2"];
+ d [label="Disk",fillcolor="#DDF0DD"];
+ c->k [label="1 SYN, 2 SYN-ACK, 3 ACK"];
+ k->a [label="accept()"];
+ a->p [label="write()"];
+ p->d [label="later, or now with fsync()"];
+}

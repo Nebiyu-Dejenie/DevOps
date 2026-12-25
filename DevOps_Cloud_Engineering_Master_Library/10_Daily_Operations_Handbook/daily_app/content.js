@@ -36,6 +36,7 @@ const FI = "17_Mobile_Money_Fintech/19_Mobile_Money_and_Digital_Financial_Servic
   PF = "12_Practical_Projects/12_Practical_Projects_Portfolio",
   IV = "13_Interview_Preparation/13_Senior_Interview_Handbook",
   AS = "13_Interview_Preparation/27_Linux_SQL_DBA_Interview_and_Assessment";
+const CO = "10_Daily_Operations_Handbook/51_Daily_Cockpit_and_Expert_Path";
 const PLAN = [
   // n: topic, f: document, c: chapters, lab: what to do, p: the question that proves it
   { n: "What Linux is", f: LX, c: "Chapter 1", lab: "Create the lab VM in Proxmox. Take a snapshot named clean.", p: "What is the difference between the kernel, the shell and a distribution?" },
@@ -144,6 +145,18 @@ const PLAN = [
   { n: "Technical and incident questions", f: IV, c: "Chapters 1–4", lab: "Answer ten cards aloud, 90 seconds each. Record it.", p: "Which habit is missing in your answers?" },
   { n: "Design and your stories", f: IV, c: "Chapters 5–9", lab: "One 45-minute design. Write two true stories with a number.", p: "Which question would you ask first?" },
   { t: 1, n: "Final examination", f: PF, c: "Document 15, chapter 7", lab: "One day: cards, build, three faults, defence, report.", p: "What will you still practise next month?" },
+  { n: "Your cockpit", f: CO, c: "Part A, chapters 1–4", lab: "Install ops.py in the lab. At least 10 checks. Add the shell kit.", p: "What does the morning check prove, and what not?" },
+  { n: "Repair drills 1", f: CO, c: "Chapter 6", lab: "drill.sh: website, forbidden, certificate. Write a runbook of five lines for each.", p: "Why is chmod 777 never the repair?" },
+  { n: "Repair drills 2", f: CO, c: "Chapter 6", lab: "drill.sh: firewall, login, dns.", p: "Timeout or refused: what is the difference?" },
+  { n: "Repair drills 3", f: CO, c: "Chapter 6", lab: "drill.sh: secret, memory, balancer.", p: "How do two teams change a password without a break?" },
+  { n: "Repair drills 4", f: CO, c: "Chapter 6", lab: "drill.sh: lock, connections, deleted.", p: "How do you find the start of a chain of locks?" },
+  { t: 1, n: "Test: four faults in 40 minutes", f: CO, c: "Chapter 6", lab: "drill.sh start random, four times, only with your own notes.", p: "Which first step cost you the most time?" },
+  { n: "Repair drills 5", f: CO, c: "Chapter 6", lab: "drill.sh: backup, monitoring. Then one random drill.", p: "Why is the alarm on the age of the last success?" },
+  { n: "Queue, throttle, lock", f: CO, c: "Chapter 7", lab: "expert_lab.sh: all three experiments. Explain one to a friend.", p: "Why does the time explode above 80 % load?" },
+  { n: "Effects under load", f: CO, c: "Chapter 8, first six", lab: "Calculate the pool size for 300 calls per second and 20 ms.", p: "Three layers with three tries: how many calls?" },
+  { n: "Effects in clusters", f: CO, c: "Chapter 8, last seven", lab: "Draw what happens to a pod from the stop signal to the end.", p: "Why 3 or 5 nodes, not 4?" },
+  { n: "Your level", f: CO, c: "Chapter 9", lab: "Give yourself a level. Write the proof beside it. Plan the next 90 days.", p: "Which proof is missing for the next level?" },
+  { t: 1, n: "Expert test", f: CO, c: "Chapter 10", lab: "Three random drills aloud, below 5 minutes each. Then the effects of chapter 8, 60 seconds each.", p: "Which class of faults can you remove for ever?" },
 ];
 
 // k: useful evidence. d: dangerous (text = consequence). i: illustrative output, not copied from a lab run.

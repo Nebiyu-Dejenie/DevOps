@@ -1,0 +1,13 @@
+digraph g { rankdir=LR; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.45,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10];
+ s [label="Sensors: fans, power,\ntemperature, memory",fillcolor="#E8F0FA"];
+ b [label="Management controller\n(own processor, own network,\nlives without the system)",fillcolor="#FFE8C2"];
+ l [label="Event log",fillcolor="white"];
+ r [label="SNMP, Redfish,\nsyslog, e-mail",fillcolor="#DDF0DD"];
+ p [label="Monitoring, you",fillcolor="white"];
+ o [label="Server: firmware, OS",fillcolor="#E8F0FA"];
+ s->b;
+ b->l;
+ b->r;
+ r->p;
+ b->o [label="power, console"];
+}

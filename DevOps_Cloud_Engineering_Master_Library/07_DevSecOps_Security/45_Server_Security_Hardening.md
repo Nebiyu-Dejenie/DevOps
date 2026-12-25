@@ -177,6 +177,34 @@ If you cannot patch: isolate, virtual patch in the WAF, limit access, increase m
 - **Measure:** percentage of servers with a passing baseline, average age of critical findings, number of exceptions past their date.
 - **Compliance is the minimum.** Passing an audit does not mean secure. But without it you often may not work with banks.
 
+# 10A. Inside: every access passes several guards
+
+![The guards on the way to one file](../assets/in_access.svg)
+
+**One sentence:** an access is allowed only when **every** guard says yes. So when something is refused, ask the guards in order, and do not open all doors.
+
+| Guard | Asks | Where it writes |
+|---|---|---|
+| Firewall | Address and port | `nft list ruleset`, log rule |
+| SSH | Key, user, method | `journalctl -u ssh` (Ubuntu) or `-u sshd` |
+| PAM | Is the account open, is the time allowed? | Same log, `/var/log/secure` |
+| Owner and mode | User, group, others, ACL | No log. `namei -l PATH` |
+| SELinux, AppArmor | May **this program** touch **this kind** of file? | `ausearch -m avc -ts recent`, `journalctl -k -g DENIED` |
+
+**Why the last guard is worth the trouble.** An attacker who takes over the web server is the user `www-data`. Owner and mode allow this user much: `/etc/passwd`, `/tmp`, connections to everywhere. SELinux says: *a web server reads web files and nothing else*. The break-in stays in one room.
+
+**Root is not one right.** The kernel divides it into about 40 **capabilities**. A web server needs only `CAP_NET_BIND_SERVICE` for port 443. Give this one, not root: `AmbientCapabilities=CAP_NET_BIND_SERVICE` in the systemd unit.
+
+**The way of a real attack** is mostly simple: a stolen password or an old fault → a normal user → a careless `sudo` rule or a writable script of root → everything → delete the logs. So your four strongest measures are: keys with a second factor, patches, a short `sudo` list, and logs **on another machine**.
+
+> **Memory sentence.** *Address, key, account, owner, kind.*
+
+**Expert questions**
+
+1. *`setenforce 0` solves the problem. What do you do now?* I switch it on again. Now I know which guard it was. Then I repair the label (`restorecon`) or a boolean, and test.
+2. *Why is `sudo vim /etc/hosts` as an allowed command the same as full root?* From the editor you can open a shell (`:!bash`). Allow `sudoedit` instead.
+3. *How do you find out what changed on a machine?* `rpm -Va` or `debsums -c` for packages, `find / -xdev -newermt '2 days ago' -type f` for the rest. But a machine with a real root break-in is not trusted any more: save the evidence, build it new.
+
 # 11. Revise and prove it
 
 **Memory: B-A-P-V-W**, and the four questions: *Who gets in? What can they do? What do they see? How do we notice it?*

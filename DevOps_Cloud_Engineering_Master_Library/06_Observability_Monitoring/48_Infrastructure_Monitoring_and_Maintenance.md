@@ -206,6 +206,30 @@ You cannot maintain what you do not know. Minimum per server: name, purpose, own
 
 > **Memory sentence.** *Know it, watch it, patch it, test the restore, and write it down.*
 
+# 10A. Inside: from a number to a telephone call
+
+![How a measurement becomes an alarm](../assets/in_alarm.svg)
+
+**1. Counters only go up.** The server says "1,000,000 bytes since the start", not "50 per second". The monitoring calculates the difference. After a restart the counter begins at 0. `rate()` knows this, a simple subtraction gives a large negative number.
+
+**2. Counters can overflow.** A 32-bit counter ends at 4,294,967,295 bytes = 34.4 gigabit. On a line with 1 Gbit/s that is full after **34 seconds**. If you ask every 60 seconds, the graph is nonsense. Use the 64-bit counters: `ifHCInOctets`, not `ifInOctets`.
+
+**3. The delay of an alarm is a sum.** Measuring interval (up to 15 s) + rule interval (15 s) + `for: 5m` + group wait (30 s) = about 6 minutes. If the business says "10 minutes maximum", four are left for you. Calculate this **before** the promise.
+
+**4. Averages hide pain.** 99 answers of 50 ms and one of 10 s give an average of 150 ms, which looks fine. Use percentiles: p95 = "95 of 100 are faster than". But percentiles **cannot be averaged** over servers. Add the histogram buckets first, then calculate.
+
+**5. No data is not zero.** When the target is gone, `x > 5` is not false, it is *empty*, and there is no alarm. Use `absent()` or `up == 0`, and an alarm that always comes (Watchdog).
+
+**6. Symptom before cause.** Call a person for "payments fail". Write a ticket for "CPU 90 %". A full CPU with happy customers is good use of money.
+
+> **Memory sentence.** *Difference, delay, distribution, missing.*
+
+**Expert questions**
+
+1. *Too many alarms each night. What do you do?* List the last 30 days: for each alarm, "did somebody do something?". If not, delete it or make it a report. Then repair the top three causes.
+2. *Disk alarm at 80 %: good?* For a 10 TB disk 80 % means 2 TB free, for 10 GB it means 2 GB. Better: "full in less than 4 days" (`predict_linear`), plus one hard limit.
+3. *How do you monitor a job that runs once per night?* Age of the last success, its duration, and its amount (rows, bytes). A backup of 0 bytes is "successful".
+
 # 11. Revise and prove it
 
 ## Interview questions

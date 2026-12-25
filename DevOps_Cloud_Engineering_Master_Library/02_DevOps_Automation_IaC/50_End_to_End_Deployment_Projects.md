@@ -504,6 +504,8 @@ Honest list, because these are typical:
 - **The backup was good, my restore command was wrong.** It looked for the wrong path in the store. Without the restore test I would have noticed that in a disaster.
 - **The search found itself.** A waiting loop with `pgrep -f NAME` never ended, because its own command line contains NAME. Use a PID file or `flock`.
 
+- **The first restart broke a finished server.** All tests of the DNS role were good. After a restart `dnsmasq` was dead, because the network bridge was made with `ip link add` and lived only in memory. Now it is a file for `systemd-networkd`, and the service waits for the interface. Lesson: **restart each new server once before the handover.** The morning check of Document 51 found it, not I.
+
 # 7. Scenario
 
 *Friday, 11:00.* The business needs an additional server for a partner API on Monday. **Your answer:** "Possible, with three conditions: the size and the owner today, the firewall request approved today, and the test with the partner on Monday morning before customers use it." On Friday you build from the template, connect monitoring and backup, and run the acceptance form. What you do not do: copy an old server together with its old passwords and open rules.

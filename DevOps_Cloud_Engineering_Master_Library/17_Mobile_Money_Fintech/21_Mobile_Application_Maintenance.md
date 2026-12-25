@@ -292,6 +292,28 @@ Measure what the customer feels: **crash-free users** (for example, a target of 
 
 **Trade-off:** native apps (Kotlin and Swift) mean two teams and the best integration. Cross-platform tools (Flutter, React Native) mean one team, but you depend on the framework when a new OS version appears. USSD remains important in mobile money: it works without data and on simple phones. It is also your emergency channel.
 
+# 11A. Inside: one tap on Pay
+
+![What happens in the app after one tap](../assets/in_app.svg)
+
+**1. The main thread only draws.** A screen shows 60 pictures per second, so each picture has about 16 milliseconds. Work with network or disk on this thread freezes the app. Android shows *Application Not Responding* (ANR) after about 5 seconds without an answer to a touch.
+
+**2. The key is made before the call.** The app makes the **idempotency key** at the tap, stores it, and then calls the server. If the answer is lost, the app repeats with **the same key** or asks for the state. An app that makes a new key for each attempt pays twice.
+
+**3. Three kinds of "no answer".** *No connection*: the server never saw it. *Timeout after sending*: **unknown**, it may be paid. *5xx*: often unknown too. The screen must say "We are checking your payment", not "failed".
+
+**4. The system stops your app.** Android and iOS end apps in the background to save the battery. A payment that is only in memory is gone. So: write to local storage first, and continue at the next start.
+
+**5. Old versions live for months.** The server must understand version 1 as long as customers use it. Remove a field only when the numbers show nearly no old app.
+
+> **Memory sentence.** *Key first, call second, ask third, never guess.*
+
+**Expert questions**
+
+1. *Crash rate is 0.1 %, but the rating falls. Where do you look?* ANR, slow start, failed payments, and one phone model or Android version alone. Averages hide groups.
+2. *Only customers of one mobile operator fail. Why?* Its DNS, an IPv6 problem, a smaller packet size (MTU), or a proxy. Compare the same phone by Wi-Fi and by mobile data.
+3. *Why is certificate pinning dangerous?* If the pinned key changes before all apps are updated, all old apps stop. Pin a second (backup) key, and plan the change months before.
+
 # 12. Revise and prove it
 
 **Memory: C-N-B-D-P** *(Client, Network, Backend, Database, Partner)*: "**C**ustomers **N**eed **B**etter **D**igital **P**ayments".

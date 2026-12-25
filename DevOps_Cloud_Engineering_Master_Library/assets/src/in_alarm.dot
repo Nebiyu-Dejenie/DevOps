@@ -1,0 +1,13 @@
+digraph g { rankdir=TB; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.28,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10];
+ e [label="Exporter:\ncounter 1000, 1060 ...",fillcolor="#E8F0FA"];
+ s [label="Scrape every 15 s",fillcolor="#E8F0FA"];
+ d [label="Time series",fillcolor="#DDF0DD"];
+ r [label="Rule: rate > limit\nfor 5 minutes",fillcolor="#FFE8C2"];
+ a [label="Alertmanager:\ngroup, silence, route",fillcolor="#FFE8C2"];
+ p [label="Person",fillcolor="white"];
+ e->s;
+ s->d;
+ d->r;
+ r->a;
+ a->p;
+}

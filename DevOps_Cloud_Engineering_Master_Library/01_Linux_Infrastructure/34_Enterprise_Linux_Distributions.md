@@ -273,6 +273,35 @@ nft list ruleset                                                          # the 
 5. Skills of the team, existing automation.
 6. **As few different systems as possible.** Every additional distribution means another patch process, hardening baseline and night-time surprise.
 
+# 10A. Inside: what happens in one installation
+
+![The steps of a package installation](../assets/in_package.svg)
+
+**1. Trust.** The machine downloads a list, signed by the distributor. It checks the signature with a key that is already on your disk. So a wrong key warning is a **security** message, not a nuisance. `--nogpgcheck` and `trusted=yes` switch the lock off.
+
+**2. Solution.** The program calculates a set of versions that fits together. "Unable to resolve" means: there is no such set with *these* repositories. Mostly two repositories fight (for example a vendor and an extra repository).
+
+**3. Order.** Unpack, then run the scripts of the package with **root** rights. An unknown package can therefore do everything. This is the reason for own mirrors and few sources.
+
+**4. Your changed configuration.** RPM keeps your file and writes `file.rpmnew` beside it (or saves yours as `.rpmsave`). Debian asks, or writes `.dpkg-dist`. Look for these files after an upgrade: `find /etc -name '*.rpmnew' -o -name '*.rpmsave' -o -name '*.dpkg-dist'`.
+
+**5. Old number, new security.** Enterprise distributions do not take the newest version. They bring the repair *back* into the old version (**backport**). So a scanner that only reads "OpenSSH 8.7" reports faults that are already repaired. Proof:
+
+```bash
+rpm -q --changelog openssh | grep CVE-2024       # RHEL family, openEuler
+apt changelog openssh-server | grep CVE-2024     # Ubuntu, Debian
+```
+
+**6. The restart that everybody forgets.** After an update of a library, running programs still use the **old** one, which is deleted on the disk but open in memory. `needs-restarting -r` (RHEL family) and `needrestart` (Ubuntu, Debian) show it.
+
+> **Memory sentence.** *Trust, solve, unpack, script, restart.*
+
+**Expert questions**
+
+1. *The update is installed, the scanner still reports it. Two reasons?* It reads only the version number (backport), or the old library is still in memory because no service was restarted.
+2. *Can I always go back with `dnf history undo`?* Only if the old packages are still in the repository, and it does not turn back changed data. For databases: snapshot or backup.
+3. *Why not `curl ... | sudo bash`?* No signature, no list of files, no removal, no second machine with the same result.
+
 # 11. Revise and prove it
 
 **Quick revision:** `/etc/os-release` identifies. `el9`, `oe2403`, `deb12` tell the origin. P-N-F-A changes, the rest stays. SELinux: read, label, port, boolean. Never mix repositories of different families.

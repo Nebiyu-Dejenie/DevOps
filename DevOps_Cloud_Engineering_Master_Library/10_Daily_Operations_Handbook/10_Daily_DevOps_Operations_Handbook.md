@@ -9,6 +9,8 @@ Document 29 is your **checklist and report template** for one page beside the ke
 
 **Tested:** the scripts of this library named below were tested in the lab (see `PROGRESS.md`). Commands with example names (`wallet.example.com`, `/backup/daily`, `PROMETHEUS`) are **templates**: replace the names. Paths of scripts start at the root of the library.
 
+**The short way.** `ops_tool/ops.py morning` does most of activities 1 to 5 with one command, compares with yesterday, and names the next step. `ops.py report` writes activity 13. Learn the long way here first, because you must be able to check the tool. Document 51 explains it.
+
 **Rules for the whole day**
 
 1. **Everything here only reads**, except activity 8 (deployment), which needs an approved change.

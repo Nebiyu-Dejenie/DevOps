@@ -1,0 +1,12 @@
+digraph g { rankdir=LR; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.45,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10];
+ a [label="CPU group 0",fillcolor="#E8F0FA"];
+ m [label="Memory 0",fillcolor="#DDF0DD"];
+ b [label="CPU group 1",fillcolor="#E8F0FA"];
+ n [label="Memory 1",fillcolor="#DDF0DD"];
+ c [label="Network card",fillcolor="#FFE8C2"];
+ a->m [label="near: fast"];
+ b->n [label="near: fast"];
+ a->n [label="far: slower"];
+ b->a [label="link"];
+ c->a [label="connected here"];
+}

@@ -1,0 +1,14 @@
+digraph g { rankdir=TB; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.28,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10];
+ u [label="Main thread\n(draws the screen)",fillcolor="#E8F0FA"];
+ w [label="Background thread",fillcolor="#E8F0FA"];
+ q [label="Local queue\nwith idempotency key",fillcolor="#FFE8C2"];
+ n [label="DNS, TCP, TLS",fillcolor="white"];
+ s [label="Server",fillcolor="#DDF0DD"];
+ u->q [label="tap on Pay"];
+ q->w;
+ w->n;
+ n->s;
+ s->w [label="answer"];
+ w->u [label="update screen"];
+ w->q [label="no answer: keep the key,\nask for the state"];
+}

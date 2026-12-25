@@ -93,6 +93,9 @@ def main():
         tmp = Path(tmp)
         for f in (ROOT / "assets/src").glob("*.dot"):
             subprocess.run(["dot", "-Tpng", "-Gdpi=170", str(f), "-o", str(tmp / f"{f.stem}.png")], check=True)
+        for f in (ROOT / "assets").glob("flow_*.svg"):      # sequence diagrams have no .dot source, see tools/sequence.py
+            if f"/{f.name})" in "".join(m.read_text() for m in files):
+                import cairosvg; cairosvg.svg2png(url=str(f), write_to=str(tmp / f"{f.stem}.png"), scale=2)
         out = []
         for md in files:
             # Word and LibreOffice show PNG reliably, so the SVG links are replaced for these formats

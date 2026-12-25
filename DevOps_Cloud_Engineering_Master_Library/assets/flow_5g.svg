@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 628" width="980" height="628" font-family="Liberation Sans, Arial, sans-serif" font-size="12"><rect width="100%" height="100%" fill="white"/><defs><marker id="m" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#1F4E79"/></marker></defs>
+<line x1="90" y1="42" x2="90" y2="618" stroke="#999" stroke-dasharray="3 3"/><rect x="23" y="10" width="134" height="30" rx="5" fill="#E8F0FA" stroke="#1F4E79"/><text x="90" y="30" text-anchor="middle" font-weight="bold">Phone</text>
+<line x1="250" y1="42" x2="250" y2="618" stroke="#999" stroke-dasharray="3 3"/><rect x="183" y="10" width="134" height="30" rx="5" fill="#E8F0FA" stroke="#1F4E79"/><text x="250" y="30" text-anchor="middle" font-weight="bold">gNodeB</text>
+<line x1="410" y1="42" x2="410" y2="618" stroke="#999" stroke-dasharray="3 3"/><rect x="343" y="10" width="134" height="30" rx="5" fill="#E8F0FA" stroke="#1F4E79"/><text x="410" y="30" text-anchor="middle" font-weight="bold">AMF</text>
+<line x1="570" y1="42" x2="570" y2="618" stroke="#999" stroke-dasharray="3 3"/><rect x="503" y="10" width="134" height="30" rx="5" fill="#E8F0FA" stroke="#1F4E79"/><text x="570" y="30" text-anchor="middle" font-weight="bold">AUSF, UDM</text>
+<line x1="730" y1="42" x2="730" y2="618" stroke="#999" stroke-dasharray="3 3"/><rect x="663" y="10" width="134" height="30" rx="5" fill="#E8F0FA" stroke="#1F4E79"/><text x="730" y="30" text-anchor="middle" font-weight="bold">SMF</text>
+<line x1="890" y1="42" x2="890" y2="618" stroke="#999" stroke-dasharray="3 3"/><rect x="823" y="10" width="134" height="30" rx="5" fill="#E8F0FA" stroke="#1F4E79"/><text x="890" y="30" text-anchor="middle" font-weight="bold">UPF</text>
+<line x1="92" y1="70" x2="408" y2="70" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="166" y="54" width="169" height="13" fill="white" opacity=".9"/><text x="250" y="65" text-anchor="middle">Registration request (SUCI)</text>
+<line x1="412" y1="104" x2="568" y2="104" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="390" y="88" width="199" height="13" fill="white" opacity=".9"/><text x="490" y="99" text-anchor="middle">who is this? give me a challenge</text>
+<line x1="568" y1="138" x2="412" y2="138" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="461" y="122" width="59" height="13" fill="white" opacity=".9"/><text x="490" y="133" text-anchor="middle">challenge</text>
+<line x1="408" y1="172" x2="92" y2="172" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="181" y="156" width="138" height="13" fill="white" opacity=".9"/><text x="250" y="167" text-anchor="middle">Authentication request</text>
+<line x1="92" y1="206" x2="408" y2="206" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="178" y="190" width="144" height="13" fill="white" opacity=".9"/><text x="250" y="201" text-anchor="middle">Authentication response</text>
+<line x1="408" y1="240" x2="92" y2="240" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="153" y="224" width="193" height="13" fill="white" opacity=".9"/><text x="250" y="235" text-anchor="middle">Security mode command, complete</text>
+<line x1="412" y1="274" x2="568" y2="274" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="387" y="258" width="205" height="13" fill="white" opacity=".9"/><text x="490" y="269" text-anchor="middle">register this AMF, get the rights</text>
+<line x1="408" y1="308" x2="92" y2="308" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="190" y="292" width="120" height="13" fill="white" opacity=".9"/><text x="250" y="303" text-anchor="middle">Registration accept</text>
+<line x1="92" y1="342" x2="408" y2="342" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="144" y="326" width="211" height="13" fill="white" opacity=".9"/><text x="250" y="337" text-anchor="middle">PDU session request (DNN internet)</text>
+<line x1="412" y1="376" x2="728" y2="376" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="519" y="360" width="102" height="13" fill="white" opacity=".9"/><text x="570" y="371" text-anchor="middle">create a session</text>
+<line x1="728" y1="410" x2="572" y2="410" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="572" y="394" width="156" height="13" fill="white" opacity=".9"/><text x="650" y="405" text-anchor="middle">session data; PCF: policy</text>
+<line x1="732" y1="444" x2="888" y2="444" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="729" y="428" width="163" height="13" fill="white" opacity=".9"/><text x="810" y="439" text-anchor="middle">PFCP Session Establishment</text>
+<line x1="728" y1="478" x2="412" y2="478" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="498" y="462" width="144" height="13" fill="white" opacity=".9"/><text x="570" y="473" text-anchor="middle">address and tunnel data</text>
+<line x1="408" y1="512" x2="252" y2="512" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="218" y="496" width="224" height="13" fill="white" opacity=".9"/><text x="330" y="507" text-anchor="middle">resource setup; to the phone: accept</text>
+<line x1="732" y1="546" x2="888" y2="546" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="665" y="530" width="291" height="13" fill="white" opacity=".9"/><text x="810" y="541" text-anchor="middle">PFCP Modification: the tunnel end of the gNodeB</text>
+<rect x="14" y="563" width="952" height="20" rx="4" fill="#FFF3DC"/><text x="490" y="577" text-anchor="middle" font-style="italic">User data: phone, gNodeB, GTP-U tunnel (N3), UPF, internet</text>
+</svg>

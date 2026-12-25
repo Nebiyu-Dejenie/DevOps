@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 526" width="820" height="526" font-family="Liberation Sans, Arial, sans-serif" font-size="12"><rect width="100%" height="100%" fill="white"/><defs><marker id="m" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#1F4E79"/></marker></defs>
+<line x1="90" y1="42" x2="90" y2="516" stroke="#999" stroke-dasharray="3 3"/><rect x="23" y="10" width="134" height="30" rx="5" fill="#E8F0FA" stroke="#1F4E79"/><text x="90" y="30" text-anchor="middle" font-weight="bold">Phone</text>
+<line x1="250" y1="42" x2="250" y2="516" stroke="#999" stroke-dasharray="3 3"/><rect x="183" y="10" width="134" height="30" rx="5" fill="#E8F0FA" stroke="#1F4E79"/><text x="250" y="30" text-anchor="middle" font-weight="bold">P-CSCF</text>
+<line x1="410" y1="42" x2="410" y2="516" stroke="#999" stroke-dasharray="3 3"/><rect x="343" y="10" width="134" height="30" rx="5" fill="#E8F0FA" stroke="#1F4E79"/><text x="410" y="30" text-anchor="middle" font-weight="bold">I-CSCF</text>
+<line x1="570" y1="42" x2="570" y2="516" stroke="#999" stroke-dasharray="3 3"/><rect x="503" y="10" width="134" height="30" rx="5" fill="#E8F0FA" stroke="#1F4E79"/><text x="570" y="30" text-anchor="middle" font-weight="bold">S-CSCF</text>
+<line x1="730" y1="42" x2="730" y2="516" stroke="#999" stroke-dasharray="3 3"/><rect x="663" y="10" width="134" height="30" rx="5" fill="#E8F0FA" stroke="#1F4E79"/><text x="730" y="30" text-anchor="middle" font-weight="bold">HSS</text>
+<rect x="14" y="53" width="792" height="20" rx="4" fill="#FFF3DC"/><text x="410" y="67" text-anchor="middle" font-style="italic">Before: the phone has an IP address on the IMS data network (APN or DNN &quot;ims&quot;)</text>
+<line x1="92" y1="104" x2="248" y2="104" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="144" y="88" width="53" height="13" fill="white" opacity=".9"/><text x="170" y="99" text-anchor="middle">REGISTER</text>
+<line x1="252" y1="138" x2="408" y2="138" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="304" y="122" width="53" height="13" fill="white" opacity=".9"/><text x="330" y="133" text-anchor="middle">REGISTER</text>
+<line x1="412" y1="172" x2="728" y2="172" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="476" y="156" width="187" height="13" fill="white" opacity=".9"/><text x="570" y="167" text-anchor="middle">Diameter Cx UAR: which S-CSCF?</text>
+<line x1="728" y1="206" x2="412" y2="206" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="559" y="190" width="22" height="13" fill="white" opacity=".9"/><text x="570" y="201" text-anchor="middle">UAA</text>
+<line x1="412" y1="240" x2="568" y2="240" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="464" y="224" width="53" height="13" fill="white" opacity=".9"/><text x="490" y="235" text-anchor="middle">REGISTER</text>
+<line x1="572" y1="274" x2="728" y2="274" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="572" y="258" width="156" height="13" fill="white" opacity=".9"/><text x="650" y="269" text-anchor="middle">MAR: keys for a challenge</text>
+<line x1="728" y1="308" x2="572" y2="308" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="639" y="292" width="22" height="13" fill="white" opacity=".9"/><text x="650" y="303" text-anchor="middle">MAA</text>
+<line x1="568" y1="342" x2="92" y2="342" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="224" y="326" width="211" height="13" fill="white" opacity=".9"/><text x="330" y="337" text-anchor="middle">401 Unauthorized, with a challenge</text>
+<line x1="92" y1="376" x2="568" y2="376" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="185" y="360" width="291" height="13" fill="white" opacity=".9"/><text x="330" y="371" text-anchor="middle">REGISTER, with the answer of the SIM (same way)</text>
+<line x1="572" y1="410" x2="728" y2="410" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="538" y="394" width="224" height="13" fill="white" opacity=".9"/><text x="650" y="405" text-anchor="middle">SAR: registered, give me the profile</text>
+<line x1="728" y1="444" x2="572" y2="444" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="587" y="428" width="126" height="13" fill="white" opacity=".9"/><text x="650" y="439" text-anchor="middle">SAA with the profile</text>
+<line x1="568" y1="478" x2="92" y2="478" stroke="#1F4E79" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="310" y="462" width="41" height="13" fill="white" opacity=".9"/><text x="330" y="473" text-anchor="middle">200 OK</text>
+</svg>

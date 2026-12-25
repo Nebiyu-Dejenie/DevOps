@@ -1,0 +1,15 @@
+digraph g { rankdir=LR; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ s [label="Shop, app",fillcolor="white"];
+ c [label="CRM, orders",fillcolor="#E8F0FA"];
+ p [label="Provisioning\nsystem",fillcolor="#FFE8C2"];
+ h [label="HLR / HSS / UDM",fillcolor="#F9DDDD"];
+ i [label="IMS, TAS",fillcolor="#E8F0FA"];
+ b [label="Charging",fillcolor="#E8F0FA"];
+ q [label="SIM keys file from the\nSIM producer, encrypted",fillcolor="white"];
+ s->c [label="new SIM",dir=forward];
+ c->p [label="order",dir=forward];
+ p->h [label="IMSI, number, services",dir=forward];
+ p->i [label="voice profile",dir=forward];
+ p->b [label="tariff, balance",dir=forward];
+ q->h [label="loaded once, by few people",dir=forward];
+}

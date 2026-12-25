@@ -1,0 +1,27 @@
+digraph g { rankdir=LR; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ p [label="Phone",fillcolor="white"];
+ b2 [label="2G: BTS + BSC",fillcolor="#E8F0FA"];
+ b3 [label="3G: NodeB + RNC",fillcolor="#E8F0FA"];
+ m [label="MSC Server + VLR\ncalls, SMS",fillcolor="#DDF0DD"];
+ g [label="MGW\nvoice",fillcolor="#FFE8C2"];
+ s [label="SGSN\nlets data users in",fillcolor="#DDF0DD"];
+ gg [label="GGSN\ndoor to the internet",fillcolor="#FFE8C2"];
+ h [label="HLR / AuC\ncustomer data, keys",fillcolor="#F9DDDD"];
+ x [label="Other telephone\nnetworks (by GMSC)",fillcolor="white"];
+ i [label="Internet",fillcolor="white"];
+ p->b2 [label=""];
+ p->b3 [label=""];
+ b2->m [label="A"];
+ b3->m [label="Iu-CS"];
+ b2->s [label="Gb"];
+ b3->s [label="Iu-PS"];
+ m->g [label="H.248"];
+ m->h [label="MAP"];
+ s->h [label="MAP"];
+ s->gg [label="GTP"];
+ g->x [label="voice"];
+ m->x [label="ISUP"];
+ gg->i [label=""];
+ subgraph cluster_0 { label="Circuit part: voice"; style="rounded,dashed"; color="#888888";  m; g; }
+ subgraph cluster_1 { label="Packet part: data"; style="rounded,dashed"; color="#888888";  s; gg; }
+}

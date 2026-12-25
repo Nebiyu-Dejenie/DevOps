@@ -1,0 +1,18 @@
+digraph g { rankdir=LR; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ p [label="Your customer\nabroad",fillcolor="white"];
+ m [label="MME\n(visited)",fillcolor="#E8F0FA"];
+ s [label="SGW\n(visited)",fillcolor="#E8F0FA"];
+ x [label="IPX\nexchange network",fillcolor="white"];
+ h [label="HSS (home)",fillcolor="#DDF0DD"];
+ g [label="PGW (home)",fillcolor="#DDF0DD"];
+ i [label="Internet",fillcolor="white"];
+ p->m [label=""];
+ p->s [label=""];
+ m->x [label="S6a, Diameter"];
+ s->x [label="S8, GTP"];
+ x->h [label=""];
+ x->g [label=""];
+ g->i [label=""];
+ subgraph cluster_0 { label="Foreign operator"; style="rounded,dashed"; color="#888888";  m; s; }
+ subgraph cluster_1 { label="Home operator"; style="rounded,dashed"; color="#888888";  h; g; }
+}

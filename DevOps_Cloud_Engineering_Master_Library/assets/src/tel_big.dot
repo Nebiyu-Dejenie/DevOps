@@ -1,0 +1,19 @@
+digraph g { rankdir=TB; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ p [label="Phone",fillcolor="white"];
+ r [label="Access network\n(antennas, base stations)",fillcolor="#E8F0FA"];
+ t [label="Transport\n(fibre, routers)",fillcolor="white"];
+ c [label="Core: control\nwho, where, what",fillcolor="#DDF0DD"];
+ u [label="Core: user plane\ncarries voice and data",fillcolor="#FFE8C2"];
+ i [label="Internet",fillcolor="white"];
+ o [label="Other operators",fillcolor="white"];
+ b [label="Billing, provisioning,\nmonitoring",fillcolor="white"];
+ p->r [label="radio"];
+ r->t [label=""];
+ t->c [label="signaling"];
+ t->u [label="user data"];
+ c->u [label="orders"];
+ u->i [label=""];
+ u->o [label="voice, roaming data"];
+ c->o [label="signaling"];
+ b->c [label="management"];
+}

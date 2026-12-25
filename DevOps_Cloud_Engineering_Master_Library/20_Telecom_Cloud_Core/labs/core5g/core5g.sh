@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# 5G core lab. Needs a Linux VM with the kernel module sctp, Docker with compose, tshark, 4 GB memory. Root.
+#   core5g.sh up | status | down
+#   core5g.sh attach                      one phone registers and uses data
+#   core5g.sh unknown | wrongkey | baddnn | upfdown | amfdown      the same phone with one fault. Find it in the messages
+#   core5g.sh diameter                    4G: MME and HSS exchange Diameter (S6a)
+#   every case prints the messages between the elements, from a packet capture in /tmp/core5g.pcap
+set -u; cd "$(dirname "$0")"; C="docker compose"; IMSI=999700000000001; KEY=465B5CE8B199B49FAA5F0A2EE238A6BC; CAP=/tmp/core5g.pcap
+names='s/10\.70\.0\.5\t/Mongo\t/g;s/10\.70\.0\.10\t/NRF\t/g;s/10\.70\.0\.11\t/SCP\t/g;s/10\.70\.0\.12\t/AUSF\t/g;s/10\.70\.0\.13\t/UDM\t/g;s/10\.70\.0\.14\t/UDR\t/g;s/10\.70\.0\.15\t/PCF\t/g;s/10\.70\.0\.16\t/NSSF\t/g;s/10\.70\.0\.17\t/BSF\t/g;s/10\.70\.0\.20\t/AMF\t/g;s/10\.70\.0\.21\t/SMF\t/g;s/10\.70\.0\.22\t/UPF\t/g;s/10\.70\.0\.30\t/gNB\t/g;s/10\.70\.0\.40\t/HSS\t/g;s/10\.70\.0\.43\t/MME\t/g'
+sub() { $C exec -T mongo mongosh --quiet open5gs --eval 'db.subscribers.updateOne({imsi:"'$IMSI'"},{$set:{schema_version:1,imsi:"'$IMSI'",msisdn:[],imeisv:[],mme_host:[],mme_realm:[],purge_flag:[],access_restriction_data:32,subscriber_status:0,network_access_mode:0,subscribed_rau_tau_timer:12,security:{k:"'$KEY'",op:null,opc:"E8ED289DEBA952E4283B54E88E6183CA",amf:"8000",sqn:NumberLong("0")},ambr:{downlink:{value:1,unit:3},uplink:{value:1,unit:3}},slice:[{sst:1,default_indicator:true,session:[{name:"internet",type:1,qos:{index:9,arp:{priority_level:8,pre_emption_capability:1,pre_emption_vulnerability:1}},ambr:{downlink:{value:1,unit:3},uplink:{value:1,unit:3}},pcc_rule:[]}]}]}},{upsert:true}).acknowledged'; }
+up() { modprobe sctp || { echo "This kernel has no SCTP"; exit 1; }; $C up -d mongo nrf scp >/dev/null 2>&1; sleep "${WAIT:-6}"; $C up -d >/dev/null 2>&1; for _ in $(seq 40); do $C logs gnb 2>&1 | grep -q "NG Setup procedure is successful" && break; $C ps -q gnb | grep -q . || $C up -d gnb >/dev/null 2>&1; sleep 2; done; echo "subscriber stored: $(sub)"; $C logs gnb 2>&1 | grep -oE "NG Setup procedure is.*|SCTP connection established.*" | tail -2; }
+cap() { rm -f $CAP; tshark -q -i br5g -w $CAP -f 'sctp or udp port 8805 or udp port 2152 or tcp port 7777 or port 3868' 2>/dev/null & T=$!; sleep 4; }
+show() { sleep 2; kill -INT $T; wait $T 2>/dev/null; echo "-- N2 (NGAP over SCTP) and N4 (PFCP over UDP)"
+  tshark -r $CAP -Y 'ngap or pfcp.msg_type >= 50' -o nas-5gs.null_decipher:TRUE -T fields -E separator=/t -e frame.time_relative -e ip.src -e ip.dst -e _ws.col.Protocol -e _ws.col.Info 2>/dev/null | sed "$names" | sed -E 's/SACK \(Ack=[0-9]+, Arwnd=[0-9]+\) , //; s/^([0-9]+\.[0-9]{2})[0-9]*/\1/' | cut -c1-150
+  [ "${SBI:-1}" = 1 ] && { echo "-- service calls (HTTP/2), first 30"; tshark -r $CAP -d tcp.port==7777,http2 -Y 'http2.headers.path and ip.dst != 10.70.0.11' -T fields -E separator=/t -e ip.dst -e http2.headers.method -e http2.headers.path 2>/dev/null | sed "$names" | grep -v "nf-instances" | awk '!s[$0]++' | cut -c1-130 | head -30; }; }
+phone() { sed "s/@IMSI@/$1/; s/@KEY@/$2/; s/@DNN@/$3/" ue.yaml.tmpl > ue.yaml; $C --profile ue stop -t 1 ue >/dev/null 2>&1; cap; $C --profile ue up -d --force-recreate ue >/dev/null 2>&1; E=$((SECONDS + ${4:-18})); while ((SECONDS < E)); do sleep 1; $C logs ue 2>&1 | grep -qE "TUN interface.*is up|PDU Session Establishment Reject|Registration Reject|authentication.*reject" && break; done; echo "-- phone"; $C logs --no-log-prefix ue 2>&1 | grep -E "Registration|PDU Session|TUN|reject|Reject|failed|failure|cause|MAC" | sed 's/^\[[^]]*\] //' | head -12; }
+case ${1:-} in
+  up) up ;; down) $C --profile ue --profile epc down -v --remove-orphans ;;
+  status) $C ps --format 'table {{.Service}}\t{{.State}}\t{{.Status}}' ;;
+  attach) phone $IMSI $KEY internet; ip=$($C exec -T ue ip -4 -o addr show uesimtun0 2>/dev/null | awk '{print $4}'); echo "phone has address $ip"; $C exec -T ue ping -I uesimtun0 -c 3 -W 3 10.45.0.1 | tail -2; show; echo "-- N3 (GTP-U tunnel)"; tshark -r $CAP -Y 'gtp and icmp' -T fields -e ip.src -e ip.dst -e gtp.teid -e _ws.col.Info 2>/dev/null | head -2 ;;
+  unknown) phone 999700000000099 $KEY internet; show ;;
+  wrongkey) phone $IMSI 00112233445566778899AABBCCDDEEFF internet; show ;;
+  baddnn) phone $IMSI $KEY corporate; show ;;
+  upfdown) $C stop -t 1 upf >/dev/null 2>&1; phone $IMSI $KEY internet 25; show; $C start upf >/dev/null 2>&1; echo "(UPF started again)" ;;
+  amfdown) cap; $C stop -t 1 amf >/dev/null 2>&1; sleep 3; echo "-- base station"; $C logs --no-log-prefix gnb 2>&1 | tail -4 | sed 's/^\[[^]]*\] //'; kill -INT $T; wait $T 2>/dev/null; echo "-- SCTP"; tshark -r $CAP -Y 'sctp.chunk_type in {2,6,7,8,14}' -T fields -E separator=/t -e ip.src -e ip.dst -e _ws.col.Info 2>/dev/null | sed "$names" | head; $C start amf >/dev/null 2>&1; sleep 5; $C restart -t 1 gnb >/dev/null 2>&1; echo "(AMF and base station started again)" ;;
+  diameter) cap; $C --profile epc up -d hss sgwu sgwc mme >/dev/null 2>&1; sleep "${WAIT:-12}"; kill -INT $T; wait $T 2>/dev/null; tshark -r $CAP -Y diameter -T fields -E separator=/t -e frame.time_relative -e ip.src -e ip.dst -e _ws.col.Protocol -e _ws.col.Info 2>/dev/null | sed "$names" | cut -c1-150 | head -12; tshark -r $CAP -Y 'diameter.cmd.code==257' -O diameter 2>/dev/null | grep -E "Origin-Host|Origin-Realm|Host-IP|Product-Name|Auth-Application-Id|Result-Code" | sed 's/^ *//' | cut -c1-110 | sort -u | head -14; $C --profile epc stop -t 1 mme hss sgwc sgwu >/dev/null 2>&1 ;;
+  *) sed -n 2,8p "$0"; exit 2 ;;
+esac

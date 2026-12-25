@@ -1,0 +1,25 @@
+# A complete small 5G core (Open5GS) with a simulated radio (UERANSIM). Test network 999-70, no real operator. Start it with core5g.sh.
+name: core5g
+x-nf: &nf { image: "gradiant/open5gs:2.7.2", restart: "no", depends_on: [mongo] }
+services:
+  mongo: { image: "mongo:6", command: ["--quiet", "--wiredTigerCacheSizeGB", "0.25"], networks: { core: { ipv4_address: 10.70.0.5 } } }
+  nrf: { <<: *nf, command: ["open5gs-nrfd"], networks: { core: { ipv4_address: 10.70.0.10 } } }
+  scp: { <<: *nf, command: ["open5gs-scpd"], networks: { core: { ipv4_address: 10.70.0.11 } } }
+  ausf: { <<: *nf, command: ["open5gs-ausfd"], networks: { core: { ipv4_address: 10.70.0.12 } } }
+  udm: { <<: *nf, command: ["open5gs-udmd"], networks: { core: { ipv4_address: 10.70.0.13 } } }
+  udr: { <<: *nf, command: ["open5gs-udrd"], networks: { core: { ipv4_address: 10.70.0.14 } } }
+  pcf: { <<: *nf, command: ["open5gs-pcfd"], networks: { core: { ipv4_address: 10.70.0.15 } } }
+  nssf: { <<: *nf, command: ["open5gs-nssfd"], networks: { core: { ipv4_address: 10.70.0.16 } } }
+  bsf: { <<: *nf, command: ["open5gs-bsfd"], networks: { core: { ipv4_address: 10.70.0.17 } } }
+  amf: { <<: *nf, command: ["open5gs-amfd"], networks: { core: { ipv4_address: 10.70.0.20 } } }
+  smf: { <<: *nf, extra_hosts: ["pcrf:10.70.0.44"], command: ["open5gs-smfd"], networks: { core: { ipv4_address: 10.70.0.21 } } }
+  upf: { <<: *nf, command: ["open5gs-upfd"], networks: { core: { ipv4_address: 10.70.0.22 } }, cap_add: [NET_ADMIN], devices: ["/dev/net/tun"], privileged: true, user: "0" }
+  gnb: { image: "gradiant/ueransim:3.2.6", entrypoint: ["nr-gnb", "-c", "/lab/gnb.yaml"], volumes: ["./:/lab:ro"], networks: { core: { ipv4_address: 10.70.0.30 } } }
+  ue: { image: "gradiant/ueransim:3.2.6", profiles: [ue], entrypoint: ["nr-ue", "-c", "/tmp/ue.yaml"], volumes: ["./ue.yaml:/tmp/ue.yaml:ro"], cap_add: [NET_ADMIN], devices: ["/dev/net/tun"], networks: { core: { ipv4_address: 10.70.0.31 } } }
+  # 4G part, only to see Diameter on S6a:  core5g.sh diameter
+  hss: { <<: *nf, profiles: [epc], command: ["open5gs-hssd"], networks: { core: { ipv4_address: 10.70.0.40 } } }
+  sgwu: { <<: *nf, profiles: [epc], command: ["open5gs-sgwud"], networks: { core: { ipv4_address: 10.70.0.41 } } }
+  sgwc: { <<: *nf, profiles: [epc], command: ["open5gs-sgwcd"], networks: { core: { ipv4_address: 10.70.0.42 } } }
+  mme: { <<: *nf, profiles: [epc], command: ["open5gs-mmed"], networks: { core: { ipv4_address: 10.70.0.43 } } }
+networks:
+  core: { driver_opts: { com.docker.network.bridge.name: br5g }, ipam: { config: [{ subnet: 10.70.0.0/24 }] } }

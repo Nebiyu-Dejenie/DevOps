@@ -1,0 +1,29 @@
+digraph g { rankdir=TB; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ p [label="Phone",fillcolor="white"];
+ e [label="eNodeB",fillcolor="#E8F0FA"];
+ m [label="MME",fillcolor="#DDF0DD"];
+ h [label="HSS",fillcolor="#F9DDDD"];
+ s [label="SGW",fillcolor="#FFE8C2"];
+ g [label="PGW",fillcolor="#FFE8C2"];
+ pc [label="PCRF",fillcolor="#DDF0DD"];
+ i [label="Internet",fillcolor="white"];
+ ps [label="P-CSCF (SBC)",fillcolor="#E8F0FA"];
+ ss [label="I-CSCF, S-CSCF",fillcolor="#E8F0FA"];
+ t [label="TAS",fillcolor="#E8F0FA"];
+ x [label="Other networks\n(MGCF, SBC)",fillcolor="white"];
+ p->e [label="radio"];
+ e->m [label="S1-MME (SCTP)"];
+ e->s [label="S1-U (GTP-U)"];
+ m->h [label="S6a (Diameter)"];
+ m->s [label="S11 (GTP-C)"];
+ s->g [label="S5/S8"];
+ pc->g [label="Gx (Diameter)"];
+ g->i [label="SGi, APN internet"];
+ g->ps [label="SGi, APN ims"];
+ ps->ss [label="SIP"];
+ ss->h [label="Cx (Diameter)"];
+ ss->t [label="SIP"];
+ ss->x [label="SIP"];
+ subgraph cluster_0 { label="EPC: packet core"; style="rounded,dashed"; color="#888888";  m; s; g; pc; }
+ subgraph cluster_1 { label="IMS: voice"; style="rounded,dashed"; color="#888888";  ps; ss; t; }
+}

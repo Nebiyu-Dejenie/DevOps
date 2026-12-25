@@ -1,0 +1,26 @@
+digraph g { rankdir=TB; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ p [label="Phone",fillcolor="white"];
+ r [label="gNodeB",fillcolor="#E8F0FA"];
+ a [label="AMF",fillcolor="#DDF0DD"];
+ s [label="SMF",fillcolor="#DDF0DD"];
+ u [label="UPF",fillcolor="#FFE8C2"];
+ i [label="Internet, IMS",fillcolor="white"];
+ b [label="Common HTTP/2 network between the functions (service-based interface)",fillcolor="white"];
+ au [label="AUSF",fillcolor="#DDF0DD"];
+ ud [label="UDM + UDR",fillcolor="#F9DDDD"];
+ pc [label="PCF",fillcolor="#DDF0DD"];
+ n [label="NRF",fillcolor="#DDF0DD"];
+ ns [label="NSSF",fillcolor="#DDF0DD"];
+ p->r [label="radio"];
+ r->a [label="N2 (NGAP, SCTP)"];
+ r->u [label="N3 (GTP-U)"];
+ s->u [label="N4 (PFCP)"];
+ u->i [label="N6"];
+ a->b [label=""];
+ s->b [label=""];
+ b->au [label=""];
+ b->ud [label=""];
+ b->pc [label=""];
+ b->n [label=""];
+ b->ns [label=""];
+}

@@ -1,0 +1,12 @@
+# Simulated base station (gNB)
+mcc: '999'
+mnc: '70'
+nci: '0x0000000100'
+idLength: 32
+tac: 1                      # tracking area: must exist in the AMF
+linkIp: 10.70.0.30          # simulated radio
+ngapIp: 10.70.0.30          # N2, control, to the AMF, SCTP 38412
+gtpIp: 10.70.0.30           # N3, user data, to the UPF, UDP 2152
+amfConfigs: [{ address: 10.70.0.20, port: 38412 }]
+slices: [{ sst: 1 }]
+ignoreStreamIds: true

@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Networking: Fundamentals, Subnetting, Switching, Routing and Troubleshooting"
-subtitle: "Documents 40, 41 and 42 (foundation edition)"
+subtitle: "Documents 40, 41 and 42"
 ---
 
 # Part A. Foundations
@@ -322,9 +322,187 @@ getent hosts api.example.com          # what APPLICATIONS see: includes /etc/hos
 
 `dig` ignores `/etc/hosts`, but applications do not. If `dig` and `getent` disagree, look there. `NXDOMAIN` = the name does not exist. `SERVFAIL` = the DNS server had a problem. Timeout = you did not reach it. Before a planned address change, reduce the TTL one day earlier.
 
-# Part E. Revise and prove it
+# Part E. Advanced switching and routing
 
-## 14. Interview questions with reasoning
+> **Labs in this part:** `labs/layer2_lab.sh` (LACP, STP) and `labs/routing_lab.sh` (OSPF, BGP, VRRP, PAT) were **tested**: the first in an Ubuntu 24.04 VM, the second with FRRouting in network namespaces. Huawei VRP commands are **illustrative**: they follow the general VRP style, but views and options differ between models and versions. Check them in the command reference of your device.
+
+## 14. Two cables, one connection: LACP
+
+**One sentence:** link aggregation joins several cables into one logical connection, and LACP (*Link Aggregation Control Protocol*, 802.3ad/802.1AX) checks that both ends agree.
+
+> **Analogy.** Two lanes on one road. If one lane is closed, the traffic uses the other. But one single car does not become faster because there are two lanes: **one connection normally uses one cable**.
+
+**Tested output:**
+
+```
+Bonding Mode: IEEE 802.3ad Dynamic link aggregation | MII Status: up | Number of ports: 2 | Partner Mac Address: 52:f4:3c:47:a6:ea
+one cable removed:
+... | Number of ports: 1 | ... | Slave Interface: port1 | MII Status: down | Slave Interface: port2 | MII Status: up
+1 packets transmitted, 1 received, 0% packet loss
+```
+
+**Read it:** `Number of ports: 2` is the important value. If it is 1 although both cables are connected, the ends do not agree. A partner MAC of `00:00:00:00:00:00` means that the switch does not speak LACP on these ports.
+
+| Huawei VRP (illustrative) | Linux |
+|---|---|
+| `interface Eth-Trunk 1` / `mode lacp` / `trunkport GigabitEthernet 0/0/1 to 0/0/2` | `mode 802.3ad` in netplan or `nmcli` |
+| `display eth-trunk 1` | `cat /proc/net/bonding/bond0` |
+
+Two cables to **two** switches need a special function (stack, M-LAG), or the simple mode `active-backup`.
+
+## 15. No loops: STP
+
+A ring of switches without protection repeats each broadcast for ever. In seconds, the network stops: a **broadcast storm**. **STP** (*Spanning Tree Protocol*) blocks one port and opens it only when another path fails.
+
+The switch with the *lowest* priority becomes the **root**. Set it by hand on the central switch. Otherwise the oldest switch may win by chance.
+
+**Tested output,** three switches in a triangle:
+
+```
+switch a: to-b: forwarding to-c forwarding
+switch b: to-a: forwarding to-c: forwarding
+switch c: to-a forwarding to-b: blocking
+cable a-b removed, the reserve path is open after 8 s (max age 6 s + 2 x forward delay 2 s in this lab; 20 + 2 x 15 s by default)
+switch c: to-a forwarding to-b: forwarding
+```
+
+**Lesson:** with the old standard values, this failure can take up to 50 seconds. **RSTP** (rapid) and **MSTP** (several VLAN groups) need normally about a second or less with point-to-point links. Never switch STP off "because it is slow".
+
+**Protection for ports to PCs:** *edge port* (starts at once) together with *BPDU protection* (the port is closed if somebody connects a switch).
+
+**Signs of a loop:** all lamps blink in the same rhythm, switch CPU 100%, `MAC flapping` in the log. First action: remove the last cable that was connected.
+
+## 16. Routers that talk to each other: OSPF and BGP
+
+![The routing lab](../assets/routing_lab.svg)
+
+**Static route:** you write the way by hand. Good for few networks. **Dynamic routing:** routers tell each other what they know, and calculate again after a failure.
+
+| | OSPF | BGP |
+|---|---|---|
+| Used | *Inside* one organisation | *Between* organisations, internet, large data centres |
+| Idea | Every router knows the complete map and calculates the cheapest path (Dijkstra) | Neighbours tell paths. *Policy* decides |
+| Neighbours | Found automatically in the area | Configured by hand, TCP 179 |
+| Speed | Quick | Slower, very many routes |
+| Key word | **Cost, area** | **AS number, AS path, filter** |
+
+**AS** (*Autonomous System*) = a network under one administration. **eBGP** = between two AS, **iBGP** = inside one.
+
+**Tested output, OSPF and BGP:**
+
+```
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface
+1.1.1.1           1 Full/Backup     0.450s             2.997s 10.0.13.1       to-r1
+2.2.2.2           1 Full/Backup     5.449s             2.665s 10.0.23.1       to-r2
+
+R1:  Known via "ospf", distance 110, metric 20, best
+     * 10.0.13.2, via to-r3
+
+BGP on R3 (the filter hides 10.99.0.0/16)
+*> 198.51.100.0/24  203.0.113.1        0             0 65020 i
+```
+
+**Read it.** `Full` = the neighbours have the same map. `Init` or `ExStart` for a long time = a problem: different area, mask, timers, authentication, or MTU. *Distance* 110 is the trust in the source: directly connected 0, static 1, OSPF 110 in FRR and Cisco. Huawei VRP calls it *preference*, with other values (OSPF 10, static 60).
+
+**A filter in both directions is a duty with BGP.** The provider also offered `10.99.0.0/16`, and our prefix list refused it. Without filters, a mistake of the partner becomes your outage, and your mistake becomes an outage of the internet.
+
+**Failure test:** 60 pings with 0.1 s distance, and the line R1–R3 was cut: **0% loss** in our lab, because both routers saw the dead link at once. If a media converter or provider network stands between them, the port stays "up", and OSPF waits for its *dead interval* (40 s by default). **BFD** (*Bidirectional Forwarding Detection*) finds this in less than a second.
+
+```
+# Huawei VRP, illustrative
+ospf 1 router-id 1.1.1.1
+ area 0
+  network 10.0.0.0 0.255.255.255          (this is a wildcard mask: 0 = must match)
+display ospf peer brief
+display ip routing-table 10.3.3.10
+```
+
+## 17. The gateway that does not die: VRRP
+
+A server knows only one default gateway. **VRRP** (*Virtual Router Redundancy Protocol*) gives two routers one shared address. The *master* answers, and the *backup* takes over.
+
+**Tested output:**
+
+```
+r1:  Status (v4) Master      r2:  Status (v4) Backup
+=== gateway R1 loses its LAN: 60 packets transmitted, 60 received, 0% packet loss
+r2:  Status (v4) Master
+```
+
+**A real fault from this lab.** In the first version, VRRP said "R1 is master", but `traceroute` showed the path through R2. The reason: Linux answers ARP questions for *every* address that it knows, on every interface, so the backup router also answered for the virtual address. The settings `arp_ignore=1` and `arp_announce=2` corrected it. **Lesson: a green status is a claim. The path is the proof.**
+
+**Second trap:** the master is alive, but its line to the outside is broken. VRRP does not notice it. *Track* the uplink, so that the priority falls.
+
+## 18. NAT and PAT
+
+**NAT** (*Network Address Translation*) changes an address. **PAT** (*Port Address Translation*, also "masquerade" or "NAT overload") lets many private hosts share one public address, by using different ports.
+
+**Tested output:**
+
+```
+no answer: the provider has no route back to 10.1.1.0/24
+--- after "masquerade" on R3
+64 bytes from 198.51.100.1: icmp_seq=1 ttl=62 time=0.163 ms
+```
+
+| Kind | Changes | Use |
+|---|---|---|
+| Source NAT / PAT | Sender | Office → internet |
+| Destination NAT | Receiver | Internet → server inside |
+| Static 1:1 | Both directions | Partner connections with overlapping networks |
+
+**Limits:** one public address has about 64,000 ports for each destination address and port. A payment gateway behind PAT with many short connections to one partner can use them up. NAT also hides the original sender. In an investigation you need the translation log. **NAT is not a firewall.**
+
+## 19. IPv6 without fear
+
+IPv6 addresses have 128 bits, written as eight groups: `2001:0db8:0020:0000:0000:0000:0000:0011` = `2001:db8:20::11`. Remove leading zeros, and replace *one* series of zero groups by `::`.
+
+| Range | Meaning |
+|---|---|
+| `2000::/3` | Public (global) |
+| `fe80::/10` | Link-local: only on this cable, every interface has one. Needs the interface: `ping fe80::1%eth0` |
+| `fc00::/7` | Private (ULA), normally `fd...` |
+| `ff00::/8` | Multicast. There is no broadcast |
+| `::1` | Loopback |
+
+A normal LAN is a **/64**. A site often receives a /48: 65,536 networks of size /64. **Neighbour Discovery** (ICMPv6) replaces ARP, so never block ICMPv6 completely. Addresses come from SLAAC (router announcement) or DHCPv6.
+
+**Security trap:** the firewall rules are perfect for IPv4, and IPv6 is open. `ss -ltn` shows `[::]:22`. nftables with the family `inet` covers both.
+
+## 20. Huawei VRP: the first commands (illustrative)
+
+| Goal | VRP | Cisco-style |
+|---|---|---|
+| Configuration mode | `system-view` | `configure terminal` |
+| Show | `display ...` | `show ...` |
+| Undo | `undo ...` | `no ...` |
+| Interfaces | `display interface brief` | `show ip interface brief` |
+| Actual configuration of this place | `display this` | none |
+| Access port | `port link-type access`, `port default vlan 20` | `switchport access vlan 20` |
+| Trunk | `port link-type trunk`, `port trunk allow-pass vlan 10 20` | `switchport trunk allowed vlan 10,20` |
+| MAC, ARP | `display mac-address`, `display arp` | `show mac address-table`, `show arp` |
+| Neighbours | `display lldp neighbor brief` | `show lldp neighbors` |
+| Log | `display logbuffer` | `show logging` |
+| Save | `save` | `copy run start` |
+
+On some modern data centre devices, changes need **`commit`** before they are active. **Read-only commands (`display`) are safe. `system-view` is the door to changes: enter only with approval.** For practice, use Huawei's simulator eNSP/eNSP Pro if you have access, or the FRR and Linux labs here.
+
+## 21. Wireshark in ten lines
+
+Capture on the server, read on your PC: `tcpdump -ni eth0 -s 128 -c 5000 -w /tmp/c.pcap host 192.0.2.10 and port 443`. `-s 128` keeps only headers: less data, fewer secrets. **A capture can contain customer data: approval, protected storage, deletion.**
+
+| Display filter | Shows |
+|---|---|
+| `tcp.flags.syn==1 && tcp.flags.ack==0` | Attempts to connect |
+| `tcp.analysis.retransmission` | Lost packets |
+| `tcp.flags.reset==1` | Refused or ended connections |
+| `tcp.analysis.zero_window` | The *receiver* is overloaded, not the network |
+| `dns.flags.rcode != 0` | DNS errors |
+| `tls.alert_message` | TLS problems |
+
+# Part F. Revise and prove it
+
+## 22. Interview questions with reasoning
 
 **Q1. Users say "the network is slow".** I ask for one example: who, to what, since when. Then I separate the parts with `curl -w '%{time_namelookup} %{time_connect} %{time_appconnect} %{time_starttransfer}\n' -o /dev/null -s URL`. High *connect* time is the network. High *time to first byte* with a fast connect is the application or database. Then I do not discuss opinions, but numbers.
 
@@ -332,13 +510,13 @@ getent hosts api.example.com          # what APPLICATIONS see: includes /etc/hos
 
 **Q3. How would you separate a payment platform's network?** Zones: public (load balancer, WAF), application, database, management (iBMC, hypervisor), partner links. Default deny between zones, and only listed flows allowed. Management is reachable only through a bastion with MFA. The cost is more rules to maintain, so I keep the rules in Git with an owner for each.
 
-## 15. Assessment
+## 23. Assessment
 
 Without notes: (1) ten subnet questions at level 3 in 15 minutes, with at least 9 correct; (2) draw the path of a packet from an app server to a database in another VLAN, with MAC and IP addresses at each hop; (3) build two VLANs with inter-VLAN routing in a simulator such as Huawei eNSP, GNS3 or EVE-NG; (4) change `network_lab.sh` to create one new fault, and write its diagnosis.
 
-# What comes next
+# Related documents
 
-This is the foundation edition. Still to be written in later deliverables: full OSPF, BGP and VRRP labs, IPsec, load balancers, and Document 43 (DNS, DHCP, NTP and LDAP servers). See `PROGRESS.md`.
+Document 43: DNS, DHCP, NTP, LDAP, RADIUS, SNMP, VPN and IPsec. Document 46: reverse proxies and load balancers. Document 45: segmentation and firewalls.
 
 # References
 

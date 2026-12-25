@@ -4,11 +4,11 @@
 
 | # | Content | Documents | Status |
 |---|---|---|---|
-| **1** | Foundations, in the order you requested: competency matrix, server lifecycle, Linux, SSH, networking, database and storage | 00, 16, 17, 18, 29, 30, 31–33, 39, 40–42 (foundation), 44 (foundation) | **Done** |
+| **1** | Foundations, in the order you requested: competency matrix, server lifecycle, Linux, SSH, networking, database and storage | 00, 16, 17, 18, 29, 30, 31–33, 39, 40–42, 44 | **Done** |
 | 2 | Mobile money: products, transaction architecture, reconciliation, troubleshooting runbooks | 19, 20, 23, 24 | **Done** |
 | 3 | Mobile apps, data analysis, business analytics | 21, 22, 25 | **Done** |
-| 4 | Operating systems and platforms | 34–38, 43, 45, 49 | Next |
-| 5 | Automation, CI/CD, application deployment | 02, 03, 46, 47 | Planned |
+| 4 | Operating systems and platforms | 34–38, 43, 45, 49, supplement 16A, advanced part of 40–42 | **Done** |
+| 5 | Automation, CI/CD, application deployment | 02, 03, 46, 47 | Next |
 | 6 | Containers, monitoring, logging | 05, 06, 48 | Planned |
 | 7 | Security, DR, cloud, IT operations, enterprise runbooks | 04, 07, 08, 09, 10, 11 | Planned |
 | 8 | Integration, projects, interviews, glossary, final gap check | 12–15, 26–28, 50 | Planned |
@@ -30,13 +30,21 @@ The status of each document is in the workbook, sheet *Coverage*.
 | Database optimization O1–O9: partitioning, materialized view, trigger, batch procedure, migration, isolation levels, replication and failover, pooling, Redis | PostgreSQL 16, PgBouncer, Redis 7 | Pass |
 | Data analysis with pandas, business queries B1–B8 | Python 3.12, pandas 3 | Pass, the planted outage was found without hints |
 | Four TLS certificate faults | OpenSSL 3, curl | Pass |
+| OSPF, BGP, VRRP and PAT with failures | FRRouting, network namespaces | Pass. A wrong ARP answer of the backup router was found and corrected |
+| LACP and STP | Ubuntu 24.04 VM | Pass |
+| DNS, DHCP, NTP, LDAP | BIND 9.18, Kea, chrony, OpenLDAP | Pass |
+| Hardening: audit, apply, undo, lock-out protection | Ubuntu 24.04 VM | Pass, 8 findings reduced to 3 |
+| RPM and SELinux tools | Oracle Linux 9.9 container | Pass |
+| System identification | Containers of Rocky 9, Oracle 9, Debian 12, Ubuntu 24.04, openSUSE 15.6, openEuler 24.03 | Pass |
+| Windows health script | PowerShell 7.4 on Linux, without the Windows-only checks | Pass, partly |
+| Redfish inventory | Built-in simulator | Pass, simulated data only |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
-**Not tested:** Android and iOS builds, any other distribution (including openEuler and the RHEL family), ARM64, Proxmox itself, Huawei hardware, iBMC, VRP switches, Windows and Oracle. Commands for these are marked in the documents.
+**Not tested:** Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.
 
 ## Open points
 
 1. The text of both job descriptions is missing. The matrix uses the responsibilities in your written request.
 2. Huawei-specific details marked **[VERIFY]** must be checked in the manual of your model.
-3. The official PostgreSQL 16 pages on memory, point-in-time recovery, locking, client authentication, vacuuming and synchronous replication were opened, and the main statements in Document 18 were compared with them. The openEuler 24.03 LTS SP2 release notes were opened, but not its administrator guide. Huawei's support site refused automated access (HTTP 403), so open the Huawei links in your browser and check those details yourself. Other reference links were not opened.
+3. The official PostgreSQL 16 pages on memory, point-in-time recovery, locking, client authentication, vacuuming and synchronous replication were opened, and the main statements in Document 18 were compared with them. For openEuler 24.03 LTS SP3, the official pages on installation, Kickstart, hardening, SysCare, sysmonitor, A-Tune and KAE were opened. Huawei's support site refused automated access (HTTP 403), so open the Huawei links in your browser and check those details yourself. Other reference links were not opened.
 4. The sheet *To Confirm* lists 12 facts about your real environment. Fill it in from authorised sources, and **not in this public repository**.

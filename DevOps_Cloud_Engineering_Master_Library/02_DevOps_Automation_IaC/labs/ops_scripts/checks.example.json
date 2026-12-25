@@ -1,0 +1,7 @@
+[
+  {"name": "Disk", "command": ["python3", "disk_report.py"]},
+  {"name": "CPU and memory", "command": ["bash", "cpu_mem_check.sh"]},
+  {"name": "Services", "command": ["python3", "service_check.py", "services.example.json"]},
+  {"name": "Database", "command": ["bash", "db_check.sh"]},
+  {"name": "Certificates", "command": ["python3", "cert_check.py", "/etc/ssl/wallet/web.crt"]}
+]

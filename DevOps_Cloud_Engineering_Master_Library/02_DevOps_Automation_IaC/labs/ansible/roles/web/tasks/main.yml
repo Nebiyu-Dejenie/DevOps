@@ -1,0 +1,37 @@
+---
+- name: Directory for the certificate
+  ansible.builtin.file:
+    path: /etc/ssl/wallet
+    state: directory
+    mode: "0755"
+
+- name: Self-signed certificate for the lab (production uses the company CA)
+  ansible.builtin.command:
+    cmd: >-
+      openssl req -x509 -newkey ec -pkeyopt ec_paramgen_curve:prime256v1 -nodes -days 30
+      -subj /CN={{ web_server_name }} -addext subjectAltName=DNS:{{ web_server_name }}
+      -keyout /etc/ssl/wallet/web.key -out /etc/ssl/wallet/web.crt
+    creates: /etc/ssl/wallet/web.crt
+  notify: Reload nginx
+
+- name: Web server configuration
+  ansible.builtin.template:
+    src: wallet.conf.j2
+    dest: /etc/nginx/conf.d/wallet.conf
+    mode: "0644"
+  notify: Reload nginx
+
+- name: The complete nginx configuration is valid
+  ansible.builtin.command: nginx -t
+  changed_when: false
+  when: not ansible_check_mode
+
+- name: Nginx runs and starts at boot
+  ansible.builtin.service:
+    name: nginx
+    state: started
+    enabled: true
+  when: not ansible_check_mode
+
+- name: Changes are active before the test
+  ansible.builtin.meta: flush_handlers

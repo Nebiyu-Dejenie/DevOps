@@ -1,0 +1,46 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Private, encrypted and versioned bucket for backups (checked with cfn-lint, not deployed)
+Parameters:
+  Environment:
+    Type: String
+    AllowedValues: [test, prod]
+  KeepDays:
+    Type: Number
+    Default: 35
+    MinValue: 7
+Conditions:
+  IsProd: !Equals [!Ref Environment, prod]
+Resources:
+  Backup:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault: { SSEAlgorithm: aws:kms }
+      PublicAccessBlockConfiguration: { BlockPublicAcls: true, BlockPublicPolicy: true, IgnorePublicAcls: true, RestrictPublicBuckets: true }
+      VersioningConfiguration: { Status: Enabled }
+      LifecycleConfiguration:
+        Rules:
+          - Id: remove-old-versions
+            Status: Enabled
+            NoncurrentVersionExpiration: { NoncurrentDays: !If [IsProd, !Ref KeepDays, 7] }
+      Tags:
+        - { Key: environment, Value: !Ref Environment }
+        - { Key: owner, Value: platform-team }
+  BackupPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref Backup
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: OnlyEncryptedConnections
+            Effect: Deny
+            Principal: "*"
+            Action: s3:*
+            Resource: [!GetAtt Backup.Arn, !Sub "${Backup.Arn}/*"]
+            Condition: { Bool: { "aws:SecureTransport": "false" } }
+Outputs:
+  BucketName: { Value: !Ref Backup }

@@ -1,0 +1,6 @@
+# Normal settings. Secrets are in vault.yml, encrypted with: ansible-vault encrypt group_vars/wallet/vault.yml
+wallet_api_version: "1.0.0"
+wallet_api_source: "{{ playbook_dir }}/../../../17_Mobile_Money_Fintech/labs/wallet_api"
+wallet_api_database_url: "{{ vault_database_url }}"
+wallet_api_callback_secret: "{{ vault_callback_secret }}"
+web_server_name: wallet.bank.lab

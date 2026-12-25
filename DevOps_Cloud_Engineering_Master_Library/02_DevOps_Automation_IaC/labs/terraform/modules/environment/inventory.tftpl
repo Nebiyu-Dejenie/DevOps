@@ -1,0 +1,10 @@
+# created by Terraform, do not edit by hand
+[wallet]
+%{ for i, ip in servers ~}
+${name}-app${i + 1} ansible_host=${ip}
+%{ endfor ~}
+
+[wallet:vars]
+env_name=${name}
+wallet_api_port=${port}
+log_days=${log_days}

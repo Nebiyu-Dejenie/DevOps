@@ -1,0 +1,7 @@
+digraph g { graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",fillcolor="#E8F0FA",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.15,0.08"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10]; rankdir=LR;
+u [label="Users",fillcolor="#F3F5F7"]; adm [label="Administrators\nVPN + MFA",fillcolor="#F3F5F7"];
+subgraph cluster_d { label="Zone DMZ"; color="#1F4E79"; style=rounded; px [label="6 Reverse proxy\nTLS, HAProxy/Nginx",fillcolor="#FFE8C2"]; j [label="12 Jump server",fillcolor="#FFE8C2"]; }
+subgraph cluster_a { label="Zone application"; color="#1F4E79"; style=rounded; w [label="1 Web server"]; ap [label="4 Application server"]; api [label="5 API server"]; }
+subgraph cluster_b { label="Zone data"; color="#1F4E79"; style=rounded; db [label="3 Database",fillcolor="#DDF0DD"]; bk [label="10 Backup server",fillcolor="#DDF0DD"]; }
+subgraph cluster_m { label="Zone management"; color="#1F4E79"; style=rounded; dns [label="7 DNS, DHCP, NTP"]; mon [label="8 Monitoring"]; log [label="9 Log server"]; win [label="2 Windows Server\nActive Directory"]; hv [label="11 Virtualization host"]; }
+u->px [label="443"]; px->w; px->ap; px->api; api->db [label="5432"]; ap->db; db->bk [label="backup server pulls"]; adm->j [label="22, MFA"]; j->ap [label="22"]; j->hv [label="management"]; mon->api [label="reads metrics"]; api->log [label="6514 TLS"]; hv->dns [style=invis]; dns->win [style=invis]; }

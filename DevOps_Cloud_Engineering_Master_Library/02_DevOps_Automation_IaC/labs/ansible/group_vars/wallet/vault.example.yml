@@ -1,0 +1,3 @@
+# Example only. Create vault.yml with your own LAB values and encrypt it before the first commit.
+vault_database_url: "postgresql://wallet:CHANGE_ME@db.bank.lab/wallet_training"
+vault_callback_secret: "CHANGE_ME"

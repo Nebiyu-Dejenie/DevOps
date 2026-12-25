@@ -1,0 +1,21 @@
+---
+- name: Wallet application servers
+  hosts: wallet
+  become: true
+  serial: 1                      # one server after the other: a rolling deployment
+  max_fail_percentage: 0         # stop at the first broken server, the others keep working
+  roles:
+    - common
+    - wallet_api
+    - web
+  post_tasks:
+    - name: The service answers through the web server
+      ansible.builtin.uri:
+        url: "https://{{ web_server_name }}/health/ready"
+        ca_path: /etc/ssl/wallet/web.crt
+        return_content: true
+      register: ready
+      retries: 10
+      delay: 2
+      until: ready.status == 200
+      when: not ansible_check_mode

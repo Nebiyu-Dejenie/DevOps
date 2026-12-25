@@ -1,0 +1,12 @@
+// Illustrative declarative pipeline. Not run on a Jenkins server.
+pipeline {
+  agent { docker { image 'python:3.12-slim' } }
+  options { timeout(time: 20, unit: 'MINUTES'); disableConcurrentBuilds(); buildDiscarder(logRotator(numToKeepStr: '30')) }
+  stages {
+    stage('Test')    { steps { dir('demo') { sh 'python -m unittest -q test_fees.py' } } }
+    stage('Package') { steps { sh 'tar -czf "fees-${BUILD_NUMBER}.tar.gz" --exclude="test_*" -C demo .'; archiveArtifacts artifacts: 'fees-*.tar.gz', fingerprint: true } }
+    stage('Approve') { when { branch 'main' }; steps { input message: 'Deploy to production?', submitter: 'release-managers' } }
+    stage('Deploy')  { when { branch 'main' }; steps { withCredentials([sshUserPrivateKey(credentialsId: 'deploy-key', keyFileVariable: 'KEY')]) { sh 'echo "ansible-playbook --private-key $KEY site.yml"' } } }
+  }
+  post { failure { echo 'Inform the team channel with the link to this build' } }
+}

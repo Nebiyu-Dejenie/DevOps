@@ -187,7 +187,11 @@ The scheduler divides time by weight. `nice` changes the weight, cgroups (`CPUWe
 
 # Self-test
 
-1. Which command shows inodes? 2. Exit code 137: what happened? 3. Difference between `enable` and `start`? 4. Write a command that shows the 10 largest files under `/var`, only on this filesystem. 5. Why can `rpm -V` print nothing?
+1. Which command shows inodes?
+2. Exit code 137: what happened?
+3. Difference between `enable` and `start`?
+4. Write a command that shows the 10 largest files under `/var`, only on this filesystem.
+5. Why can `rpm -V` print nothing?
 
 *Answers:* 1. `df -i`. 2. Ended by KILL, often memory. 3. At boot / now. 4. `sudo find /var -xdev -type f -printf '%s %p\n' | sort -rn | head`. 5. Everything is unchanged.
 

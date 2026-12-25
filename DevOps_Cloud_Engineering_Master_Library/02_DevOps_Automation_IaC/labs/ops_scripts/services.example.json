@@ -1,0 +1,5 @@
+[
+  {"name": "wallet API ready", "kind": "http", "target": "http://127.0.0.1:8085/health/ready", "contains": "ready", "max_ms": 500},
+  {"name": "database port", "kind": "tcp", "target": "127.0.0.1:5432"},
+  {"name": "web server process", "kind": "systemd", "target": "nginx"}
+]

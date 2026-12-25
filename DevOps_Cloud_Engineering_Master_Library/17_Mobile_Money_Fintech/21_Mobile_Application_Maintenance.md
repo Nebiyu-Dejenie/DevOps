@@ -139,7 +139,12 @@ Fatal Exception: java.lang.NullPointerException
 App 4.2.1 (421) | Android 11 | model X | free memory 180 MB | 312 users in 24 h
 ```
 
-1. *Type:* a value was missing. 2. *First line of our own code:* `HistoryAdapter.kt:48`, the history screen. 3. *Pattern:* only version 4.2.1. 4. *Hypothesis:* since the backend release, the field "receiver name" can be empty for bill payments. 5. *Test:* call the history API for such a customer. 6. *Quick action:* the backend sends an empty text instead of null. This helps every phone within minutes, without a store release.
+1. *Type:* a value was missing.
+2. *First line of our own code:* `HistoryAdapter.kt:48`, the history screen.
+3. *Pattern:* only version 4.2.1.
+4. *Hypothesis:* since the backend release, the field "receiver name" can be empty for bill payments.
+5. *Test:* call the history API for such a customer.
+6. *Quick action:* the backend sends an empty text instead of null. This helps every phone within minutes, without a store release.
 
 **Symbolication:** store builds have shortened names such as `a.b.c()`. The *mapping file* (Android R8) or *dSYM file* (iOS) translates them. Without this file, the report is unreadable. It must be stored with every release.
 

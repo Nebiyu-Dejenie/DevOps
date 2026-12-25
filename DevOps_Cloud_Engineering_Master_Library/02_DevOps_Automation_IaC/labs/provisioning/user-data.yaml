@@ -1,0 +1,21 @@
+#cloud-config
+# First start of a cloud image (Ubuntu). Replace the key. Checked with: cloud-init schema --config-file user-data.yaml
+hostname: app1
+fqdn: app1.bank.lab
+timezone: Africa/Addis_Ababa
+users:
+  - name: labadmin
+    groups: [sudo]
+    shell: /bin/bash
+    sudo: "ALL=(ALL) NOPASSWD:ALL"          # only for the lab: Ansible continues from here
+    ssh_authorized_keys: ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIReplaceThisWithYourOwnPublicKey000000000 lab"]
+ssh_pwauth: false
+disable_root: true
+package_update: true
+packages: [python3, chrony, nftables]
+write_files:
+  - path: /etc/motd
+    content: "Lab server, created by cloud-init. Changes only through Git.\n"
+runcmd:
+  - [systemctl, enable, --now, chrony]
+final_message: "ready after $UPTIME seconds"

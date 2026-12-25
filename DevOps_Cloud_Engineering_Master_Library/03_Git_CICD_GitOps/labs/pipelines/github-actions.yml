@@ -1,0 +1,51 @@
+# Copy to .github/workflows/release.yml. Syntax checked with actionlint, not run on GitHub.
+name: build and deploy
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read                    # the smallest right; add more only for one job
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false         # never stop a running deployment in the middle
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4   # production: pin to a full commit SHA
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest -q test_fees.py
+        working-directory: demo
+  build:
+    needs: test
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          tar -czf "fees-${GITHUB_SHA::12}.tar.gz" --exclude='test_*' -C demo .
+          sha256sum fees-*.tar.gz > checksums.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: package
+          path: |
+            fees-*.tar.gz
+            checksums.txt
+          retention-days: 30
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment: production         # approval rule and secrets are set in the repository settings
+    permissions:
+      id-token: write               # short-lived cloud login (OIDC) in place of a stored key
+      contents: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: package
+      - run: sha256sum -c checksums.txt
+      - run: echo "deploy with Ansible or change the version in the GitOps repository"

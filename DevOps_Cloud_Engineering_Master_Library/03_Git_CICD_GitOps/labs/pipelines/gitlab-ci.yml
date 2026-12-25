@@ -1,0 +1,21 @@
+# Copy to .gitlab-ci.yml. Illustrative: YAML checked, not run on a GitLab server.
+stages: [test, security, build, deploy]
+default: { image: "python:3.12-slim", interruptible: true }
+unit:
+  stage: test
+  script: [cd demo, python -m unittest -q test_fees.py]
+include:
+  - template: Jobs/Secret-Detection.gitlab-ci.yml
+secret_detection: { stage: security }
+package:
+  stage: build
+  rules: [{ if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH }]
+  script: ['tar -czf "fees-$CI_COMMIT_SHORT_SHA.tar.gz" --exclude="test_*" -C demo .']
+  artifacts: { paths: ["fees-*.tar.gz"], expire_in: 30 days }
+production:
+  stage: deploy
+  rules: [{ if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH, when: manual }]
+  resource_group: production        # one deployment at a time
+  interruptible: false
+  environment: { name: production, url: "https://wallet.bank.lab" }
+  script: ['echo "deploy fees-$CI_COMMIT_SHORT_SHA.tar.gz"']

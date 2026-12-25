@@ -25,6 +25,7 @@ The status of each document is in the workbook, sheet *Coverage*.
 | SSH lab | OpenSSH 9.6, Ubuntu 24.04 | Pass |
 | Network lab with VLAN tags | Ubuntu 24.04 VM, kernel 6.8 | Pass |
 | LVM, RAID, service, incident simulator, server health check | Ubuntu 24.04 VM, kernel 6.8 | Pass |
+| Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
 **Not tested:** any other distribution (including openEuler and the RHEL family), ARM64, Proxmox itself, Huawei hardware, iBMC, VRP switches, Windows and Oracle. Commands for these are marked in the documents.
 

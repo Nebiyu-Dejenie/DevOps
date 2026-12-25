@@ -10,6 +10,10 @@ A study library for mobile money maintenance, enterprise infrastructure and DevO
 2. Open [the competency workbook](00_Master_Roadmap/Competency_Matrix_and_Tracker.xlsx) and look at the sheets *Start* and *To Confirm*.
 3. Begin with [Linux](01_Linux_Infrastructure/16_Linux_System_Administration.md), chapter 1.
 
+## Use it every day
+
+Open [the Daily engineer app](10_Daily_Operations_Handbook/daily_app/index.html) in a browser (download the folder first, because GitHub shows only the code). It gives today's topic, a timer, flashcards, 14 incident drills, the shift checks with a report, and your skill record. After a change to a flashcard CSV, run `python3 build_cards.py` in that folder.
+
 ## Written documents (each as .md, .docx and .pdf)
 
 | Document | Topic | Labs |

@@ -9,6 +9,24 @@ Everything in the checks is **read-only**. Limits marked *(agree)* are only star
 
 **The golden rule: compare with normal.** A value without a baseline has no meaning. Write down yesterday's value beside today's.
 
+# Use the daily app
+
+The folder `10_Daily_Operations_Handbook/daily_app` contains a small app, **Daily engineer**. Open `index.html` in a browser. It turns this handbook and the study plan into one daily routine:
+
+| Part | What you do | What it does for you |
+|---|---|---|
+| Today | Choose 3 hours, 90, 40 or 10 minutes. Start the timer | Gives the topic, the lab and the question that proves it |
+| Cards | Say the answer, then turn the card | Forgotten cards return the same day, known cards later |
+| Incident | Collect evidence, name the cause, choose the safe step | Scores you, and warns you about harmful actions |
+| Shift | Record the nine morning checks as numbers | Shows the last value beside today's, and writes the report |
+| Proof | Set a skill level and add the evidence | Does not count level 2 or higher without evidence |
+
+**The loop is the important part.** What you could not explain today is the first question tomorrow. An incident below 80 points becomes a card.
+
+**A good working day:** *before work*, 10 cards. *First 30 minutes*, the Shift page. *During the day*, one line for each problem. *Before you leave*, the report. *In the evening*, the study steps. On a bad day, use the 10-minute mode.
+
+**Privacy:** write only numbers and general words. No customer data, server names, addresses, passwords or company procedures. When the app is opened as a file, the record stays in that browser. Use *Proof, Copy backup* every week.
+
 # 1. Morning opening checks (about 30 minutes)
 
 | # | Check | Why | Command or tool | Healthy | Abnormal → next step | Escalate to |

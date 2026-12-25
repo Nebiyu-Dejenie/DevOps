@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Daily engineer</title>
+<meta name="claude:search" content="A daily training and work companion for Linux, database, network and mobile-money operations engineers. It gives a timed study plan, spaced-repetition flashcards, interactive incident drills, a subnet quiz, a shift checklist that compares with yesterday, and a skill record that needs evidence. Deep blue page with a day timeline. Also: study planner, habit tracker, on-call simulator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--up:#113355;--line:#2b557e;--ink:#fff;--soft:#b9d3e8;--sky:#8fd3ff;--pink:#ff5c8a;--deep:#061a2e}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+header,main{padding-inline:max(5vw,16px);max-width:1360px;margin-inline:auto}
+header{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-block:14px;justify-content:space-between}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--soft);text-decoration:none;padding:9px 13px;min-height:44px;border-radius:8px}
+nav a[aria-current]{color:var(--deep);background:var(--sky);font-weight:600}
+#sync{color:var(--soft);font-size:14px}
+main{padding-block:12px 72px}
+h1{font-weight:300;font-size:clamp(34px,6vw,52px);line-height:1.05;margin:10px 0 8px;text-wrap:balance}
+h2{font-weight:600;font-size:22px;line-height:1.2;margin:0 0 10px}
+h3{font-weight:600;font-size:17px;margin:18px 0 6px}
+p{margin:0 0 12px;max-width:68ch}.soft{color:var(--soft)}small{font-size:14px;color:var(--soft)}
+button,.btn{font:inherit;font-weight:600;color:var(--ink);background:none;border:1px solid var(--sky);border-radius:8px;min-height:44px;padding:8px 16px;cursor:pointer;text-align:start}
+button:hover{background:#1c4670}button.go{background:var(--pink);border-color:var(--pink);color:var(--deep)}button.go:hover{background:#ff82a5}
+button[aria-pressed=true]{background:var(--sky);color:var(--deep)}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+input,textarea,select{font:inherit;font-size:16px;color:var(--ink);background:var(--deep);border:1px solid var(--line);border-radius:8px;padding:10px;width:100%;min-height:44px}
+textarea{min-height:76px;resize:vertical}label{display:block;margin-bottom:12px}label>span{display:block;margin-bottom:4px;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-block:12px}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+section{border-top:1px solid var(--line);padding-top:22px;margin-top:30px}
+.two>section{margin-top:26px}
+pre{overflow-x:auto;background:var(--deep);padding:12px 14px;border-radius:8px;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;margin:6px 0 14px}
+code{font:.92em ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+/* the day as one strip: width = minutes */
+.day{display:flex;gap:4px;margin:20px 0 6px;height:clamp(150px,24vw,230px)}
+.day button{position:relative;border:0;border-radius:4px;background:var(--up);padding:12px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;line-height:1.2;min-width:86px;white-space:nowrap}.day button[aria-pressed=true]{background:var(--up);color:var(--ink)}
+.day button::before{content:"";position:absolute;inset:auto 0 0 0;height:var(--p,0%);background:#1f5f91}
+.day button>*{position:relative}.day b{font-size:clamp(17px,2vw,24px);font-weight:300}
+.day .done::before{height:100%;background:var(--sky)}.day button.done{color:var(--deep)}
+.day .now{box-shadow:inset 0 0 0 3px var(--pink)}
+.clock{font-size:clamp(46px,9vw,76px);font-weight:300;line-height:1;font-variant-numeric:tabular-nums}
+.face{background:var(--up);border-radius:12px;padding:clamp(18px,4vw,36px);min-height:230px;display:flex;flex-direction:column;justify-content:center}
+.face .q{font-size:clamp(21px,3vw,28px);line-height:1.25;font-weight:400}
+.face .an{color:var(--sky);font-size:19px;margin-top:14px}
+.cmds{display:grid;gap:8px}.cmds button{font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;border-color:var(--line);overflow-wrap:anywhere}
+.term{background:var(--deep);border-radius:12px;padding:14px;min-height:260px}.term pre{padding:0;margin:0 0 14px}.term .c{color:var(--sky)}.term .x{color:var(--pink);font:inherit;white-space:normal}
+.heat{display:grid;grid-template-columns:repeat(28,minmax(0,1fr));gap:4px;max-width:760px}.heat i{aspect-ratio:1;border-radius:3px;background:var(--up)}.heat i[data-l="1"]{background:#24618f}.heat i[data-l="2"]{background:#4e9fd1}.heat i[data-l="3"]{background:var(--sky)}.heat i.t{outline:2px solid var(--pink)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:22px 0}.nums b{display:block;font-size:clamp(28px,5vw,46px);font-weight:300;line-height:1.1}
+.bar{height:12px;background:var(--up);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--sky)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:6px 18px;border-top:1px solid var(--line);padding:14px 0;align-items:center}
+.item .full{grid-column:1/-1}.seg{display:flex;gap:4px}.seg button{padding:6px 9px;font-size:14px;flex:1;text-align:center}
+.item input{max-width:100%}.warn{color:var(--pink)}
+.tick{display:flex;gap:10px;align-items:start;margin:0;padding:8px 0}.tick input{width:22px;min-height:22px;height:22px;margin:2px 0;flex:none;accent-color:var(--sky)}
+.out{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--up);border-radius:8px;padding:14px;margin-top:10px}
+#say{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--sky);color:var(--deep);padding:10px 16px;border-radius:8px;font-weight:600;max-width:92vw}#say:empty{display:none}
+@media(max-width:760px){nav a{padding-inline:9px}.two{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.item{grid-template-columns:minmax(0,1fr)}.heat{grid-template-columns:repeat(14,minmax(0,1fr))}
+.day{flex-direction:column;height:auto}.day button{flex:none!important;width:100%;min-height:54px;flex-direction:row;align-items:center}.day button::before{inset:0 auto 0 0;height:100%;width:var(--p,0%)}.day .done::before{width:100%}.day b{font-size:22px}}
+</style></head><body>
+<header><nav aria-label="Sections"><a href="#today">Today</a><a href="#cards">Cards</a><a href="#incident">Incident</a><a href="#shift">Shift</a><a href="#proof">Proof</a></nav><span id="sync" role="status">Loading your record</span></header>
+<main id="main"></main><div id="say" role="status"></div>
+<script src="content.js"></script><script src="cards.js"></script><script src="app.js"></script>
+</body></html>

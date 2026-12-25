@@ -159,7 +159,7 @@ spec:
 | Delete the pod `udr-0` | Same name, same disk, record still there | The partners do not need a new configuration |
 | Copy says *not ready* | Taken out of the service, **not** restarted | `0/1 Running` is not a crash. Ask the function why |
 | Update both copies under load | 1,921 requests, **0 errors** | Only because the program first says *not ready* and stops 8 seconds later |
-| A forbidden pod asks the database | **First it got an answer!** The rule existed, but the network plug-in did not enforce it on this machine. With `kube-router-firewall.yaml` (Document 05): *timed out* | A rule in the list is not protection. **Test with a forbidden client.** And a forgotten rule looks like a dead server |
+| A forbidden pod asks the database | **First it got an answer!** The rule existed, but the network plug-in did not enforce it on this machine. With `kube-router-firewall.yaml` (Document 05): *Connection refused* | A rule in the list is not protection. **Test with a forbidden client.** And a forgotten rule looks like a stopped program (other plug-ins: like a timeout) |
 | Third copy, only two nodes | `Pending`: *didn't match pod anti-affinity rules* | "Never on one node" needs a spare node |
 | Node 1 in maintenance | Its copy waits: *volume node affinity conflict* | **A local disk does not move.** One copy is left for the whole maintenance |
 | Node 2 in maintenance too | *Cannot evict pod as it would violate the pod's disruption budget* | The budget protects you. Do not use force: repair the first node |

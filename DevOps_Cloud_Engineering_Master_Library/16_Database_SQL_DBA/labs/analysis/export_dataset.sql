@@ -1,0 +1,3 @@
+-- Read-only export for the Python lab (Document 22). No names and no phone numbers: an analysis rarely needs them.
+SET default_transaction_read_only = on;
+\copy (SELECT t.txn_id, t.txn_type, t.channel, t.src_wallet_id, t.amount, t.fee, t.status, t.failure_code, t.created_at AT TIME ZONE 'Africa/Addis_Ababa' AS created_at, t.completed_at AT TIME ZONE 'Africa/Addis_Ababa' AS completed_at, p.merchant_id FROM mm.transactions t LEFT JOIN mm.payments p USING (txn_id) WHERE t.txn_type NOT IN ('OPENING_BALANCE','REVERSAL') AND t.created_at >= '2026-04-01' ORDER BY 1) TO 'transactions.csv' WITH (FORMAT csv, HEADER)

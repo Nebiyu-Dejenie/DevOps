@@ -6,8 +6,8 @@
 |---|---|---|---|
 | **1** | Foundations, in the order you requested: competency matrix, server lifecycle, Linux, SSH, networking, database and storage | 00, 16, 17, 18, 29, 30, 31–33, 39, 40–42 (foundation), 44 (foundation) | **Done** |
 | 2 | Mobile money: products, transaction architecture, reconciliation, troubleshooting runbooks | 19, 20, 23, 24 | **Done** |
-| 3 | Mobile apps, data analysis, business analytics | 21, 22, 25 | Next |
-| 4 | Operating systems and platforms | 34–38, 43, 45, 49 | Planned |
+| 3 | Mobile apps, data analysis, business analytics | 21, 22, 25 | **Done** |
+| 4 | Operating systems and platforms | 34–38, 43, 45, 49 | Next |
 | 5 | Automation, CI/CD, application deployment | 02, 03, 46, 47 | Planned |
 | 6 | Containers, monitoring, logging | 05, 06, 48 | Planned |
 | 7 | Security, DR, cloud, IT operations, enterprise runbooks | 04, 07, 08, 09, 10, 11 | Planned |
@@ -27,9 +27,12 @@ The status of each document is in the workbook, sheet *Coverage*.
 | LVM, RAID, service, incident simulator, server health check | Ubuntu 24.04 VM, kernel 6.8 | Pass |
 | Demo wallet API (10 tests, 30 crossing transfers), partner timeout, signed callback | Python 3.12, PostgreSQL 16 | Pass. A real deadlock was found and corrected (Document 20, 5.5) |
 | Runbook queries R1–R10, reconciliation tool | PostgreSQL 16, Python 3.12 | Pass, 35 planted exceptions, bridge closes to zero |
+| Database optimization O1–O9: partitioning, materialized view, trigger, batch procedure, migration, isolation levels, replication and failover, pooling, Redis | PostgreSQL 16, PgBouncer, Redis 7 | Pass |
+| Data analysis with pandas, business queries B1–B8 | Python 3.12, pandas 3 | Pass, the planted outage was found without hints |
+| Four TLS certificate faults | OpenSSL 3, curl | Pass |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
-**Not tested:** any other distribution (including openEuler and the RHEL family), ARM64, Proxmox itself, Huawei hardware, iBMC, VRP switches, Windows and Oracle. Commands for these are marked in the documents.
+**Not tested:** Android and iOS builds, any other distribution (including openEuler and the RHEL family), ARM64, Proxmox itself, Huawei hardware, iBMC, VRP switches, Windows and Oracle. Commands for these are marked in the documents.
 
 ## Open points
 

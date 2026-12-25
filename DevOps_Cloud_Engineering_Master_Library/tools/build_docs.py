@@ -97,6 +97,7 @@ def main():
         for md in files:
             # Word and LibreOffice show PNG reliably, so the SVG links are replaced for these formats
             text = re.sub(r"\(\.\./assets/(\w+)\.svg\)", lambda m: f"({tmp / (m[1] + '.png')})" + image_width(tmp / f"{m[1]}.png"), md.read_text())
+            text = re.sub(r"\(\.\./assets/(\w+)\.png\)", lambda m: f"({ROOT / "assets" / (m[1] + '.png')})" + image_width(ROOT / "assets" / f"{m[1]}.png"), text)
             text = add_contents(text)
             docx = md.with_suffix(".docx")
             subprocess.run(["pandoc", "-f", "markdown-implicit_figures-yaml_metadata_block+yaml_metadata_block", "--syntax-highlighting=none" if modern() else "--no-highlight", "-o", str(docx)], input=text, text=True, check=True)

@@ -469,6 +469,52 @@ File: `labs/dba/tuning_lab.sql`. Question: the last ten payments of one wallet. 
 
 **Oracle in short:** `FETCH FIRST 10 ROWS ONLY`, `NVL()`, `SYSDATE`, and an empty string **is** `NULL`. See Document 18.
 
+## 14A. Design tables: normal forms, and when not to use SQL
+
+**One sentence:** normalisation means that each fact is stored in exactly **one** place.
+
+**Analogy.** If ten people keep their own copy of a phone list, a new number must be corrected ten times, and one person forgets it. One shared list has one correction.
+
+| Form | Rule in simple words | Broken when |
+|---|---|---|
+| First (1NF) | One value in each field | A column contains `coffee, sugar` |
+| Second (2NF) | Each column depends on the **whole** key | In (payment, product) you also store the payment date |
+| Third (3NF) | Each column depends on **nothing but** the key | The payment row contains the city of the shop |
+
+**Relationships:** one to many → the "many" side carries the foreign key. Many to many → a table between them (`pay_item`). One to one → usually the same table, or a separate one for optional or secret data.
+
+Lab: `psql -d mm_training -f labs/training_db/normalization_lab.sql`. **Tested output** (PostgreSQL 16, shortened):
+
+```text
+=== 2. Problem: one shop, two spellings, two totals
+ Jima   |  60.00
+ Jimma  | 200.00
+=== 3. Problem: delete one payment, lose the shop
+ shops_named_abay: 0
+=== 4. Three normal forms: each fact in one place
+ Abay Books | Bahir Dar | 300.00
+ Kaffa Shop | Jimma     | 260.00
+=== 5. Proof that nothing was lost
+ flat_sum 560.00 | new_sum 560.00 | payments_with_coffee 2
+=== 6. The database now refuses nonsense
+ERROR:  insert or update on table "pay" violates foreign key constraint "pay_shop_id_fkey"
+```
+
+**When to store a fact twice on purpose** (denormalisation): (1) history, for example the fee **at the time** of the payment; (2) reports, as a prepared table that can be built again; (3) a very hot total, with a check against the ledger. Write down which copy is the truth.
+
+**Relational or not?**
+
+| Kind | Examples | Strong at | Weak at | In mobile money |
+|---|---|---|---|---|
+| Relational | PostgreSQL, Oracle, MySQL, GaussDB | Rules, transactions, any question | Spreading writes over many servers | Ledger, wallets, customers |
+| Key-value | Redis | Very fast by key | Questions without the key | Sessions, limits, one-time codes |
+| Document | MongoDB | Changing structure | Relations between documents | Forms, product descriptions |
+| Search | OpenSearch, Elasticsearch | Text search | Exact truth, transactions | Logs |
+| Wide column | Cassandra, HBase | Huge numbers of writes | Joins, free questions | Event history |
+| Time series | Prometheus | Numbers over time | Single business records | Monitoring |
+
+**Rule:** money lives in the relational database. The others hold copies that you may lose and build again.
+
 # Revise and prove it
 
 ## 15. Memory notes

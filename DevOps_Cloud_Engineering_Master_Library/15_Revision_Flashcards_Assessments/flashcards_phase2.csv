@@ -1,0 +1,71 @@
+Question,Answer,Tag
+What must the app do after a timeout of a payment?,Ask for the state with the same idempotency key. Never send a new payment,payments
+What does PENDING mean?,The final result is unknown. Money may be reserved or in suspense,payments
+Why is a balanced ledger not a proof that all is right?,"Debit equals credit, but the wrong account may have received the money",payments
+How do you correct a wrong booking?,"With a new reversal entry, approved by a second person. Never by UPDATE",payments
+What is the outbox pattern?,Write the message to send in the same transaction as the payment. A worker sends it later,payments
+"Reconciliation finds: we have it, the partner does not. First thought?","Did it leave our system? Check time zone and cut-off, then ask the partner for the state",payments
+Refund or reversal?,A refund is a new business decision. A reversal undoes a technical or wrong booking,payments
+What is a suspense account?,A waiting place for money whose final target is not clear yet,payments
+Which number shows a payment fault earliest?,"Success rate per type and partner, compared with the same hour last week",payments
+Why can one merchant be a bottleneck?,"All bookings lock the same wallet row, so they run one after the other",payments
+"The app shows an error for all users, but the API is green inside. First idea?","Outside part: DNS, certificate, load balancer, partner of the login",mobile apps
+Only old app versions fail. What do you check?,"Changed API, removed TLS version or cipher, certificate pinning",mobile apps
+"What is certificate pinning, and its risk?",The app accepts only one known key. A new certificate can lock out all old apps,mobile apps
+Crash or ANR?,Crash: the app ends. ANR (Application Not Responding): Android app is blocked on its main thread,mobile apps
+Which information do you ask from a user with a problem?,"Time, app version, phone and system version, network, reference. Never the PIN",mobile apps
+What is the first check after a join for a report?,Row count and sum before and after. More rows means fan-out,data
+Average or median for transaction size?,"Median, because few large payments pull the average up",data
+What is a cohort?,"Customers with the same start, for example the same month of registration, followed over time",data
+How do you prove that a campaign worked?,Compare with a similar group that did not get it,data
+Which three things belong in each report?,"Definition of the number, period with time zone, source",data
+What must a playbook show on the second run?,changed=0,automation
+Terraform plan says 'must be replaced'. What do you do?,"Stop, read which attribute forces it. Never apply to see what happens",automation
+Where does the Terraform state belong?,In a protected remote place with a lock. It can contain secrets,automation
+What does set -euo pipefail do?,"Stops on an error, on an undefined variable, and on an error inside a pipe",automation
+How do you stop a job from running twice at once?,flock on a file,automation
+What is drift?,"The real system differs from the code, usually after a manual change",automation
+Why build an artifact only once?,Then exactly the tested thing goes to production,ci/cd
+How can the database survive a rollback of the application?,"Expand first, remove later. Both versions must work with the schema",ci/cd
+git revert or git reset on a shared branch?,revert: a new commit undoes the change. reset would rewrite the history of others,ci/cd
+A secret was pushed to Git. First step?,Change the secret now. Cleaning the history comes later,ci/cd
+What makes a canary release useful?,"Metrics per version, enough traffic, and an automatic stop",ci/cd
+Exit code 137?,"Killed by signal 9, usually the memory limit",containers
+Exit code 143?,"Ended by signal 15, a normal stop",containers
+CrashLoopBackOff: which command first?,kubectl logs POD --previous,containers
+Pod is Pending although the CPU is free. Why?,"The scheduler counts requests, not use. Also taints, volume zone, quota",containers
+Why must liveness not check the database?,A database fault would restart all pods at once,containers
+"A network policy exists, but all traffic still flows. Why?",The network plugin does not enforce policies. Always test the refused way,containers
+Service without endpoints?,"The selector does not match the labels, or no pod is ready",containers
+The four golden signals?,"Latency, traffic, errors, saturation",monitoring
+SLO 99.9 % means how much failure in 30 days?,About 43 minutes,monitoring
+What must each alert have?,"An owner, a next step, and a reason to wake a person",monitoring
+How do you notice that the monitoring is dead?,"Dead man's switch: an alert that must always arrive, checked from outside",monitoring
+Why is an average response time dangerous?,"It hides the slow customers. Use percentiles, for example p95",monitoring
+What does rate() do in Prometheus?,"Increase per second of a counter, and it handles restarts of the program",monitoring
+Authentication or authorisation?,Who are you? What may you do?,security
+Which findings of a scanner come first?,"Reachable from outside, known to be used by attackers, payment data behind it",security
+First steps with a hacked server?,"Separate it from the network, do not switch it off, save evidence, call security",security
+"WAF passes, is the application safe?",No. It is only one layer and knows only patterns,security
+Why short-lived database passwords from a vault?,"A stolen password is worthless after a short time, and each user is visible",security
+3-2-1 rule?,"3 copies, 2 kinds of media, 1 outside. Better plus: 1 that cannot be changed, 0 errors in the restore test",backup and recovery
+Why is a standby not a backup?,It copies a wrong DELETE within a second,backup and recovery
+Most dangerous mistake during a failover?,Two primaries. First make sure that the old one is off,backup and recovery
+What is measured in a drill?,RPO: lost time of data. RTO: time until customers can work,backup and recovery
+Health checks are green after a rebuild. May we open?,"Not before a business check: number of payments, ledger, comparison with the partner",backup and recovery
+Region or zone?,"A region is a place, a zone is a separate data centre part inside it",cloud
+Security group for a database?,Only the application group on the database port. Never 0.0.0.0/0,cloud
+Three quick ways to save money in the cloud?,"Remove unused things, right size, switch test systems off at night",cloud
+What belongs in every new account on the first day?,"MFA for the main user, budget alarm, audit log, no daily work with the main user",cloud
+Incident or problem?,Incident: service is disturbed now. Problem: the underlying cause,operations
+What is in the first message about an incident?,"Effect on customers, since when, who works on it, time of the next message",operations
+What belongs in every change?,"Reason, risk, test, way back, time limit for going back, check afterwards",operations
+Why no names in an RCA?,"People hide mistakes when they fear guilt, and then nobody repairs the system",operations
+Why is one expert a risk?,"If they are away, nobody can repair. Share by runbooks and exercises",operations
+"iBMC, SSH, application login: difference?","Hardware also when off, operating system, one function of the software",servers and systems
+x86 program on a TaiShan server?,Does not run directly. It needs an ARM64 version. Check with uname -m and file,servers and systems
+What do you check before a firmware update?,"Compatibility list, release notes, backup, way back, window, second node",servers and systems
+openEuler or EulerOS?,"Open community distribution, or Huawei's commercial system. Check support before use",servers and systems
+Server Core or Desktop Experience?,"Core: smaller attack surface, administered by PowerShell from remote",servers and systems
+Snapshot of a VM as a backup?,"No. It is on the same storage and grows. Use it for hours, not for weeks",servers and systems
+Domain controller time differs by 10 minutes. What fails?,Kerberos login. The usual limit is 5 minutes,servers and systems

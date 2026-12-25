@@ -11,7 +11,7 @@
 | 5 | Automation, CI/CD, application deployment | 02, 03, 46, 47 | **Done** |
 | 6 | Containers, monitoring, logging | 05, 06, 48 | **Done** |
 | 7 | Security, DR, cloud, IT operations, enterprise runbooks | 01, 04, 07, 08, 09, 10, 11, and 18 Word templates | **Done** |
-| 8 | Integration, projects, interviews, glossary, final gap check | 12–15, 26–28, 50 | Next |
+| 8 | Integration, projects, interviews, glossary, final gap check | 12–15, 26–28, 50, new chapters in 17, 18 and 44 | **Done** |
 
 The status of each document is in the workbook, sheet *Coverage*.
 
@@ -55,9 +55,19 @@ The status of each document is in the workbook, sheet *Coverage*.
 | Disaster drill: failover, RPO and RTO measured, failback (`08/labs/dr_drill.sh`) | two temporary PostgreSQL 16 servers | Pass |
 | Encrypted backup, ransomware case, restore (`08/labs/backup_lab.sh`) | restic 0.16.4 | Pass |
 | AWS design (`04/labs/aws_three_tier`) | `terraform validate`, 3 tests with a simulated provider. **Not** created in a real account | Pass |
+| Twelve server roles, second run of all roles, restore test (`12/labs/servers/server_role.sh`) | New empty Ubuntu 24.04 VM | Pass. Windows and virtual machines inside the host: not run |
+| One payment through nine layers (`trace_payment.sh`) | same VM | Pass |
+| Total loss and rebuild of the platform (`12/labs/platform_drill.sh`) | kind, Kubernetes 1.31.4, Flux 2.4.0 | Pass: 27 s, 25 payments after the backup found as missing |
+| MySQL replication with GTID, backup, removal of one mistake | MySQL 8.4 containers | Pass |
+| NFS, SMB, iSCSI with two paths, one cut during a write | Ubuntu 24.04 VM | Pass |
+| Normal forms, solutions of the SQL test (Document 27) | PostgreSQL 16 | Pass |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
 **Not tested:** Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.
+
+## Final gap check
+
+All 1,052 different bullet points of the request were compared with the text of the library. The words that were missing were looked at one by one. Two real gaps were found and closed: normal forms with relational and non-relational databases (Document 17, 14A), and the promised labs for MySQL replication (Document 18, D5) and network storage (Document 44, 7A). A word search proves that a subject is **present**. It does not prove that it is deep enough for your real environment. Only your exercises and your workbook can show that.
 
 ## Open points
 

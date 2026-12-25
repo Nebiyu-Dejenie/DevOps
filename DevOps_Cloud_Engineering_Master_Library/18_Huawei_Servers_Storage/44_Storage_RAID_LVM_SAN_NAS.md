@@ -140,6 +140,63 @@ fio --name=randread --filename=/mnt/lab/test --size=1G --rw=randread --bs=8k --i
 
 **The 3-2-1 rule:** 3 copies, on 2 kinds of storage, 1 at another site. Today add: 1 copy that **cannot be changed** (immutable or offline), against ransomware.
 
+# 7A. Lab ST2: NFS, SMB, iSCSI and two paths
+
+`labs/network_storage_lab.sh` builds all three in one Ubuntu 24.04 lab VM and removes them at the end.
+
+| | NFS | SMB | iSCSI |
+|---|---|---|---|
+| The server offers | Files | Files | A raw disk (LUN) |
+| Best for | Linux and UNIX servers | Windows, people | Databases, virtual machines |
+| Who has the filesystem? | The storage server | The storage server | **Your** server |
+| Two servers write at the same time | Yes | Yes | **No**, except with a cluster filesystem |
+| Rights | User numbers, `root_squash` | Users and passwords, Active Directory | Initiator name, CHAP password, LUN masking |
+
+**Tested output** (Ubuntu 24.04 VM, shortened):
+
+```text
+=== NFS: a directory for Linux servers
+   127.0.0.1:/srv/storage-lab/nfs nfs4   rw,nosuid,nodev,relatime,vers=4.2,rsize=524288,wsize=524288,namlen=25
+   root on the client is refused (root_squash): touch: cannot touch '/mnt/storage-lab/nfs/x': Permission denie
+   written over the network, owner on the server: nobody:nogroup
+=== SMB: a share for Windows and people
+     report.txt                          A        7  Fri Dec 25 11:25:17 2026
+   without a password: tree connect failed: NT_STATUS_ACCESS_DENIED
+=== iSCSI: a raw disk over the network, by TWO ways
+   sda  iscsi   500M
+   sdb  iscsi   500M
+   mpatha (360000000000000000e00000000070001) dm-0 IET,VIRTUAL-DISK
+   size=500M features='0' hwhandler='0' wp=rw
+   |-+- policy='service-time 0' prio=1 status=active
+   | `- 2:0:0:1 sda 8:0  active ready running
+   `-+- policy='service-time 0' prio=1 status=enabled
+     `- 3:0:0:1 sdb 8:16 active ready running
+=== one way is cut while we write
+   way 1 is gone, the write is still running
+   the write finished without an error
+   ways left: 1
+   checksum of the first file is still correct
+   after the repair, ways: 2
+```
+
+**Read it like this**
+
+- **`root_squash`:** the administrator of a client is *nobody* on the server. Good. With `no_root_squash` each client administrator would own all files.
+- **`hard`** mount: when the server is away, programs wait (state D) and continue later. `soft` gives an error, and a program that ignores it loses data.
+- **sda and sdb are the same disk,** seen by two ways. `multipath` makes one device from them. Always use `/dev/mapper/...`. If you mount `sda` directly, you lose the protection.
+- The way was cut **during** the write, and the write finished. The switch takes some seconds (here 5, `replacement_timeout`).
+
+| Fault | First look |
+|---|---|
+| `mount.nfs: access denied by server` | `exportfs -v` on the server: network, name, version |
+| `Stale file handle` | The directory was exported again or replaced: unmount and mount |
+| `df` hangs | A dead NFS server. `df -l` shows only local disks |
+| Windows: *access denied*, share is visible | Share right **and** file right, the stricter one wins |
+| iSCSI login fails | CHAP name or password, firewall port 3260 |
+| `multipath -ll` shows *failed faulty* | One cable, port or switch. The service still runs, repair it **today** |
+
+**Fibre Channel zoning** (illustrative, no hardware here). A Fibre Channel network has its own switches. A **zone** says which card (*initiator*) may see which storage port (*target*). Each port has a worldwide name, the **WWPN**. Good practice: one initiator per zone, two separate networks A and B, names that a person can read. Then the storage system decides with *LUN masking* which disk the server gets. Order of a new connection: cable → WWPN visible on the switch → zone → masking → rescan → `multipath -ll`. A wrong zone can show a disk to the wrong server, so it is always a change with a second person.
+
 # 8. Revision
 
 **Remember:** *RAID is for uptime. Backup is for yesterday.*
@@ -150,8 +207,6 @@ fio --name=randread --filename=/mnt/lab/test --size=1G --rw=randread --bs=8k --i
 **Interview:** *"We have RAID 6 and replication to a second site. Why do we need backups?"* Because both copy a mistake perfectly. If someone deletes the ledger table, both sites lose it within a second. Only a backup, or point-in-time recovery, can return to the moment before. I would show it with the PITR lab in Document 18.
 
 **Assessment:** in a VM with four extra virtual disks, build RAID 10 and LVM on top, grow it online, fail one disk, rebuild it, and write a one-page report with the state before and after each step.
-
-**Still to come:** iSCSI target and multipath lab, NFS and SMB server labs, Fibre Channel zoning.
 
 # References
 

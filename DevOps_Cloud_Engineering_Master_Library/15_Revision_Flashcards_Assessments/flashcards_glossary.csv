@@ -1,0 +1,121 @@
+Question,Answer,Tag
+What is: ACID?,"Atomicity, Consistency, Isolation, Durability: the four promises of a database transaction",glossary
+What is: ACL?,Access Control List: extra rights for single users or groups on a file or network,glossary
+What is: Active Directory (AD)?,"Microsoft's central directory of users, computers and policies",glossary
+What is: Agent (mobile money)?,A person or shop that exchanges cash and electronic money,glossary
+What is: Ansible?,A tool that describes the wanted state of servers and applies it by SSH,glossary
+What is: API?,Application Programming Interface: the agreed way in which programs talk,glossary
+What is: Artifact?,"The finished result of a build, for example a container image. Built once, used in every environment",glossary
+"What is: Bastion, jump server?",The only server through which administrators reach the inside network,glossary
+What is: BGP?,Border Gateway Protocol: routing between organisations,glossary
+What is: BIA?,Business Impact Analysis: what does an outage of each service cost?,glossary
+What is: Blue-green?,"Two complete environments. The new one is tested, then all traffic changes",glossary
+"What is: Bonding, LACP?",Several network cables work as one,glossary
+What is: Canary?,A small part of the customers gets the new version first,glossary
+What is: Certificate (TLS)?,A signed document that connects a name with a public key,glossary
+What is: cgroup?,Linux function that limits CPU and memory of a group of processes,glossary
+What is: CI/CD?,Continuous Integration and Continuous Delivery or Deployment,glossary
+What is: Circuit breaker?,"Stops calls to a broken partner for some time, so that we do not break as well",glossary
+What is: cloud-init?,Configures a new virtual machine at its first start,glossary
+What is: CMDB?,Configuration Management Database: list of systems and their connections,glossary
+What is: Container?,"Processes with their own view of files, network and limits. It shares the kernel of the host",glossary
+"What is: CVE, CVSS?","Number of a known weakness, and its score from 0 to 10",glossary
+What is: Deadlock?,Two transactions wait for each other,glossary
+What is: DHCP?,Dynamic Host Configuration Protocol: gives addresses automatically,glossary
+What is: DNS?,Domain Name System: names to addresses,glossary
+What is: Double entry?,Each movement of money has a debit and an equal credit,glossary
+What is: Drift?,The real system differs from the code,glossary
+What is: eNSP?,Huawei's network simulator for exercises,glossary
+What is: Error budget?,The amount of failure that the SLO allows,glossary
+"What is: EulerOS, openEuler?","Huawei's commercial Linux, and the open community distribution",glossary
+"What is: Failover, failback?","Change to the standby, and the planned return",glossary
+What is: Filesystem?,"The order in which files are stored on a disk, for example ext4 or XFS",glossary
+What is: FinOps?,Technical and finance people manage cloud cost together,glossary
+What is: Firmware?,Software inside the hardware,glossary
+"What is: FusionServer, TaiShan?",Huawei server families for x86-64 and for ARM64 (Kunpeng),glossary
+What is: GitOps?,"Git holds the wanted state, an agent makes it real",glossary
+What is: Golden signals?,"Latency, traffic, errors, saturation",glossary
+What is: GPO?,Group Policy Object: central settings for Windows computers,glossary
+What is: GTID?,Global Transaction Identifier: number of a transaction in MySQL replication,glossary
+What is: HA?,High Availability: the service survives the loss of one part,glossary
+What is: Hardening?,Removing everything that an attacker could use and we do not need,glossary
+What is: Helm?,Package manager for Kubernetes,glossary
+What is: Hypervisor?,Software that runs virtual machines,glossary
+What is: IaC?,Infrastructure as Code,glossary
+What is: IAM?,Identity and Access Management: who may do what,glossary
+What is: iBMC?,Huawei's management controller in a server. It works when the server is off,glossary
+What is: Idempotent?,Repeating it does not change the result again,glossary
+"What is: Incident, problem?","An interruption now, and its underlying cause",glossary
+What is: Ingress?,Entrance for web traffic into a Kubernetes cluster,glossary
+What is: Inode?,The record of a file without its name,glossary
+What is: IOPS?,Input/output operations per second,glossary
+"What is: IPMI, Redfish?",Old and new standard to manage server hardware by network,glossary
+What is: iSCSI?,A raw disk over the normal network,glossary
+What is: ITIL?,Collection of good practice for IT services,glossary
+What is: Journal?,The log of systemd,glossary
+What is: Kernel?,The core of the operating system,glossary
+What is: KYC?,Know Your Customer: checking the identity of customers,glossary
+What is: LDAP?,Lightweight Directory Access Protocol: asks a directory of users,glossary
+What is: Ledger?,"The book of all movements of money. Only new lines, no changes",glossary
+"What is: Liveness, readiness?",Is the process alive? May it get traffic?,glossary
+What is: LUN?,Logical Unit Number: one disk offered by a storage system,glossary
+What is: LVM?,Logical Volume Manager: flexible disk parts,glossary
+What is: MFA?,Multi-Factor Authentication: password plus a second proof,glossary
+What is: MSISDN?,The full phone number,glossary
+What is: mTLS?,Both sides show a certificate,glossary
+"What is: MTTR, MTTD?","Mean time to restore, mean time to detect",glossary
+What is: MTU?,"Largest packet that a network carries, often 1500 bytes",glossary
+What is: Multipath?,Several ways to the same disk,glossary
+What is: Namespace?,"A separated view (Linux), or a separated area (Kubernetes)",glossary
+What is: NAT?,Network Address Translation: changes addresses at a border,glossary
+"What is: NFS, SMB?","File sharing for Linux/UNIX, and for Windows",glossary
+What is: NTP?,Network Time Protocol: the correct time,glossary
+What is: OOM killer?,The kernel ends a process when the memory is empty,glossary
+What is: OpenSearch?,Search system for logs,glossary
+What is: OSPF?,Open Shortest Path First: routing inside a company,glossary
+What is: Outbox?,"A table with messages to send, written in the same transaction as the business data",glossary
+What is: P2P?,Person to person transfer,glossary
+What is: PITR?,Point-in-Time Recovery: return to a chosen second,glossary
+What is: Pod?,The smallest unit of Kubernetes: one or more containers together,glossary
+What is: Prometheus?,Collects numbers over time and checks alert rules,glossary
+What is: PXE?,Starting a machine from the network,glossary
+What is: RAID?,Redundant Array of Independent Disks,glossary
+What is: RBAC?,Role-Based Access Control,glossary
+What is: RCA?,Root Cause Analysis,glossary
+What is: Reconciliation?,Comparing our records with those of the partner,glossary
+What is: Regression?,Something that worked before is broken after a change,glossary
+What is: Reversal?,"A new movement in the opposite direction, linked to the original",glossary
+What is: Reverse proxy?,A server that receives calls for the servers behind it,glossary
+What is: RPO?,"Recovery Point Objective: how much data may be lost, in time",glossary
+What is: RTO?,Recovery Time Objective: how long may it be down,glossary
+What is: Runbook?,A tested instruction for one kind of fault,glossary
+"What is: SAN, NAS?","Network for disks, server for files",glossary
+What is: SELinux?,Security-Enhanced Linux: extra rules by labels,glossary
+What is: Service mesh?,"Proxies beside each service. Optional, for large systems",glossary
+What is: Settlement?,The real payment between the parties after counting,glossary
+What is: Silent failure?,A fault without any error message,glossary
+"What is: SLA, SLO, SLI?","Promise to the customer, our own goal, and the measured value",glossary
+What is: Snapshot?,State of a disk at one moment. Not a backup,glossary
+What is: SNMP?,Simple Network Management Protocol: values from network devices,glossary
+What is: Split brain?,Two servers both believe that they are the primary,glossary
+What is: SSH?,Secure Shell,glossary
+"What is: Standby, replica?",A copy of the database that is kept current,glossary
+What is: Subnet?,A part of a network,glossary
+What is: Suspense account?,A waiting place for money whose final target is not clear yet,glossary
+What is: systemd?,Starts and watches services in most Linux systems,glossary
+"What is: Tag, label?","A small text for search, cost or selection",glossary
+What is: Terraform?,Creates infrastructure from code and keeps a state file,glossary
+What is: TLS?,Transport Layer Security: encryption on the way,glossary
+What is: Toil?,Manual work that repeats and leaves nothing better,glossary
+"What is: UEFI, BIOS?",New and old software that starts the hardware,glossary
+What is: USSD?,Unstructured Supplementary Service Data: menus like *123# on every phone,glossary
+What is: VACUUM?,Cleaning of old row versions in PostgreSQL,glossary
+What is: Vault?,A safe for secrets,glossary
+What is: VLAN?,Virtual LAN: separated networks on the same switches,glossary
+"What is: VPN, IPsec?",Encrypted tunnel through another network,glossary
+What is: VRP?,Versatile Routing Platform: the operating system of Huawei network devices,glossary
+What is: WAF?,Web Application Firewall: checks the content of web requests,glossary
+What is: WAL?,Write-Ahead Log: changes are written there first,glossary
+What is: Webhook?,The other system calls us when something happens,glossary
+What is: Zero trust?,Being inside the network is not a proof. Each access is checked,glossary
+What is: Zone (cloud)?,One or more data centres with their own power inside a region,glossary

@@ -173,6 +173,43 @@ mysqlbinlog --stop-datetime="2026-06-24 10:59:59" binlog.000123 | mysql wallet  
 
 `--single-transaction` gives a consistent copy of InnoDB tables without blocking the application. (Illustrative: these two commands were not run in this edition.)
 
+## Lab D5: MySQL, one mistake taken out of history
+
+`labs/mysql/replication_backup_lab.sh` starts three MySQL 8.4 servers with Docker: source **a**, replica **b** and an empty third server **r**. Each transaction has a worldwide number, the **GTID** (*Global Transaction Identifier*). So we can say later: "apply everything, except number 240".
+
+```bash
+bash 16_Database_SQL_DBA/labs/mysql/replication_backup_lab.sh
+```
+
+**Tested output** (MySQL 8.4, shortened):
+
+```text
+=== 1. replication from a to b
+   rows on a and b: 200 200
+   Replica_IO_Running: Yes      Replica_SQL_Running: Yes      Seconds_Behind_Source: 0
+=== 2. not even the administrator can write on the replica
+   ERROR 1290 (HY000) at line 1: The MySQL server is running with the --super-read-only option ...
+=== 3. backup from the replica, without locking the source
+=== 4. the mistake: DELETE without WHERE
+   rows on a and b: 5 5   <- the replica copied the mistake
+=== 5. find the mistake in the binary log
+   transaction number of the DELETE: ...240
+=== 6. restore into a THIRD server: backup, then the log without this one transaction
+   after the backup: 200 rows
+   after the log:    235  27730.00 (rows, sum). Expected 235 and 27730.00
+```
+
+Read it like this: 200 rows were in the backup, 30 came later, then the mistake, then 5 more. The third server has all 235, **without** the mistake and **without** losing the five payments after it.
+
+| Command | Use |
+|---|---|
+| `SHOW REPLICA STATUS\G` | Both threads *Yes*, seconds behind, last error |
+| `mysqldump --single-transaction` | Consistent copy of InnoDB tables without locking |
+| `SHOW BINLOG EVENTS IN 'FILE'` | Look into the binary log (read only) |
+| `mysqlbinlog --exclude-gtids=...` | The usual tool for step 6. The small Docker image does not contain it, so the lab uses replication |
+
+**Danger.** `RESET BINARY LOGS AND GTIDS` deletes the history. It is used only on the new empty servers. In a real case the restored server is a **source of rows** for the repair. The DBA and the business decide which rows return.
+
 # 6. Replication and high availability
 
 ![Replication](../assets/ha.svg)
@@ -278,7 +315,7 @@ Also check outside the database: free disk space, last backup result, and errors
 
 **Assessment (one day, in the lab, no notes):** install a server; create the four roles; set up WAL archiving; lose data on purpose and recover to the exact second, with the measured RTO; build a streaming replica and promote it; solve one deadlock and one slow query; write a one-page report.
 
-**Still to come:** a tested streaming-replication and failover lab, PgBouncer, MySQL backup and replication labs, partitioning lab, Redis lab.
+**More labs:** streaming replication, PgBouncer, partitions, isolation and Redis are in Document 22 (`labs/optimization`). A complete failover drill with measured RPO and RTO is in Document 08.
 
 # References
 

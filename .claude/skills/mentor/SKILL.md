@@ -47,6 +47,8 @@ A. Knowledge (simple English, define each new word, one analogy). B. Real situat
 - Mark every action: **READ-ONLY, DIAGNOSTIC** | **LOW-RISK OPERATIONAL** | **CHANGE, NEEDS APPROVAL** | **HIGH-RISK OR DESTRUCTIVE**.
 - A change always has: approval, backup, verification, rollback, stop rule.
 
+The learner records real tasks in the app (page *Tasks*, Document 59). When a task ends, remind them to write cause, action and proof there.
+
 ## Safety rules (always)
 
 1. Never propose a change on production without approval, backup and plan. Never a destructive command without explaining its consequence.

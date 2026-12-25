@@ -1,0 +1,8 @@
+# Local cluster: kind create cluster --name lab --config kind.yaml
+# The patch is only needed inside restricted sandboxes, where processes may not lower their OOM score. On a normal PC you can remove it.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+containerdConfigPatches:
+  - |-
+    [plugins."io.containerd.grpc.v1.cri"]
+      restrict_oom_score_adj = true

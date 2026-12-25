@@ -1,0 +1,5 @@
+digraph G { graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.45,pad=0.2]; node [shape=box,style="rounded,filled",fillcolor="#E8F0FA",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.15,0.08"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10]; rankdir=TB;
+app [label="Applications\n/metrics, JSON logs, traces",fillcolor="#DDF0DD"]; srv [label="Servers, databases,\nswitches, iBMC",fillcolor="#DDF0DD"];
+prom [label="Prometheus\nnumbers over time"]; log [label="OpenSearch, Elastic, Splunk\nsearchable events"]; tr [label="Jaeger, Tempo\nway of one request"];
+am [label="Alertmanager\ngroup, silence, route",fillcolor="#FFE8C2"]; g [label="Grafana\ndashboards"]; on [label="Person on call",fillcolor="#F9DDDD"]; t [label="Ticket queue"];
+app->prom [label="scraped every 15 s"]; srv->prom [label="exporters, SNMP"]; app->log; srv->log [label="syslog"]; app->tr [label="OpenTelemetry"]; prom->am [label="rule is true"]; am->on [label="page"]; am->t [label="ticket"]; prom->g; log->g; tr->g; }

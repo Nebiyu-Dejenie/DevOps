@@ -1,0 +1,6 @@
+# How NOT to do it. Compare size, user and layers with the good one.
+FROM python:3.12
+COPY . /app
+RUN pip install -r /app/requirements.txt
+ENV DATABASE_URL=postgresql://wallet:secret-in-image@db/wallet
+CMD python3 /app/wallet_api.py

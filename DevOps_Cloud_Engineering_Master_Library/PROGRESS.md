@@ -9,7 +9,7 @@
 | 3 | Mobile apps, data analysis, business analytics | 21, 22, 25 | **Done** |
 | 4 | Operating systems and platforms | 34–38, 43, 45, 49, supplement 16A, advanced part of 40–42 | **Done** |
 | 5 | Automation, CI/CD, application deployment | 02, 03, 46, 47 | **Done** |
-| 6 | Containers, monitoring, logging | 05, 06, 48 | Next |
+| 6 | Containers, monitoring, logging | 05, 06, 48 | Done |
 | 7 | Security, DR, cloud, IT operations, enterprise runbooks | 04, 07, 08, 09, 10, 11 | Planned |
 | 8 | Integration, projects, interviews, glossary, final gap check | 12–15, 26–28, 50 | Planned |
 
@@ -45,6 +45,11 @@ The status of each document is in the workbook, sheet *Coverage*.
 | Recreate, rolling, blue-green, canary under load | HAProxy 2.8 | Pass |
 | Java, Node.js, Python, .NET start and stop; Nginx, Apache, HAProxy | Java 21, Node 22, Python 3, .NET 8 | Pass |
 | 11 operation scripts, cloud-init and Kickstart syntax | Ubuntu 24.04, PostgreSQL 16 | Pass. No installation by PXE was done |
+| Containers (`05/labs/container`) | Docker 2-stage image, Compose, 9 checks | Pass |
+| Kubernetes release, network rules, database failure (`release_lab.sh`) | kind, Kubernetes 1.31.4, one node | Pass: 3,427 requests during an update, 0 errors |
+| Autoscaling, failure gallery, GitOps with Flux | same cluster | Pass |
+| Monitoring chain and alert unit tests (`06/labs/monitoring`) | Prometheus 2.55.1, Alertmanager 0.27.0, Grafana 11.4.0 | Pass |
+| Central logging, log investigation, SNMP v3, capacity forecast | rsyslog, OpenSearch 2.18.0, net-snmp | Pass |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
 **Not tested:** Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.

@@ -20,6 +20,7 @@ SECRET = os.getenv("CALLBACK_SECRET", "").encode()
 pool = None
 slots = threading.BoundedSemaphore(8)                 # wait for a connection, do not fail at once
 stats, lock = {}, threading.Lock()
+stopping = threading.Event()
 BUCKETS = (0.01, 0.05, 0.1, 0.25, 0.5, 1, 2.5, 5)
 
 
@@ -173,10 +174,12 @@ def log(event, **f):
 
 class Api(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
+    timeout = 5                                        # idle connections (monitoring, proxies) must not block a clean stop
 
     def send(self, status, body, kind="application/json"):
         raw = body.encode() if isinstance(body, str) else json.dumps(body, default=str).encode()
         self.send_response(status)
+        if stopping.is_set(): self.send_header("Connection", "close"); self.close_connection = True
         for k, v in (("Content-Type", kind), ("Content-Length", str(len(raw))), ("X-Request-ID", self.rid)): self.send_header(k, v)
         self.end_headers(); self.wfile.write(raw); self.code = status
 
@@ -251,7 +254,7 @@ def main():
             if i == 9: sys.exit(f"No database: {type(e).__name__}")
             time.sleep(2)
     srv = ThreadingHTTPServer((os.getenv("BIND", "127.0.0.1"), port), Api); srv.daemon_threads = False
-    signal.signal(signal.SIGTERM, lambda *_: threading.Thread(target=srv.shutdown).start())      # finish running requests, then stop
+    signal.signal(signal.SIGTERM, lambda *_: (stopping.set(), threading.Thread(target=srv.shutdown).start()))      # finish running requests, then stop
     log("started", port=port, version=VERSION); srv.serve_forever(); srv.server_close(); log("stopped")
 
 

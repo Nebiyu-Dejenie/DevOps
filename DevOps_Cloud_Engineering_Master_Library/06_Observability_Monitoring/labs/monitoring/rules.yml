@@ -1,0 +1,53 @@
+groups:
+  - name: wallet-slo
+    # SLO: 99.5 % of payment requests succeed technically (30 days). Error budget: 0.5 %
+    # A declined payment (no money, wrong PIN) is NOT an error of the platform. HTTP 5xx and partner timeouts are.
+    rules:
+      - record: job:payments:rate_1m
+        expr: sum(rate(wallet_transactions_total[1m]))
+      - record: job:http_errors:ratio_1m
+        expr: sum(rate(http_requests_total{code=~"5..", route=~"/v1/.*"}[1m])) / sum(rate(http_requests_total{route=~"/v1/.*"}[1m]))
+      - record: job:http_errors:ratio_5m
+        expr: sum(rate(http_requests_total{code=~"5..", route=~"/v1/.*"}[5m])) / sum(rate(http_requests_total{route=~"/v1/.*"}[5m]))
+      - record: job:http_errors:ratio_1h
+        expr: sum(rate(http_requests_total{code=~"5..", route=~"/v1/.*"}[1h])) / sum(rate(http_requests_total{route=~"/v1/.*"}[1h]))
+      - record: job:http_duration_seconds:p95_1m
+        expr: histogram_quantile(0.95, sum by (le) (rate(http_request_duration_seconds_bucket{route=~"/v1/.*"}[1m])))
+      - alert: WalletErrorBudgetBurnsFast
+        # 14.4 x the allowed speed: 2 % of the monthly budget is gone in one hour. The short window ends the alert quickly after the repair.
+        expr: job:http_errors:ratio_1h > 14.4 * 0.005 and job:http_errors:ratio_5m > 14.4 * 0.005
+        labels: { severity: page, team: payments }
+        annotations: { summary: "{{ $value | humanizePercentage }} of wallet requests fail", runbook: "Document 11, runbook 10 (application downtime)" }
+  - name: wallet-symptoms
+    rules:
+      - alert: WalletDatabaseDown
+        expr: wallet_database_up == 0
+        for: 4s                                  # lab value. Production: 1m
+        labels: { severity: page, team: payments }
+        annotations: { summary: "The wallet API has no database", runbook: "Document 11, runbook 10" }
+      - alert: WalletDown
+        expr: up{job="wallet"} == 0
+        for: 4s
+        labels: { severity: page, team: payments }
+        annotations: { summary: "{{ $labels.instance }} does not answer", runbook: "Document 11, runbook 10" }
+      - alert: WalletPendingTooOld
+        expr: wallet_oldest_pending_seconds > 10  # lab value. Production: 900
+        for: 4s
+        labels: { severity: ticket, team: payments }
+        annotations: { summary: "{{ $value }} s old payment without a final status: partner problem or missing callback", runbook: "Document 20, chapter 7" }
+      - alert: WalletNoPayments
+        expr: job:payments:rate_1m == 0 and on() hour() >= 4 and on() hour() < 19    # UTC: only while customers are normally active
+        for: 5m
+        labels: { severity: page, team: payments }
+        annotations: { summary: "No payment for 5 minutes. No error does not mean that all is well", runbook: "Document 11, runbook 10" }
+  - name: servers
+    rules:
+      - alert: DiskWillBeFull
+        expr: predict_linear(node_filesystem_avail_bytes{fstype=~"ext4|xfs"}[6h], 3 * 86400) < 0 and node_filesystem_avail_bytes / node_filesystem_size_bytes < 0.4
+        for: 30m
+        labels: { severity: ticket, team: platform }
+        annotations: { summary: "{{ $labels.mountpoint }} on {{ $labels.instance }} is full in less than 3 days", runbook: "Document 11, runbook 3" }
+      - alert: Watchdog
+        expr: vector(1)
+        labels: { severity: none }
+        annotations: { summary: "Always active. If it stops arriving at the external receiver, the monitoring itself is broken" }

@@ -1,0 +1,28 @@
+# promtool test rules rules_test.yml     Unit tests for alerts: the alert must fire, and it must stay silent.
+rule_files: [rules.yml]
+evaluation_interval: 1m
+tests:
+  - name: declined payments and few errors do not wake anybody
+    interval: 1m
+    input_series:
+      - { series: 'http_requests_total{route="/v1/transactions",code="201"}', values: "0+1000x120" }
+      - { series: 'http_requests_total{route="/v1/transactions",code="503"}', values: "0+3x120" }
+    alert_rule_test: [{ eval_time: 100m, alertname: WalletErrorBudgetBurnsFast, exp_alerts: [] }]
+  - name: 20 percent errors wake the team
+    interval: 1m
+    input_series:
+      - { series: 'http_requests_total{route="/v1/transactions",code="201"}', values: "0+800x120" }
+      - { series: 'http_requests_total{route="/v1/transactions",code="503"}', values: "0+200x120" }
+    alert_rule_test:
+      - eval_time: 100m
+        alertname: WalletErrorBudgetBurnsFast
+        exp_alerts: [{ exp_labels: { severity: page, team: payments }, exp_annotations: { summary: "20% of wallet requests fail", runbook: "Document 11, runbook 10 (application downtime)" } }]
+  - name: disk fills with 1 percent per hour
+    interval: 1m
+    input_series:
+      - { series: 'node_filesystem_avail_bytes{fstype="ext4",mountpoint="/data",instance="db1"}', values: "350-0.16x600" }
+      - { series: 'node_filesystem_size_bytes{fstype="ext4",mountpoint="/data",instance="db1"}', values: "1000x600" }
+    alert_rule_test:
+      - eval_time: 10h
+        alertname: DiskWillBeFull
+        exp_alerts: [{ exp_labels: { severity: ticket, team: platform, fstype: ext4, mountpoint: /data, instance: db1 }, exp_annotations: { summary: "/data on db1 is full in less than 3 days", runbook: "Document 11, runbook 3" } }]

@@ -1,0 +1,18 @@
+# Who receives what? Lab values for the times. Usual: group_wait 30s, group_interval 5m, repeat_interval 4h
+route:
+  receiver: chat
+  group_by: [team]
+  group_wait: 2s
+  group_interval: 5s
+  repeat_interval: 1h
+  routes:
+    - { matchers: ['alertname="Watchdog"'], receiver: dead-man, repeat_interval: 1m }
+    - { matchers: ['severity="page"'], receiver: on-call }
+    - { matchers: ['severity="ticket"'], receiver: tickets }
+inhibit_rules:                                   # the cause hides its consequences
+  - { source_matchers: ['alertname="WalletDown"'], target_matchers: ['alertname=~"Wallet.+"', 'alertname!="WalletDown"'], equal: [team] }
+receivers:
+  - { name: chat, webhook_configs: [{ url: "http://127.0.0.1:9380/chat" }] }
+  - { name: on-call, webhook_configs: [{ url: "http://127.0.0.1:9380/ON-CALL" }] }
+  - { name: tickets, webhook_configs: [{ url: "http://127.0.0.1:9380/ticket" }] }
+  - { name: dead-man, webhook_configs: [{ url: "http://127.0.0.1:9380/dead-man" }] }

@@ -1,0 +1,9 @@
+replicas: 3
+image: { repository: wallet-api, tag: "", pullPolicy: IfNotPresent }   # empty tag = appVersion of the chart. Production: use a digest
+existingSecret: wallet-api            # keys: DATABASE_URL, CALLBACK_SECRET. The chart never creates secrets
+resources:
+  requests: { cpu: 50m, memory: 64Mi }
+  limits: { memory: 200Mi }
+autoscaling: { enabled: false, min: 3, max: 6, cpuPercent: 70 }
+ingress: { enabled: false, className: traefik, host: wallet.bank.lab, tlsSecret: "" }
+networkPolicy: { enabled: true, ingressNamespace: ingress, monitoringNamespace: monitoring }

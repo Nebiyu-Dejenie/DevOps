@@ -1,0 +1,6 @@
+digraph G { graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.45,pad=0.2]; node [shape=box,style="rounded,filled",fillcolor="#E8F0FA",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.15,0.08"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10]; rankdir=TB; compound=true;
+subgraph cluster_cp { label="Control plane: decides"; style="rounded,filled"; fillcolor="#F3F5F7"; color="#999999";
+ api [label="API server\nthe only door",fillcolor="#FFE8C2"]; etcd [label="etcd\nall wanted and real state"]; sched [label="Scheduler\nchooses a node"]; ctl [label="Controllers\nrepair the difference"]; {rank=same; etcd; sched; ctl} api->etcd [dir=both]; api->sched [dir=both]; api->ctl [dir=both]; }
+subgraph cluster_n { label="Every worker node: does the work"; style="rounded,filled"; fillcolor="#F3F5F7"; color="#999999";
+ kubelet [label="kubelet\nstarts and checks pods"]; proxy [label="kube-proxy\nService addresses"]; rt [label="containerd\nruns containers",fillcolor="#DDF0DD"]; cni [label="network plugin (CNI)\npod addresses, policies"]; kubelet->rt; kubelet->cni; }
+you [label="You, pipeline, GitOps agent",fillcolor="#DDF0DD"]; you->api [label="kubectl, HTTPS 6443"]; ctl->kubelet [style=invis]; api->kubelet [dir=back,label="asks: which pods\nare mine?"]; api->proxy [dir=back]; }

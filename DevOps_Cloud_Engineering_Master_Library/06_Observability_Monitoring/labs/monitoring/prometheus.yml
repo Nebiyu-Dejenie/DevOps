@@ -1,0 +1,11 @@
+# Lab configuration with short intervals, so that you see an alert after seconds. Usual values: 15-30 s.
+global: { scrape_interval: 2s, evaluation_interval: 2s, external_labels: { site: lab } }
+rule_files: [rules.yml]
+alerting: { alertmanagers: [{ static_configs: [{ targets: ["127.0.0.1:9393"] }] }] }
+scrape_configs:
+  - job_name: wallet
+    static_configs: [{ targets: ["127.0.0.1:9385"], labels: { service: wallet } }]
+  - job_name: node
+    static_configs: [{ targets: ["127.0.0.1:9310"] }]
+  - job_name: prometheus
+    static_configs: [{ targets: ["127.0.0.1:9390"] }]

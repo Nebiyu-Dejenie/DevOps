@@ -1,0 +1,2 @@
+digraph g { graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.45,pad=0.2]; node [shape=box,style="rounded,filled",fillcolor="#E8F0FA",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.15,0.08"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10];
+rankdir=LR; a [label="1. FROM\nJOIN"]; b [label="2. WHERE\nrows"]; c [label="3. GROUP BY"]; d [label="4. HAVING\ngroups"]; e [label="5. SELECT\nwindow functions"]; f [label="6. ORDER BY"]; h [label="7. LIMIT"]; a->b->c->d->e->f->h; }

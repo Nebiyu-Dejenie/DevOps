@@ -1,0 +1,36 @@
+# Progress index
+
+## Deliverables
+
+| # | Content | Documents | Status |
+|---|---|---|---|
+| **1** | Foundations, in the order you requested: competency matrix, server lifecycle, Linux, SSH, networking, database and storage | 00, 16, 17, 18, 29, 30, 31–33, 39, 40–42 (foundation), 44 (foundation) | **Done** |
+| 2 | Mobile money: products, transaction architecture, reconciliation, troubleshooting runbooks | 19, 20, 23, 24 | Next |
+| 3 | Mobile apps, data analysis, business analytics | 21, 22, 25 | Planned |
+| 4 | Operating systems and platforms | 34–38, 43, 45, 49 | Planned |
+| 5 | Automation, CI/CD, application deployment | 02, 03, 46, 47 | Planned |
+| 6 | Containers, monitoring, logging | 05, 06, 48 | Planned |
+| 7 | Security, DR, cloud, IT operations, enterprise runbooks | 04, 07, 08, 09, 10, 11 | Planned |
+| 8 | Integration, projects, interviews, glossary, final gap check | 12–15, 26–28, 50 | Planned |
+
+The status of each document is in the workbook, sheet *Coverage*.
+
+## Where the labs were tested
+
+| Lab | Tested on | Result |
+|---|---|---|
+| Training database, business queries, integrity checks, exercises | PostgreSQL 16.16 | Pass, all planted faults found |
+| Read-only role, tuning, deadlock, health check, backup with restore, PITR | PostgreSQL 16.16 | Pass |
+| MySQL load and queries | MySQL 8.0.46 | Pass, same results as PostgreSQL |
+| SSH lab | OpenSSH 9.6, Ubuntu 24.04 | Pass |
+| Network lab with VLAN tags | Ubuntu 24.04 VM, kernel 6.8 | Pass |
+| LVM, RAID, service, incident simulator, server health check | Ubuntu 24.04 VM, kernel 6.8 | Pass |
+
+**Not tested:** any other distribution (including openEuler and the RHEL family), ARM64, Proxmox itself, Huawei hardware, iBMC, VRP switches, Windows and Oracle. Commands for these are marked in the documents.
+
+## Open points
+
+1. The text of both job descriptions is missing. The matrix uses the responsibilities in your written request.
+2. Huawei-specific details marked **[VERIFY]** must be checked in the manual of your model.
+3. Reference links to vendor sites were not opened during this work, because the network blocked them.
+4. The sheet *To Confirm* lists 12 facts about your real environment. Fill it in from authorised sources, and **not in this public repository**.

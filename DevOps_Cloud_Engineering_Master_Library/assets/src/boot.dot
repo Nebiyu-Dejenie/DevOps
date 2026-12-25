@@ -1,0 +1,2 @@
+digraph g { graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.45,pad=0.2]; node [shape=box,style="rounded,filled",fillcolor="#E8F0FA",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.15,0.08"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10];
+rankdir=LR; a [label="1. Firmware\n(UEFI/BIOS)"]; b [label="2. GRUB\nboot loader"]; c [label="3. Kernel +\ninitramfs"]; d [label="4. systemd\nPID 1"]; e [label="5. Services\nand login"]; a->b->c->d->e; }

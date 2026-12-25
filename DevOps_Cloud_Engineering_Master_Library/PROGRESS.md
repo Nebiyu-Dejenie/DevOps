@@ -13,6 +13,7 @@
 | 7 | Security, DR, cloud, IT operations, enterprise runbooks | 01, 04, 07, 08, 09, 10, 11, and 18 Word templates | **Done** |
 | 8 | Integration, projects, interviews, glossary, final gap check | 12–15, 26–28, 50, new chapters in 17, 18 and 44 | **Done** |
 | 9 | Telecom cloud core: fundamentals, signaling, products, telecom cloud, delivery, six-month program, operations. 18 more templates, trainer `/mentor`, second plan in the app | 52–58 | **Done**. Huawei details of the real release stay open, see below |
+| 10 | Work desk: tasks, commands, codes, logs, tools, reports in one page | 59 | **Done** |
 
 The status of each document is in the workbook, sheet *Coverage*.
 
@@ -71,6 +72,8 @@ The status of each document is in the workbook, sheet *Coverage*.
 | 5G core with simulated phone: attach, 5 faults, Diameter (`20/labs/core5g`) | Open5GS 2.7.2, UERANSIM 3.2.6, VM with 4 GB | Pass, about 0.9 GB memory used |
 | VRF, QoS, IPv6, MTU (`20/labs/network`) | Network namespaces | Pass. Voice delay 290 ms without and 0.5 ms with priority |
 | Method of procedure of Document 56, with rollback | same VM, 5G core | Pass. Two corrections came from the test |
+| Work desk: command check, codes, log reader, hiding private data, calculators (`10/daily_app/test_desk.js`) | Node 22 | Pass, 323 cases |
+| Work desk in the browser: tasks, incident and change clocks, search, backup and restore, offline file | Chromium, 1100 and 360 px wide, Claude simulated | Pass, 132 and 136 checks |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
 **Not tested:** any Huawei core product, OpenStack, an IMS core, real radio, the Kubernetes examples of Document 55, Zabbix, Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.

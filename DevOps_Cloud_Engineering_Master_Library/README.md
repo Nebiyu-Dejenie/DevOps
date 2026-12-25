@@ -1,8 +1,8 @@
 # DevOps and Cloud Engineering Master Library
 
-A study library for mobile money maintenance, enterprise infrastructure and DevOps. It starts at zero, uses simple English, and asks for **practical evidence** before a skill counts as learned.
+A study library for mobile money maintenance, enterprise infrastructure, DevOps and telecom cloud core delivery. It starts at zero, uses simple English, and asks for **practical evidence** before a skill counts as learned.
 
-> **Status: all documents (00 to 51) are written.** That does not mean that *you* are finished: the library is complete when your workbook contains evidence. [PROGRESS.md](PROGRESS.md) shows what was tested and what was **not** tested.
+> **Status: all documents (00 to 58) are written.** That does not mean that *you* are finished: the library is complete when your workbook contains evidence. [PROGRESS.md](PROGRESS.md) shows what was tested and what was **not** tested.
 
 ## Start here
 
@@ -10,6 +10,8 @@ A study library for mobile money maintenance, enterprise infrastructure and DevO
 2. Open [the competency workbook](00_Master_Roadmap/Competency_Matrix_and_Tracker.xlsx), which is also Document 30. Look at the sheets *Start* and *To Confirm*.
 3. Open [the Daily engineer app](10_Daily_Operations_Handbook/daily_app/index.html) in a browser (download the folder first, because GitHub shows only the code). It gives today's topic, a timer, flashcards, incident drills, the shift checks with a report, and your skill record.
 4. Begin with [Linux](01_Linux_Infrastructure/16_Linux_System_Administration.md), chapter 1.
+
+**Cloud Core engineer?** Begin with [the six-month program](20_Telecom_Cloud_Core/57_Six_Month_Cloud_Core_Program.md): assessment, 24 weeks, first seven days and the full lesson of day 1. In the app choose the plan *Cloud Core*. In Claude Code type `/mentor today`.
 
 ## I need something now
 
@@ -19,14 +21,17 @@ A study library for mobile money maintenance, enterprise infrastructure and DevO
 | Payments are wrong or missing | [Mobile money troubleshooting](17_Mobile_Money_Fintech/23_Mobile_Money_Production_Troubleshooting.md) |
 | My morning checks | [Daily handbook](10_Daily_Operations_Handbook/10_Daily_DevOps_Operations_Handbook.md) and [forms](10_Daily_Operations_Handbook/29_Daily_Checklist_and_Reports.md) |
 | An error message, a port, a term | [Quick reference](14_Glossary_Quick_Reference/14_Glossary_and_Quick_Reference.md) |
-| A Word form | [18 templates](12_Practical_Projects/templates) |
+| A task that I never did, or 200 alarms | [Cloud core operations](20_Telecom_Cloud_Core/58_Cloud_Core_Operations_and_Communication.md) |
+| A capture of SIP, SS7, Diameter, 5G | [Signaling](20_Telecom_Cloud_Core/53_Signaling_Protocols_and_Call_Flows.md) and [telecom labs](20_Telecom_Cloud_Core/labs/README.md) |
+| A trainer who asks and corrects | `/mentor` in Claude Code ([rules](../.claude/skills/mentor/SKILL.md)) |
+| A Word form | [36 templates](12_Practical_Projects/templates) |
 | Install a server | [Twelve deployment labs](02_DevOps_Automation_IaC/50_End_to_End_Deployment_Projects.md) |
 | An interview next week | [Handbook](13_Interview_Preparation/13_Senior_Interview_Handbook.md) and [tests](13_Interview_Preparation/27_Linux_SQL_DBA_Interview_and_Assessment.md) |
 | A project for my portfolio | [28 projects](12_Practical_Projects/12_Practical_Projects_Portfolio.md) |
 
 ## All documents
 
-Each one exists as .md, .docx and .pdf. Documents 16 to 51 are stored in the folder of their subject.
+Each one exists as .md, .docx and .pdf. Documents 16 to 58 are stored in the folder of their subject.
 
 <!-- index -->
 | No. | Document | Read | Folder of the labs |
@@ -79,6 +84,13 @@ Each one exists as .md, .docx and .pdf. Documents 16 to 51 are stored in the fol
 | 49 | [Huawei Server Production Operations and Troubleshooting](18_Huawei_Servers_Storage/49_Huawei_Server_Operations.md) | [PDF](18_Huawei_Servers_Storage/49_Huawei_Server_Operations.pdf) | [labs](18_Huawei_Servers_Storage/labs) |
 | 50 | [End-to-End Enterprise Infrastructure Deployment Projects](02_DevOps_Automation_IaC/50_End_to_End_Deployment_Projects.md) | [PDF](02_DevOps_Automation_IaC/50_End_to_End_Deployment_Projects.pdf) | [labs](02_DevOps_Automation_IaC/labs) |
 | 51 | [Daily Cockpit and Expert Path](10_Daily_Operations_Handbook/51_Daily_Cockpit_and_Expert_Path.md) | [PDF](10_Daily_Operations_Handbook/51_Daily_Cockpit_and_Expert_Path.pdf) |  |
+| 52 | [Telecom Fundamentals and Architecture](20_Telecom_Cloud_Core/52_Telecom_Fundamentals_and_Architecture.md) | [PDF](20_Telecom_Cloud_Core/52_Telecom_Fundamentals_and_Architecture.pdf) | [labs](20_Telecom_Cloud_Core/labs) |
+| 53 | [Signaling Protocols and Call Flows](20_Telecom_Cloud_Core/53_Signaling_Protocols_and_Call_Flows.md) | [PDF](20_Telecom_Cloud_Core/53_Signaling_Protocols_and_Call_Flows.pdf) | [labs](20_Telecom_Cloud_Core/labs) |
+| 54 | [Huawei Cloud Core Products](20_Telecom_Cloud_Core/54_Huawei_Cloud_Core_Products.md) | [PDF](20_Telecom_Cloud_Core/54_Huawei_Cloud_Core_Products.pdf) | [labs](20_Telecom_Cloud_Core/labs) |
+| 55 | [Telecom Cloud and Data Centre](20_Telecom_Cloud_Core/55_Telecom_Cloud_and_Data_Centre.md) | [PDF](20_Telecom_Cloud_Core/55_Telecom_Cloud_and_Data_Centre.pdf) | [labs](20_Telecom_Cloud_Core/labs) |
+| 56 | [Cloud Core Project Delivery](20_Telecom_Cloud_Core/56_Cloud_Core_Project_Delivery.md) | [PDF](20_Telecom_Cloud_Core/56_Cloud_Core_Project_Delivery.pdf) | [labs](20_Telecom_Cloud_Core/labs) |
+| 57 | [Six-Month Cloud Core Program](20_Telecom_Cloud_Core/57_Six_Month_Cloud_Core_Program.md) | [PDF](20_Telecom_Cloud_Core/57_Six_Month_Cloud_Core_Program.pdf) | [labs](20_Telecom_Cloud_Core/labs) |
+| 58 | [Cloud Core Operations and Communication](20_Telecom_Cloud_Core/58_Cloud_Core_Operations_and_Communication.md) | [PDF](20_Telecom_Cloud_Core/58_Cloud_Core_Operations_and_Communication.pdf) | [labs](20_Telecom_Cloud_Core/labs) |
 <!-- /index -->
 
 Document 30 is the [competency workbook](00_Master_Roadmap/Competency_Matrix_and_Tracker.xlsx). The flashcards for Anki are CSV files in [folder 15](15_Revision_Flashcards_Assessments).

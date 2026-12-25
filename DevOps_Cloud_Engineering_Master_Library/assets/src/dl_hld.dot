@@ -1,0 +1,29 @@
+digraph g { rankdir=TB; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ r [label="Radio sites",fillcolor="white"];
+ a1 [label="Site A: control\n(AMF, SMF, PCF ...)",fillcolor="#DDF0DD"];
+ a2 [label="Subscriber data\n(master)",fillcolor="#F9DDDD"];
+ a3 [label="User plane A",fillcolor="#FFE8C2"];
+ b1 [label="Site B: control",fillcolor="#DDF0DD"];
+ b2 [label="Subscriber data\n(copy)",fillcolor="#F9DDDD"];
+ b3 [label="User plane B",fillcolor="#FFE8C2"];
+ v [label="Third room:\nvoter",fillcolor="white"];
+ i [label="Internet, companies",fillcolor="white"];
+ c [label="CRM, billing, monitoring",fillcolor="white"];
+ r->a1 [label="N2"];
+ r->a3 [label="N3"];
+ r->b1 [label="N2"];
+ r->b3 [label="N3"];
+ a1->a2 [label=""];
+ b1->b2 [label=""];
+ a2->b2 [label="copy",constraint=false];
+ a1->a3 [label="N4"];
+ b1->b3 [label="N4"];
+ a2->v [label=""];
+ b2->v [label=""];
+ a3->i [label="N6"];
+ b3->i [label="N6"];
+ c->a1 [label=""];
+ c->b1 [label=""];
+ subgraph cluster_0 { label="Site A"; style="rounded,dashed"; color="#888888";  a1; a2; a3; }
+ subgraph cluster_1 { label="Site B"; style="rounded,dashed"; color="#888888";  b1; b2; b3; }
+}

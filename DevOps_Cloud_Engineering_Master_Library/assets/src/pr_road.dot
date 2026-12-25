@@ -1,0 +1,14 @@
+digraph g { rankdir=LR; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ a [label="1 Foundations\nweeks 1-4",fillcolor="#E8F0FA"];
+ b [label="2 Infrastructure\nweeks 5-8",fillcolor="#E8F0FA"];
+ c [label="3 Telecom\nweeks 9-12",fillcolor="#DDF0DD"];
+ d [label="4 Products, platform\nweeks 13-16",fillcolor="#DDF0DD"];
+ e [label="5 Delivery\nweeks 17-20",fillcolor="#FFE8C2"];
+ f [label="6 Advanced\nweeks 21-24",fillcolor="#F9DDDD"];
+ a->b [label="gate 1",dir=forward];
+ b->c [label="gate 2",dir=forward];
+ c->d [label="gate 3",dir=forward,constraint=false];
+ a->d [label="",style=invis];
+ d->e [label="gate 4",dir=forward];
+ e->f [label="gate 5",dir=forward];
+}

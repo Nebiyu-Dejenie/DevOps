@@ -1,0 +1,11 @@
+digraph g { rankdir=TB; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ h [label="One used PC with Proxmox",fillcolor="white"];
+ 1 [label="VM lab\n2 CPU, 2 GB\nLinux, SSH, SQL",fillcolor="#E8F0FA"];
+ 2 [label="VM peer + VM mon\nnetworks, SIP, SS7,\nmonitoring",fillcolor="#DDF0DD"];
+ 3 [label="VM core + VM up\n5G core, delivery project",fillcolor="#FFE8C2"];
+ n [label="Own bridge, no way to\nthe company network",fillcolor="#F9DDDD"];
+ h->n [label=""];
+ n->1 [label="weeks 1-4"];
+ n->2 [label="weeks 5-12"];
+ n->3 [label="weeks 12-24"];
+}

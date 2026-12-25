@@ -62,6 +62,8 @@ def style(path):
             p.paragraph_format.left_indent = Cm(0.1)
             shd = shade_element("F3F5F7"); p._p.pPr.find(qn("w:ind")).addprevious(shd)
             for r in p.runs: r.font.size = Pt(size)
+    for w in d.element.body.iter(qn("w:t")):                         # pandoc keeps the backslash of "\\|" inside code in tables
+        if w.text and "\\|" in w.text: w.text = w.text.replace("\\|", "|")
     for t in d.tables:
         t.alignment = WD_TABLE_ALIGNMENT.CENTER; t.autofit = False
         b = OxmlElement("w:tblBorders")

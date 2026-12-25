@@ -12,6 +12,7 @@
 | 6 | Containers, monitoring, logging | 05, 06, 48 | **Done** |
 | 7 | Security, DR, cloud, IT operations, enterprise runbooks | 01, 04, 07, 08, 09, 10, 11, and 18 Word templates | **Done** |
 | 8 | Integration, projects, interviews, glossary, final gap check | 12–15, 26–28, 50, new chapters in 17, 18 and 44 | **Done** |
+| 9 | Telecom cloud core: fundamentals, signaling, products, telecom cloud, delivery, six-month program, operations. 18 more templates, trainer `/mentor`, second plan in the app | 52–58 | **Done**. Huawei details of the real release stay open, see below |
 
 The status of each document is in the workbook, sheet *Coverage*.
 
@@ -65,9 +66,14 @@ The status of each document is in the workbook, sheet *Coverage*.
 | Shell kit (`10/ops_tool/shell_kit.sh`) | Bash 5.2 | Pass |
 | 14 break-and-repair drills (`11/labs/drill.sh`): broken, noticed, repaired | Ubuntu 24.04 VM | Pass, all 14 |
 | Three expert experiments (`11/labs/expert_lab.sh`) | Python, Docker, PostgreSQL 16 | Pass |
+| SIP lab: good call and 8 faults (`20/labs/sip`) | Kamailio, container | Pass, all 9 |
+| SS7 over IP: call and 3 faults (`20/labs/sigtran`) | osmo-stp, Ubuntu 24.04 VM | Pass, all 4 |
+| 5G core with simulated phone: attach, 5 faults, Diameter (`20/labs/core5g`) | Open5GS 2.7.2, UERANSIM 3.2.6, VM with 4 GB | Pass, about 0.9 GB memory used |
+| VRF, QoS, IPv6, MTU (`20/labs/network`) | Network namespaces | Pass. Voice delay 290 ms without and 0.5 ms with priority |
+| Method of procedure of Document 56, with rollback | same VM, 5G core | Pass. Two corrections came from the test |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
-**Not tested:** Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.
+**Not tested:** any Huawei core product, OpenStack, an IMS core, real radio, the Kubernetes examples of Document 55, Zabbix, Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.
 
 ## Depth check
 
@@ -80,6 +86,6 @@ All 1,052 different bullet points of the request were compared with the text of 
 ## Open points
 
 1. The text of both job descriptions is missing. The matrix uses the responsibilities in your written request.
-2. Huawei-specific details marked **[VERIFY]** must be checked in the manual of your model.
+2. Huawei-specific details marked **[VERIFY]** must be checked in the manual of your model. The support site of Huawei refuses automatic reading, so product manuals of the cloud core could **not** be opened. Document 54 marks each statement: A confirmed on an official page, B only from a search result, C must be asked.
 3. The official PostgreSQL 16 pages on memory, point-in-time recovery, locking, client authentication, vacuuming and synchronous replication were opened, and the main statements in Document 18 were compared with them. For openEuler 24.03 LTS SP3, the official pages on installation, Kickstart, hardening, SysCare, sysmonitor, A-Tune and KAE were opened. Huawei's support site refused automated access (HTTP 403), so open the Huawei links in your browser and check those details yourself. Other reference links were not opened.
 4. The sheet *To Confirm* lists 12 facts about your real environment. Fill it in from authorised sources, and **not in this public repository**.

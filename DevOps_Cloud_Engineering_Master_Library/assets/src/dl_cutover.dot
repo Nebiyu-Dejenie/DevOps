@@ -1,0 +1,15 @@
+digraph g { rankdir=LR; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ g [label="Go / no-go\n16:00",fillcolor="white"];
+ a [label="1%\nown staff",fillcolor="#E8F0FA"];
+ b [label="5%\none area",fillcolor="#E8F0FA"];
+ c [label="25%",fillcolor="#FFE8C2"];
+ d [label="100%",fillcolor="#DDF0DD"];
+ r [label="Back to the old system\n17 minutes, tested",fillcolor="#F9DDDD"];
+ g->a [label="",dir=forward];
+ a->b [label="numbers good",dir=forward];
+ b->c [label="numbers good",dir=forward];
+ c->d [label="numbers good",dir=forward];
+ a->r [label="",dir=forward];
+ b->r [label="",dir=forward];
+ c->r [label="before 03:00",dir=forward];
+}

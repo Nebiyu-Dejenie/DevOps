@@ -103,3 +103,24 @@ security,Many failed logins,"Attack, or a forgotten service with an old password
 security,Unknown process or user,"Do not delete, do not restart. Save evidence, call security",ps auxf ; ss -tnp ; last -a | head,11,reads only
 hardware,"iBMC does not answer, but the system works",Only the management port or controller is disturbed,Check cable and address first ; then a controller reset by change,49,changes something
 hardware,Memory: many correctable errors,The module announces a fault. Plan the exchange,Event log of the controller ; ras-mc-ctl --errors,49,reads only
+telecom,Phone has data but no calls,IMS registration or the ims session is missing,Is the phone registered in IMS? Is the ims APN session up?,53,reads only
+telecom,"SIP 401 on REGISTER, then 200",Normal: challenge and answer,nothing to do,53,reads only
+telecom,SIP 401 again after the answer,Wrong password or account,Compare account and secret on both sides,53,reads only
+telecom,SIP 480 at once,The called phone is not registered,Check the registration of the called number,53,reads only
+telecom,SIP 408 after some seconds,Registered but not reachable,Look for repeated INVITE in the capture,53,reads only
+telecom,SIP 488,No common codec,Compare the m= lines of both SDPs,53,reads only
+telecom,One-way voice or no voice,Media path: wrong address in SDP or blocked RTP ports,Read c= and m= on both sides ; count RTP at both ends,53,reads only
+telecom,Call ends after exactly 32 s,ACK does not arrive,Ladder of one call: where does the ACK go?,53,reads only
+telecom,SCTP INIT is answered by ABORT,Host alive but no program listens,ss -na | grep 2905,53,reads only
+telecom,SCTP INIT without any answer,Firewall or route or the way back,tcpdump -ni any sctp,53,reads only
+telecom,M3UA up but no traffic,ASP not active or wrong routing context,Compare ASP state and routing context and point codes,53,reads only
+telecom,M3UA DUNA,A point code behind the STP is gone,State of the partner behind the STP,53,reads only
+telecom,Diameter peer closes after CER,Origin-Host or realm does not match,Compare the names letter by letter,53,reads only
+telecom,Diameter 5001,Customer unknown in the HSS,Compare IMSI and provisioning,53,reads only
+telecom,5G registration reject without authentication,No subscriber record,Compare IMSI with the UDM record,53,reads only
+telecom,Synch failure at every attach of one SIM,Keys or counters differ,Compare the key record with the security team,53,reads only
+telecom,Registration good but PDU session rejected,User plane or N4 is down or wrong data network name,Capture N4: does the UPF answer?,53,reads only
+telecom,Small pages load but big downloads hang,MTU in a tunnel,ping -M do -s 1372 ADDRESS,55,reads only
+telecom,Voice bad only at busy time,Line is full and voice has no priority,Interface drops per queue ; DSCP in a capture,55,reads only
+telecom,OpenStack: No valid host was found,No host fits: CPU or memory or placement rule,openstack server show NAME -c fault,55,reads only
+telecom,100% CPU on a user plane process,Normal with DPDK,Check dropped packets not CPU,55,reads only

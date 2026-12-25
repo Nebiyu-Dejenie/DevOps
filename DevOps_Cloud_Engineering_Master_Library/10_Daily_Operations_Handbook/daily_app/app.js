@@ -58,8 +58,11 @@ const saveDay = () => save("d-" + dayKey());
 const MODES = { full: ["Full, 3 hours", { warm: 30, learn: 60, lab: 60, recall: 20, report: 10 }], half: ["Half, 90 minutes", { warm: 20, lab: 60, report: 10 }], small: ["Tired, 40 minutes", { warm: 30, report: 10 }], min: ["Minimum, 10 minutes", { warm: 7, report: 3 }] };
 const STEP = { warm: "Warm-up", learn: "Learn", lab: "Lab", recall: "Recall", report: "Report" };
 const mode = () => MODES[today().mode] ? today().mode : "full";
-const pos = () => Math.min(get("meta").pos || 0, PLAN.length - 1);
-const topic = () => PLAN[today().topic ?? pos()];
+// Two plans with separate positions: DevOps (PLAN) and Cloud Core (CORE). Without a choice: DevOps if it was already begun.
+const core = () => (get("meta").track ?? (get("meta").pos ? "devops" : "core")) === "core";
+const plan = () => core() ? CORE : PLAN, POS = () => core() ? "posCore" : "pos", TOP = () => core() ? "topicCore" : "topic";
+const pos = () => Math.min(get("meta")[POS()] || 0, plan().length - 1);
+const topic = () => plan()[today()[TOP()] ?? pos()];
 const worked = d => d && (Object.values(d.done || {}).some(Boolean) || d.cards || Object.keys(d.inc || {}).length);
 function streak() { let k = dayKey(), n = 0; if (!worked(S["d-" + k])) k = addDays(k, -1); while (worked(S["d-" + k])) { n++; k = addDays(k, -1); } return n; }
 const allCards = () => [...CARDS.map(([q, a, t]) => ({ id: hash(q), q, a, t })), ...Object.entries(get("own")).filter(([, c]) => c && !c.off).map(([id, c]) => ({ id, ...c, own: 1 }))];
@@ -107,25 +110,27 @@ setInterval(tick, 500);
 // ---------- views ----------
 const V = {};
 V.today = () => {
-  const d = today(), m = MODES[mode()][1], steps = Object.keys(m), t = topic(), u = T(), i = PLAN.indexOf(t);
+  const d = today(), m = MODES[mode()][1], steps = Object.keys(m), t = topic(), u = T(), i = plan().indexOf(t);
   if (u.day !== dayKey() || !(u.step in m)) setStep(steps.find(s => !d.done?.[s]) || steps[0]);
   const s = T().step, y = S["d-" + addDays(dayKey(), -1)] || {}, all = steps.every(x => d.done?.[x]);
-  main.innerHTML = `<h1>${esc(t.n)}</h1><p class="soft">Plan day ${i + 1} of ${PLAN.length}${t.t ? ", test day" : ""}. ${streak() ? `${streak()} day${streak() > 1 ? "s" : ""} in a row.` : "Finish one step to start your run of days."}</p>
+  main.innerHTML = `<h1>${esc(t.n)}</h1><p class="soft">${t.w ? `Week ${t.w}, plan day` : "Plan day"} ${i + 1} of ${plan().length}${t.t ? ", test day" : ""}. ${streak() ? `${streak()} day${streak() > 1 ? "s" : ""} in a row.` : "Finish one step to start your run of days."}</p>
+  <div class="row" role="group" aria-label="Plan"><button data-track="core" aria-pressed="${core()}">Cloud Core, 24 weeks</button><button data-track="devops" aria-pressed="${!core()}">DevOps</button></div>
   <div class="row" role="group" aria-label="Time you have">${Object.entries(MODES).map(([k, v]) => `<button data-mode="${k}" aria-pressed="${k === mode()}">${v[0]}</button>`).join("")}</div>
   <div class="day">${steps.map(x => `<button data-step="${x}" style="flex:${m[x]} 1 0" class="${d.done?.[x] ? "done" : ""} ${x === s ? "now" : ""}" aria-pressed="${x === s}"><span>${STEP[x]}${d.done?.[x] ? " ✓" : ""}</span><b>${m[x]} min</b></button>`).join("")}</div>
   <div class="two"><section><h2>${stepTitle(s, t)}</h2>${stepBody(s, t, d, y)}
     <div class="row"><button class="go" id="done">${d.done?.[s] ? "Mark as not done" : "Step done"}</button></div></section>
   <section><div id="clock" class="clock"></div><div class="row"><button id="tgo">${T().end ? "Pause" : "Start timer"}</button><button id="treset">Reset</button></div>
   ${all ? `<h3>All steps are done</h3><p>Move to the next topic only if you can answer without notes: <b>${esc(t.p)}</b></p><div class="row"><button class="go" id="next">I can answer it: next topic</button><button id="stay">Not yet: repeat tomorrow</button></div>` : `<h3>Question of the day</h3><p>${esc(t.p)}</p>`}
-  <label><span>Change the topic</span><select id="topic">${PLAN.map((p, j) => `<option value="${j}" ${j === i ? "selected" : ""}>${j + 1}. ${esc(p.n)}</option>`).join("")}</select></label></section></div>`;
+  <label><span>Change the topic</span><select id="topic">${plan().map((p, j) => `<option value="${j}" ${j === i ? "selected" : ""}>${j + 1}. ${esc(p.n)}</option>`).join("")}</select></label></section></div>`;
   tick();
+  on("[data-track]", b => { get("meta").track = b.dataset.track; save("meta"); render(); });
   on("[data-mode]", b => { d.mode = b.dataset.mode; saveDay(); ui().t = null; save("ui"); render(); });
   on("[data-step]", b => { setStep(b.dataset.step); render(); });
-  $("#done").onclick = () => { d.done ??= {}; d.done[s] = !d.done[s]; if (d.done[s]) { d.topic ??= i; const n = steps.find(x => !d.done[x]); if (n) setStep(n); } saveDay(); render(); };
+  $("#done").onclick = () => { d.done ??= {}; d.done[s] = !d.done[s]; if (d.done[s]) { d[TOP()] ??= i; const n = steps.find(x => !d.done[x]); if (n) setStep(n); } saveDay(); render(); };
   $("#tgo").onclick = () => { const x = T(); if (x.end) { x.left = remain(); x.end = 0; } else { if (!x.left) x.left = m[s] * 6e4; x.end = Date.now() + x.left; } save("ui"); $("#tgo").textContent = x.end ? "Pause" : "Start timer"; };
   $("#treset").onclick = () => { setStep(s); render(); };
-  $("#topic").onchange = e => { d.topic = get("meta").pos = +e.target.value; save("meta"); saveDay(); render(); };
-  if (all) { $("#next").onclick = () => { get("meta").pos = Math.min(i + 1, PLAN.length - 1); d.topic = i; save("meta"); saveDay(); say("Tomorrow: " + PLAN[pos()].n); }; $("#stay").onclick = () => { get("meta").pos = i; save("meta"); say("The same topic returns tomorrow"); }; }
+  $("#topic").onchange = e => { d[TOP()] = get("meta")[POS()] = +e.target.value; save("meta"); saveDay(); render(); };
+  if (all) { $("#next").onclick = () => { get("meta")[POS()] = Math.min(i + 1, plan().length - 1); d[TOP()] = i; save("meta"); saveDay(); say("Tomorrow: " + plan()[pos()].n); }; $("#stay").onclick = () => { get("meta")[POS()] = i; save("meta"); say("The same topic returns tomorrow"); }; }
   bindStep(s, t, d);
 };
 const stepTitle = (s, t) => ({ warm: t.t ? "Ten cards and one incident" : "Wake up what you know", learn: `${esc(t.c)}`, lab: "Do it with your hands", recall: "Empty page, no notes", report: "Three honest lines in English" })[s];

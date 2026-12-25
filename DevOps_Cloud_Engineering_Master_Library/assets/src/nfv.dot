@@ -1,0 +1,20 @@
+digraph g { rankdir=TB; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ o [label="OSS / BSS of the operator",fillcolor="white"];
+ e [label="Element managers",fillcolor="#E8F0FA"];
+ v [label="Network functions\nVNF, CNF",fillcolor="#E8F0FA"];
+ i [label="NFVI: virtual compute, storage, network",fillcolor="#DDF0DD"];
+ h [label="Hardware: servers, storage, switches",fillcolor="#FFE8C2"];
+ n [label="NFVO: complete services",fillcolor="#F9DDDD"];
+ m [label="VNFM: life of one function",fillcolor="#F9DDDD"];
+ w [label="VIM: OpenStack, Kubernetes",fillcolor="#F9DDDD"];
+ o->e [label=""];
+ e->v [label=""];
+ v->i [label=""];
+ i->h [label=""];
+ o->n [label="",constraint=false];
+ n->m [label=""];
+ m->w [label=""];
+ m->v [label="",constraint=false];
+ w->i [label="",constraint=false];
+ subgraph cluster_0 { label="MANO"; style="rounded,dashed"; color="#888888";  n; m; w; }
+}

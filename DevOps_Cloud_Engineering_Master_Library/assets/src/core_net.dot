@@ -1,0 +1,24 @@
+digraph g { rankdir=LR; graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.5,pad=0.2]; node [shape=box,style="rounded,filled",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.13,0.07"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10.5,dir=none];
+ a [label="Administrator",fillcolor="white"];
+ j [label="Jump server",fillcolor="white"];
+ m [label="Management plane",fillcolor="#DDF0DD"];
+ s [label="Signaling plane\nN2, N4, S6a, SS7",fillcolor="#E8F0FA"];
+ u [label="User plane\nN3, N6",fillcolor="#FFE8C2"];
+ t [label="Storage and cluster\nplane",fillcolor="white"];
+ f [label="Core functions",fillcolor="#F9DDDD"];
+ r [label="Radio sites",fillcolor="white"];
+ p [label="Partners, roaming",fillcolor="white"];
+ i [label="Internet",fillcolor="white"];
+ d [label="Storage",fillcolor="white"];
+ a->j [label=""];
+ j->m [label=""];
+ m->f [label=""];
+ r->s [label=""];
+ p->s [label=""];
+ s->f [label=""];
+ r->u [label=""];
+ u->i [label=""];
+ f->u [label=""];
+ f->t [label=""];
+ t->d [label=""];
+}

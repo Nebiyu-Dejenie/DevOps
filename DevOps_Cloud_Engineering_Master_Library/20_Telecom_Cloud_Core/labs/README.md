@@ -28,3 +28,5 @@ c=$(shuf -n1 -e busy notregistered dead codec oneway cancel); docker run --rm mm
 | Capture is empty | `tshark` needs root |
 
 Key and OPc in `core5g` are the public example values of the Open5GS documentation. **Never** put values of a real SIM into a file.
+
+**Kubernetes for network functions** (`kubernetes`, Document 55): needs Docker, `kind` and `kubectl`. `kind create cluster --name core55 --config kind.yaml`, `kubectl apply -f udr.yaml`, `./udr_lab.sh` (2 minutes). Clean up: `kind delete cluster --name core55`. The script stops if another cluster is selected.

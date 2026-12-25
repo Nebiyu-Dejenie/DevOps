@@ -29,7 +29,7 @@ It recognises commands, SQL, codes (SIP, HTTP, Diameter, ISUP, 4G, 5G, PostgreSQ
 | Finds hidden changes: `find -delete`, `sed -i`, `EXPLAIN ANALYZE DELETE` | Look into a script or program |
 | Says *not known* instead of *safe*, also for commands of telecom equipment | Replace approval, manual or a colleague |
 
-It was tested with 323 cases, 167 of them dangerous commands that look harmless (`node test_desk.js`). A tool with 323 good tests can still be wrong in case 324. **You press Enter, not the page.**
+It is tested with 1,005 cases (`node test_desk.js`). Be careful all the same: when we attacked it with unusual spellings such as `ip a d` or `curl -sXDELETE`, 48 dangerous commands were first shown as read-only. They are corrected. In a new set of 360 there were still 2, also corrected. **There will be a next one.** **You press Enter, not the page.**
 
 # 2. Tasks: a memory for your whole career
 

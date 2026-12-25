@@ -72,11 +72,12 @@ The status of each document is in the workbook, sheet *Coverage*.
 | 5G core with simulated phone: attach, 5 faults, Diameter (`20/labs/core5g`) | Open5GS 2.7.2, UERANSIM 3.2.6, VM with 4 GB | Pass, about 0.9 GB memory used |
 | VRF, QoS, IPv6, MTU (`20/labs/network`) | Network namespaces | Pass. Voice delay 290 ms without and 0.5 ms with priority |
 | Method of procedure of Document 56, with rollback | same VM, 5G core | Pass. Two corrections came from the test |
-| Work desk: command check, codes, log reader, hiding private data, calculators (`10/daily_app/test_desk.js`) | Node 22 | Pass, 323 cases |
+| Work desk: command check, codes, log reader, hiding private data, calculators (`10/daily_app/test_desk.js`) | Node 22 | Pass, 1,005 cases. The first hard test showed 48 dangerous commands as read-only: all corrected. A new set of 360 afterwards showed 2: corrected |
+| Kubernetes for network functions (`20/labs/kubernetes/udr_lab.sh`) | kind, Kubernetes 1.31.4, three nodes, stand-in program | Pass: 1,921 requests during an update, 0 errors. The network rule worked only after a component that enforces it was added |
 | Work desk in the browser: tasks, incident and change clocks, search, backup and restore, offline file | Chromium, 1100 and 360 px wide, Claude simulated | Pass, 132 and 136 checks |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
-**Not tested:** any Huawei core product, OpenStack, an IMS core, real radio, the Kubernetes examples of Document 55, Zabbix, Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.
+**Not tested:** any Huawei core product, OpenStack, an IMS core, real radio, a real network function on Kubernetes, SCTP services and Multus, Zabbix, Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.
 
 ## Depth check
 

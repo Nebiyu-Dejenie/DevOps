@@ -83,7 +83,7 @@ echo | openssl s_client -connect HOST:443 -servername HOST 2>/dev/null | openssl
 1. **Known forms:** passwords, tokens, keys, addresses, telephone numbers, IMSI, PIN, names of users and servers.
 2. **Unknown words:** the page knows about 22,000 ordinary and technical words. Every other word is hidden: names of people, customers, servers, projects.
 
-Then you see the exact text. Only your second press sends it. The same value keeps the same name (`HOST-1`), so a log can still be analysed, and the answer shows you the real names again. They come back only in your browser.
+On the page *Desk* you then see the exact text, and only your second press sends it (a short text without any hidden word goes at once). The other Claude buttons (study answers, work messages, drills) use the same filters, but without this preview. The same value keeps the same name (`HOST-1`), so a log can still be analysed, and the answer shows you the real names again. They come back only in your browser.
 
 | You want to | Do this |
 |---|---|

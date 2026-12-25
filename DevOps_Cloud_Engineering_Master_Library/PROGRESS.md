@@ -32,5 +32,5 @@ The status of each document is in the workbook, sheet *Coverage*.
 
 1. The text of both job descriptions is missing. The matrix uses the responsibilities in your written request.
 2. Huawei-specific details marked **[VERIFY]** must be checked in the manual of your model.
-3. Reference links to vendor sites were not opened during this work, because the network blocked them.
+3. The official PostgreSQL 16 pages on memory, point-in-time recovery, locking, client authentication, vacuuming and synchronous replication were opened, and the main statements in Document 18 were compared with them. The openEuler 24.03 LTS SP2 release notes were opened, but not its administrator guide. Huawei's support site refused automated access (HTTP 403), so open the Huawei links in your browser and check those details yourself. Other reference links were not opened.
 4. The sheet *To Confirm* lists 12 facts about your real environment. Fill it in from authorised sources, and **not in this public repository**.

@@ -6,7 +6,7 @@ subtitle: "Documents 31, 32 and 33: hardware, Huawei iBMC, and physical deployme
 # Read this first: safety and accuracy
 
 - This handbook does **not** assume your server model, CPU type or iBMC version. Wherever the answer depends on them, it says **[VERIFY]**. Look it up in the official manual of *your* model.
-- No physical Huawei server was available while writing. **All iBMC, BIOS and RAID commands here are illustrative and were not tested.** Standard Redfish paths follow the public DMTF standard. The search tools used for this edition could not open Huawei's support site, so check every Huawei detail there.
+- No physical Huawei server was available while writing. **All iBMC, BIOS and RAID commands here are illustrative and were not tested.** Standard Redfish paths follow the public DMTF standard. Huawei's support site refused automated access (HTTP 403) while this edition was written, so open it in your browser and check every Huawei detail there.
 - Never change RAID, boot, firmware or network settings on a live server without an approved change.
 
 # Part A. Inside a server

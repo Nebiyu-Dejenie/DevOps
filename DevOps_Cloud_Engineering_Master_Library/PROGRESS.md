@@ -74,7 +74,9 @@ The status of each document is in the workbook, sheet *Coverage*.
 | Method of procedure of Document 56, with rollback | same VM, 5G core | Pass. Two corrections came from the test |
 | Work desk: command check, codes, log reader, hiding private data, calculators (`10/daily_app/test_desk.js`) | Node 22 | Pass, 1,005 cases. The first hard test showed 48 dangerous commands as read-only: all corrected. A new set of 360 afterwards showed 2: corrected |
 | Kubernetes for network functions (`20/labs/kubernetes/udr_lab.sh`) | kind, Kubernetes 1.31.4, three nodes, stand-in program | Pass: 1,921 requests during an update, 0 errors. The network rule worked only after a component that enforces it was added |
-| Work desk in the browser: tasks, incident and change clocks, search, backup and restore, offline file | Chromium, 1100 and 360 px wide, Claude simulated | Pass, 132 and 136 checks |
+| Hiding private data (`test_desk.js`, four sets, 305 texts) | Node 22 | First version leaked in 75 of 121 texts, rules alone in 58 of 114 new ones. Now unknown words are hidden too: 1 of 30 new texts, corrected. All sets pass |
+| Calculators against Python (`ipaddress`, `stat`, `croniter`) | 4,000 networks, 4,096 file rights, 1,500 schedules | Pass, 0 differences |
+| Work desk in the browser: tasks, incident and change clocks, search, backup and restore, offline file | Chromium, 1100 and 360 px wide, Claude simulated | Pass, 136 checks each |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
 **Not tested:** any Huawei core product, OpenStack, an IMS core, real radio, a real network function on Kubernetes, SCTP services and Multus, Zabbix, Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.

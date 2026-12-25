@@ -29,7 +29,7 @@ It recognises commands, SQL, codes (SIP, HTTP, Diameter, ISUP, 4G, 5G, PostgreSQ
 | Finds hidden changes: `find -delete`, `sed -i`, `EXPLAIN ANALYZE DELETE` | Look into a script or program |
 | Says *not known* instead of *safe*, also for commands of telecom equipment | Replace approval, manual or a colleague |
 
-It is tested with 1,005 cases (`node test_desk.js`). Be careful all the same: when we attacked it with unusual spellings such as `ip a d` or `curl -sXDELETE`, 48 dangerous commands were first shown as read-only. They are corrected. In a new set of 360 there were still 2, also corrected. **There will be a next one.** **You press Enter, not the page.**
+It is tested with more than 1,000 cases (`node test_desk.js`). Be careful all the same: when we attacked it with unusual spellings such as `ip a d` or `curl -sXDELETE`, 48 dangerous commands were first shown as read-only. They are corrected. In a new set of 360 there were still 2, also corrected. **There will be a next one.** **You press Enter, not the page.**
 
 # 2. Tasks: a memory for your whole career
 
@@ -78,17 +78,34 @@ echo | openssl s_client -connect HOST:443 -servername HOST 2>/dev/null | openssl
 
 # 5. Private data
 
-- The desk replaces addresses, names after `user=`, telephone numbers, IMSI, passwords, tokens, keys and server names **before** Claude sees a text. You can look at the result first.
-- The same value keeps the same name (`IP-1`), so the text can still be analysed.
-- **It cannot recognise the name of a person or customer in a normal sentence.** Read before you send.
-- Some companies forbid every external tool. Then use the offline file on a computer where this is allowed, or only the ideas.
+**How it works.** Two filters, one after the other:
+
+1. **Known forms:** passwords, tokens, keys, addresses, telephone numbers, IMSI, PIN, names of users and servers.
+2. **Unknown words:** the page knows about 22,000 ordinary and technical words. Every other word is hidden: names of people, customers, servers, projects.
+
+Then you see the exact text. Only your second press sends it. The same value keeps the same name (`HOST-1`), so a log can still be analysed, and the answer shows you the real names again. They come back only in your browser.
+
+| You want to | Do this |
+|---|---|
+| Show a harmless word | Press it below the text |
+| Always hide your company, customers and projects | *Tools*, *Hide private data*, second field |
+| Send a text to a supplier or forum | *Tools*, *Hide private data*, copy |
+
+**Why two filters?** We tested the first one alone with 114 realistic texts that it had never seen: **58 still showed something private.** With the second filter: 1 of 30 new texts, corrected. Remember the principle for firewalls and rights too: *a list of what is forbidden always forgets something. Allow what you know, stop the rest.*
+
+**What it still cannot do**
+
+- A name that is also an ordinary word (*Price*, *Sun*), or a password such as `summer` in a normal sentence.
+- Amharic words: they are not checked. The page warns you.
+- The exact number can be harmless and the story still private: "the bank next to the stadium lost data".
+- Some companies forbid every external tool. Then use only the offline file, where this is allowed.
 
 # 6. So that it lasts for ten years
 
 1. **Backup each month:** *Proof*, *Save backup as a file*. The file is plain text (JSON) and can be read without this app.
 2. Keep two copies in private places. Never in a public repository.
 3. Test the restore once a year in another browser. You know why.
-4. The app is eight small files without any framework. No subscription, no server. If it breaks, any engineer can repair it. After a change: `node test_desk.js`, then `python3 build_single.py`.
+4. The app is nine small files without any framework. No subscription, no server. If it breaks, any engineer can repair it. After a change: `node test_desk.js`, then `python3 build_single.py`.
 
 # 7. Exercises
 

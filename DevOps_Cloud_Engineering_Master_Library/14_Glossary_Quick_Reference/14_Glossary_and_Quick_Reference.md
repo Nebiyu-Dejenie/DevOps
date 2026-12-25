@@ -261,7 +261,7 @@ tcpdump -ni any host 10.20.5.10 and port 5432 -c 20
 
 ## Database (read only)
 
-```bash
+```sql
 select state, count(*) from pg_stat_activity group by 1;
 select pid, now()-xact_start as age, left(query,60) from pg_stat_activity where xact_start is not null order by 2 desc limit 5;
 select pid, pg_blocking_pids(pid) from pg_stat_activity where cardinality(pg_blocking_pids(pid)) > 0;

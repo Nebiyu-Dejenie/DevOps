@@ -9,9 +9,9 @@
 | 3 | Mobile apps, data analysis, business analytics | 21, 22, 25 | **Done** |
 | 4 | Operating systems and platforms | 34–38, 43, 45, 49, supplement 16A, advanced part of 40–42 | **Done** |
 | 5 | Automation, CI/CD, application deployment | 02, 03, 46, 47 | **Done** |
-| 6 | Containers, monitoring, logging | 05, 06, 48 | Done |
-| 7 | Security, DR, cloud, IT operations, enterprise runbooks | 04, 07, 08, 09, 10, 11 | Planned |
-| 8 | Integration, projects, interviews, glossary, final gap check | 12–15, 26–28, 50 | Planned |
+| 6 | Containers, monitoring, logging | 05, 06, 48 | **Done** |
+| 7 | Security, DR, cloud, IT operations, enterprise runbooks | 01, 04, 07, 08, 09, 10, 11, and 18 Word templates | **Done** |
+| 8 | Integration, projects, interviews, glossary, final gap check | 12–15, 26–28, 50 | Next |
 
 The status of each document is in the workbook, sheet *Coverage*.
 
@@ -50,6 +50,11 @@ The status of each document is in the workbook, sheet *Coverage*.
 | Autoscaling, failure gallery, GitOps with Flux | same cluster | Pass |
 | Monitoring chain and alert unit tests (`06/labs/monitoring`) | Prometheus 2.55.1, Alertmanager 0.27.0, Grafana 11.4.0 | Pass |
 | Central logging, log investigation, SNMP v3, capacity forecast | rsyslog, OpenSearch 2.18.0, net-snmp | Pass |
+| Vault: unseal, policies, dynamic database passwords, audit (`07/labs/vault`) | Vault 1.18.3, PostgreSQL 16 | Pass |
+| Web application firewall, three scanners (`07/labs/waf`, `scan`) | Nginx, ModSecurity, gitleaks, pip-audit, checkov | Pass |
+| Disaster drill: failover, RPO and RTO measured, failback (`08/labs/dr_drill.sh`) | two temporary PostgreSQL 16 servers | Pass |
+| Encrypted backup, ransomware case, restore (`08/labs/backup_lab.sh`) | restic 0.16.4 | Pass |
+| AWS design (`04/labs/aws_three_tier`) | `terraform validate`, 3 tests with a simulated provider. **Not** created in a real account | Pass |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
 
 **Not tested:** Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.

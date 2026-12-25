@@ -1,0 +1,5 @@
+digraph G { graph [fontname="Liberation Sans",fontsize=13,bgcolor=white,nodesep=0.3,ranksep=0.45,pad=0.2]; node [shape=box,style="rounded,filled",fillcolor="#E8F0FA",color="#1F4E79",fontname="Liberation Sans",fontsize=12,margin="0.15,0.08"]; edge [color="#555555",fontname="Liberation Sans",fontsize=10]; rankdir=TB; compound=true;
+u [label="Customers",fillcolor="#DDF0DD"]; lb [label="Load balancer, HTTPS 443\npublic networks in both zones",fillcolor="#FFE8C2"];
+subgraph cluster_a { label="Zone A"; style="rounded,filled"; fillcolor="#F3F5F7"; color="#999999"; a1 [label="App server\nno public address"]; d1 [label="Database\nprimary",shape=cylinder]; }
+subgraph cluster_b { label="Zone B"; style="rounded,filled"; fillcolor="#F3F5F7"; color="#999999"; a2 [label="App server\nno public address"]; d2 [label="Database\nstandby",shape=cylinder]; }
+o [label="Own data centre",fillcolor="#DDF0DD"]; u->lb; lb->a1 [label="8085"]; lb->a2 [label="8085"]; a1->d1 [label="5432"]; a2->d1; d1->d2 [label="synchronous copy",constraint=false]; o->a2 [label="VPN or private line",dir=both,style=dashed]; }

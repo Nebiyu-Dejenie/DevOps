@@ -14,6 +14,7 @@
 | 8 | Integration, projects, interviews, glossary, final gap check | 12–15, 26–28, 50, new chapters in 17, 18 and 44 | **Done** |
 | 9 | Telecom cloud core: fundamentals, signaling, products, telecom cloud, delivery, six-month program, operations. 18 more templates, trainer `/mentor`, second plan in the app | 52–58 | **Done**. Huawei details of the real release stay open, see below |
 | 10 | Work desk: tasks, commands, codes, logs, tools, reports in one page | 59 | **Done** |
+| 11 | Plan, clock, week numbers, end dates, runbooks, new tools | 60 | **Done** |
 
 The status of each document is in the workbook, sheet *Coverage*.
 
@@ -78,6 +79,9 @@ The status of each document is in the workbook, sheet *Coverage*.
 | Calculators against Python (`ipaddress`, `stat`, `croniter`) | 4,000 networks, 4,096 file rights, 1,500 schedules | Pass, 0 differences |
 | Work desk in the browser: tasks, incident and change clocks, search, backup and restore, offline file | Chromium, 1100 and 360 px wide, Claude simulated | Pass, 136 checks each |
 | Daily engineer app | Chromium, 1100 and 360 px wide, with a simulated Claude account | Pass |
+| Planning, capture of one line, calendar file (`10/daily_app/test_work.js`) | Node 22, calendar read with Python `icalendar` | Pass, 60 cases. First unseen set: 54 of 64 lines understood. Corrected, second unseen set: 38 of 40 |
+| Server check, query plans, certificates, two lists, commands, runbooks (`10/daily_app/test_read.js`) | Node 22 with real output of 4 systems and PostgreSQL 16 | Pass, 175 cases. Two lists: 400 random pairs against Python, first 105 wrong, corrected to 0. 400 attacks on the command builder: 0 executed |
+| New pages Plan, Week, End dates, Runbooks | Chromium, 1100 and 360 px, also with a simulated Claude account | Pass, 266 checks for each version, and 6 with the account |
 
 **Not tested:** any Huawei core product, OpenStack, an IMS core, real radio, a real network function on Kubernetes, SCTP services and Multus, Zabbix, Android and iOS builds, a complete installation of any distribution other than Ubuntu (other systems only as containers), ARM64, Proxmox itself, Huawei hardware, iBMC, SmartKit, VRP switches, Windows Server, AIX, Solaris and Oracle Database. Commands for these are marked in the documents.
 

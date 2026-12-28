@@ -2,11 +2,11 @@
 
 A study library for mobile money maintenance, enterprise infrastructure, DevOps and telecom cloud core delivery. It starts at zero, uses simple English, and asks for **practical evidence** before a skill counts as learned.
 
-> **Status: all documents (00 to 59) are written.** That does not mean that *you* are finished: the library is complete when your workbook contains evidence. [PROGRESS.md](PROGRESS.md) shows what was tested and what was **not** tested.
+> **Status: all documents (00 to 60) are written.** That does not mean that *you* are finished: the library is complete when your workbook contains evidence. [PROGRESS.md](PROGRESS.md) shows what was tested and what was **not** tested.
 
 ## Open this every day
 
-**[The work desk](10_Daily_Operations_Handbook/daily_app/daily_engineer_offline.html)**: one file, works without internet (download it, then open it in a browser). Paste a task, a command, an error, a log or a code. It says if a command is safe, remembers every problem you solved, writes your messages and reports, and holds the study plans. [Guide, 15 minutes](10_Daily_Operations_Handbook/59_Work_Desk_for_Every_Day.md).
+**[The work desk](10_Daily_Operations_Handbook/daily_app/daily_engineer_offline.html)**: one file, works without internet (download it, then open it in a browser). Paste a task, a command, an error, a log or a code. It says if a command is safe, remembers every problem you solved, writes your messages and reports, plans your day with a clock, warns before certificates and contracts end, runs your procedures step by step, and holds the study plans. Guides: [the desk](10_Daily_Operations_Handbook/59_Work_Desk_for_Every_Day.md), [plan, track and finish](10_Daily_Operations_Handbook/60_Plan_Track_and_Finish.md).
 
 ## Start here
 
@@ -35,7 +35,7 @@ A study library for mobile money maintenance, enterprise infrastructure, DevOps 
 
 ## All documents
 
-Each one exists as .md, .docx and .pdf. Documents 16 to 59 are stored in the folder of their subject.
+Each one exists as .md, .docx and .pdf. Documents 16 to 60 are stored in the folder of their subject.
 
 <!-- index -->
 | No. | Document | Read | Folder of the labs |
@@ -96,6 +96,7 @@ Each one exists as .md, .docx and .pdf. Documents 16 to 59 are stored in the fol
 | 57 | [Six-Month Cloud Core Program](20_Telecom_Cloud_Core/57_Six_Month_Cloud_Core_Program.md) | [PDF](20_Telecom_Cloud_Core/57_Six_Month_Cloud_Core_Program.pdf) | [labs](20_Telecom_Cloud_Core/labs) |
 | 58 | [Cloud Core Operations and Communication](20_Telecom_Cloud_Core/58_Cloud_Core_Operations_and_Communication.md) | [PDF](20_Telecom_Cloud_Core/58_Cloud_Core_Operations_and_Communication.pdf) | [labs](20_Telecom_Cloud_Core/labs) |
 | 59 | [Work Desk for Every Day](10_Daily_Operations_Handbook/59_Work_Desk_for_Every_Day.md) | [PDF](10_Daily_Operations_Handbook/59_Work_Desk_for_Every_Day.pdf) |  |
+| 60 | [Plan, Track and Finish](10_Daily_Operations_Handbook/60_Plan_Track_and_Finish.md) | [PDF](10_Daily_Operations_Handbook/60_Plan_Track_and_Finish.pdf) |  |
 <!-- /index -->
 
 Document 30 is the [competency workbook](00_Master_Roadmap/Competency_Matrix_and_Tracker.xlsx). The flashcards for Anki are CSV files in [folder 15](15_Revision_Flashcards_Assessments).

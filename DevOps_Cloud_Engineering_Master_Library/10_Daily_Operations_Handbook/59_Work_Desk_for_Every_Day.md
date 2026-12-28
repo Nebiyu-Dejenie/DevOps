@@ -12,6 +12,8 @@ Read it once, 15 minutes. Afterwards you need only the app: `daily_app/index.htm
 | A command from a colleague, the internet or an AI | **Desk**, paste it | *Read-only, low-risk, change, destructive* or *not known* |
 | An error, a code, a log | **Desk** | Meaning, first error, next look |
 | A task | **Desk** or **Tasks** | Steps, clock, finished messages |
+| Too many tasks, end dates, a procedure | **Plan**, see Document 60 | A true plan for today, a clock, runbooks |
+| A server check, a certificate, a slow query, two lists | **Desk** or **Tools**, see Document 60 | The problems first |
 | A calculation | **Tools** | Networks, latest rollback time, availability, copy time, disk full date |
 | Your manager asks "What did you do this year?" | **Tasks**, *What did I achieve?* | A list with proof |
 
@@ -105,7 +107,7 @@ On the page *Desk* you then see the exact text, and only your second press sends
 1. **Backup each month:** *Proof*, *Save backup as a file*. The file is plain text (JSON) and can be read without this app.
 2. Keep two copies in private places. Never in a public repository.
 3. Test the restore once a year in another browser. You know why.
-4. The app is nine small files without any framework. No subscription, no server. If it breaks, any engineer can repair it. After a change: `node test_desk.js`, then `python3 build_single.py`.
+4. The app is twelve files without any framework. No subscription, no server. If it breaks, any engineer can repair it. After a change: `node test_desk.js`, `node test_work.js`, `node test_read.js`, then `python3 build_single.py`.
 
 # 7. Exercises
 
@@ -123,4 +125,4 @@ On the page *Desk* you then see the exact text, and only your second press sends
 - Work log and record of results: <https://jvns.ca/blog/brag-documents/>, <https://blog.pragmaticengineer.com/work-log-template-for-software-engineers/>
 - Certificate lifetimes (ballot SC-081v3): <https://www.digicert.com/blog/tls-certificate-lifetimes-will-officially-reduce-to-47-days>
 - SQLSTATE codes: <https://www.postgresql.org/docs/current/errcodes-appendix.html>. Telecom code names: protocol tables of Wireshark
-- Document 51 (cockpit in the terminal), Document 58 (14 points, communication)
+- Document 60 (plan, week, end dates, runbooks), Document 51 (cockpit in the terminal), Document 58 (14 points, communication)

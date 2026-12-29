@@ -106,3 +106,14 @@
 - PROJECT_CONVERSATION_LOG: Session 7 (Phase 8) completed, sanitised
 - START_HERE: experience calculator, referees, verification register, 57-entry database
 - _sync/sync.sh step 9: record row committed, scanned, pushed and verified |
+| 2026-12-29 14:58 UTC | 53ade20 | 53ade20 | PUSHED + VERIFIED (63 files) | Phase 9: official pages re-read 29 Dec 2026; CMU-Africa final deadline needs a test score; packs, deadlines, register and records updated
+
+- 20 official pages re-read (Official_Evidence_2026-12-29/INDEX.md): CMU-Africa, SMACCs, DUT rules E2 -> E1
+- CMU-Africa: early deadline passed; final 15 Jan 2027 requires DET/IELTS/TOEFL; recommender names only; no fee
+- Sweden SI: dates confirmed by SI (22 Dec); Karlstad ICS not SI-eligible (dropped); KAU Computer Science alternative
+- SMACCs: one-page letter, signed form, certified copies in one zip, referee upload within 15 days; portal link
+- AISS: open; submit by 15 Jan for feedback; no recommendation letters; DreamApply link
+- DUT: agency 10141; study plan signed by a DUT supervisor; professor letters; medical/police papers
+- Italy IYT 2027/28 call not published; EDISS dates confirmed; DAAD EPOS 2027/28 list has no IT course (parked)
+- English test plan, deadlines, verification register, Command Center, e-mails, HR requests, checklists, dashboard, status, START_HERE, conversation log, manifest
+- md2pdf.sh: LibreOffice fallback when Chromium is unavailable |

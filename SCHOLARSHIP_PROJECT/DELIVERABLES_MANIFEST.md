@@ -8,7 +8,7 @@ Every Phase 1–5 deliverable: where it is, what it is for, and its status.
 | File | Location | Purpose | Version | Formats | Completion status | Editable | Reviewed by you | Final |
 |---|---|---|---|---|---|---|---|---|
 | START_HERE | (project root) | Entry point: where everything is | – | md | Complete | Yes | No | No |
-| 00_DASHBOARD | APPLICATION_EXECUTION_CENTER | Main dashboard: 5 tasks, top 5 opportunities, folder links | – | md pdf | Complete (8 Nov 2026) | Yes | No | No |
+| 00_DASHBOARD | APPLICATION_EXECUTION_CENTER | Main dashboard: what changed, 5 tasks, top opportunities, folder links | – | md pdf | Complete (29 Dec 2026) | Yes | No | No |
 | 00_PHASE5_COMPLETION_AUDIT | APPLICATION_EXECUTION_CENTER | Phase 5 completion audit (honest status ladder) | – | xlsx | Complete | Yes | No | No |
 | 01_MY_PROFILE | APPLICATION_EXECUTION_CENTER | Verified facts every application uses | – | md docx | Complete; work facts pending HR letters | Yes | No | No |
 | 02_TOP_SCHOLARSHIPS | APPLICATION_EXECUTION_CENTER | Priority strategy, readiness scorecard (A-D), financial gap | – | xlsx | Complete (re-score as evidence arrives) | Yes | No | No |
@@ -17,22 +17,23 @@ Every Phase 1–5 deliverable: where it is, what it is for, and its status.
 | 05_READY_TO_SEND_EMAILS | APPLICATION_EXECUTION_CENTER | E-mails to MoE, DUT, HUST, SMACCs, CMU-Africa | – | md docx | Ready for your approval | Yes | No | No |
 | CV_CMU-Africa_2pages | APPLICATION_EXECUTION_CENTER/06_FINAL_CV | CMU-Africa CV (2 pages), generated from the master profile | – | md docx | Draft: needs HR facts | Yes | No | No |
 | CV_Europe_Academic | APPLICATION_EXECUTION_CENTER/06_FINAL_CV | CV for AISS, SMACCs, EDISS | – | md docx | Draft: needs HR facts | Yes | No | No |
-| CV_content_for_SI_template | APPLICATION_EXECUTION_CENTER/06_FINAL_CV | Blocks to paste into SI's official CV template | – | md docx | Draft: template due 13 Nov | Yes | No | No |
+| CV_content_for_SI_template | APPLICATION_EXECUTION_CENTER/06_FINAL_CV | Blocks to paste into SI's official CV template | – | md docx | Draft: SI template now published; needs HR facts | Yes | No | No |
 | Technical_Project_Portfolio | APPLICATION_EXECUTION_CENTER/06_FINAL_CV | Master list of real projects + evidence gaps | – | md docx | Draft: needs your facts | Yes | No | No |
 | Profile_Strengthening_Plan | APPLICATION_EXECUTION_CENTER/06_FINAL_CV | Genuine improvements before deadlines vs long term | – | md docx | Complete | Yes | No | No |
-| 00_VERIFICATION_REGISTER | APPLICATION_EXECUTION_CENTER | Every key fact: verified (E1) vs search-indexed (E2) vs not found | – | xlsx | Complete (8 Nov 2026) | Yes | No | No |
+| 00_VERIFICATION_REGISTER | APPLICATION_EXECUTION_CENTER | Every key fact: verified (E1) vs search-indexed (E2) vs not found | – | xlsx | Complete (29 Dec 2026) | Yes | No | No |
 | CMU-Africa_SUBMISSION_PACK | APPLICATION_EXECUTION_CENTER/07_CMU_AFRICA | CMU-Africa: URLs, field map, 4 essays, video, need statement, guide, audit | – | md docx pdf | Draft ready for your review | Yes | No | No |
-| Sweden_SI_SUBMISSION_PACK | APPLICATION_EXECUTION_CENTER/08_SWEDEN_SI | Sweden SI: 3,000-h rule (E1), programmes, motivation, SU letter, forms, guide, audit | – | md docx pdf | Draft ready (templates due 13 Nov) | Yes | No | No |
+| Sweden_SI_SUBMISSION_PACK | APPLICATION_EXECUTION_CENTER/08_SWEDEN_SI | Sweden SI: 3,000-h rule (E1), programmes, motivation, SU letter, forms, guide, audit | – | md docx pdf | Draft ready (check your 4 programmes in SI's list) | Yes | No | No |
 | AISS_SUBMISSION_PACK | APPLICATION_EXECUTION_CENTER/09_AISS | AISS (SITeS-JM): identity, rules, video, research interests, self-funding, guide, audit | – | md docx pdf | Draft ready for your review | Yes | No | No |
-| SMACCs_SUBMISSION_PACK | APPLICATION_EXECUTION_CENTER/10_SMACCs | SMACCs: facts (E2), letter, documents, guide, interview, audit | – | md docx pdf | Draft ready for your review | Yes | No | No |
+| SMACCs_SUBMISSION_PACK | APPLICATION_EXECUTION_CENTER/10_SMACCs | SMACCs: facts (E1, 29 Dec), one-page letter, documents, referee upload, guide, interview, audit | – | md docx pdf | Draft ready for your review | Yes | No | No |
 | China_DUT_SUBMISSION_PACK | APPLICATION_EXECUTION_CENTER/11_CHINA | DUT Type B: rules, study plan, e-mails, guide, audit | – | md docx pdf | Draft ready for your review | Yes | No | No |
 | Italy_IYT_SUBMISSION_PACK | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS | Italy IYT: rules incl. age, video draft, documents, audit | – | md docx pdf | Conditional (private age check) | Yes | No | No |
 | Germany_USA_Canada_UK_Assessment | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS | DE/US/CA/UK: country of study vs funder; Chevening (E1 2,800 h rule), ASU/UBC/McGill Mastercard Foundation status, EPOS | – | md docx pdf | Complete (Phase 8 corrections, 8 Nov 2026) | Yes | No | No |
-| DAAD_EPOS_Upper_Third_Evidence | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS | EPOS upper-third rule, what DTU can issue, rank-letter paragraph, decision rule | – | md docx pdf | Complete; waiting for the DTU rank letter | Yes | No | No |
+| DAAD_EPOS_Upper_Third_Evidence | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS | EPOS upper-third rule, what DTU can issue, rank-letter paragraph, decision rule | – | md docx pdf | Complete; parked: no IT course on the 2027/28 list | Yes | No | No |
+| INDEX | 03_SCHOLARSHIP_RESEARCH/Official_Evidence_2026-12-29 | Phase 9: 20 official pages re-read 29 Dec 2026 (key wording, no full copies) | – | md | Complete | Yes | No | No |
 | Privacy_Audit_Git_History | DASHBOARD | Full Git history privacy audit (masked findings) + protections | – | md | Complete | Yes | No | No |
 | CMU-Africa_Application_Draft | 14_ARCHIVE/phase6_superseded | Complete CMU-Africa draft: essays, need, leadership, video, test, interview | – | md docx pdf | Draft ready for your review | Yes | No | No |
 | SI_Application_Package | 14_ARCHIVE/phase6_superseded | SI + universityadmissions.se package with the 13 Nov procedure | – | md docx | Draft: templates due 13 Nov | Yes | No | No |
-| SI_Programme_Shortlist | APPLICATION_EXECUTION_CENTER/08_SWEDEN_SI | 100 open programmes (E1) + 5 checked candidates | – | xlsx | Provisional until the 13 Nov list | Yes | No | No |
+| SI_Programme_Shortlist | APPLICATION_EXECUTION_CENTER/08_SWEDEN_SI | 100 open programmes (E1) + checked candidates (KAU list E1, 29 Dec) | – | xlsx | Provisional until you check SI's PDF list | Yes | No | No |
 | AISS_Application_Package | 14_ARCHIVE/phase6_superseded | AISS video, research interests, social impact, interview, self-funding | – | md docx | Draft ready for your review | Yes | No | No |
 | AISS_Portfolio_Summaries | APPLICATION_EXECUTION_CENTER/09_AISS | The AISS portfolio document (5 executed projects) | – | md docx | Draft: needs your facts + demo repos | Yes | No | No |
 | SMACCs_Application_Strategy | 14_ARCHIVE/phase6_superseded | SMACCs facts, fit, motivation letter, interview strategy | – | md docx pdf | Draft ready for your review (facts E2) | Yes | No | No |

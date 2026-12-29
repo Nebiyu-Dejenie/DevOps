@@ -3,17 +3,25 @@ title: "Sweden: SI Scholarship for Global Professionals: Submission Pack"
 subtitle: "University application by 15 Jan 2027 · SI scholarship 8–24 Feb 2027 (portal closes 14:59 CET)"
 ---
 
-# 0. Submission readiness (Phase 8, 8 Nov 2026)
+# 0. Submission readiness (updated 29 Dec 2026, Phase 9)
+
+**What changed since 8 Nov:**
+
+- SI published its templates and the 2027/28 eligible-programme list in November. The list is a PDF on si.se (`tillganglighetsanpassad-eligible-master-programmes-sgp-2027_2028`). It could not be opened from this session, so **open it yourself and tick your 4 programmes before 15 Jan**.
+- SI's own notice of **22 Dec 2026** confirms the dates: portal **8–24 Feb 2027, closes 14:59 CET**; results 22 Apr; offers 23–25 Apr; accept by 29 Apr (E1). Karlstad University's page says 9–25 Feb: go by SI's notice.
+- Karlstad University lists its SI-eligible programmes (E1, 29 Dec): Computer Science, **Cybersecurity**, Information Systems, plus non-IT programmes. **Intelligent Communication Systems is not on that list**, so it is dropped from the shortlist below.
+- The university deadline is **15 Jan 2027** (17 days from 29 Dec).
+
 
 | Question | Answer |
 |--|--------|
-| **Can it be submitted today?** | **No.** Eligibility (≥ 3,000 hours) is unproven until the HR letters arrive (`15_EMPLOYMENT_EVIDENCE/Experience_Calculation.xlsx` shows 0 documented hours). SI's templates appear on **13 Nov** |
+| **Can it be submitted today?** | **No.** Eligibility (≥ 3,000 hours) is unproven until the HR letters arrive (`15_EMPLOYMENT_EVIDENCE/Experience_Calculation.xlsx` shows 0 documented hours). SI's templates are published: download them from the SI page |
 | **Drafted: rewrite in your own words** | SI motivation (section 4a, about 520 words); video-presentation notes (4b); Stockholm University motivation letter (4c); CV content for SI's template (`06_FINAL_CV/CV_content_for_SI_template`); employer documentation pack (section 9); leadership statement builder (section 10) |
-| **Complete: ready to use** | Programme shortlist: LTU Information Security, SU Information Security, KAU Cybersecurity, and KAU Intelligent Communication Systems or LTU Cyber Security (section 3). Document formats (section 5). Submission guide (section 7) |
-| **You must provide** | 1. HR letters, then **SI work forms signed and stamped** (at most 3 employers).<br>2. One or two real leadership examples with a signatory.<br>3. **2 references on SI's template** (at least 1 work-based).<br>4. **DTU sends your transcript directly to UHR.**<br>5. Degree certificate and passport scans.<br>6. Your decision to pay **SEK 900** (after 13 Nov).<br>7. Your final order of the 4 programmes |
-| **Verify** | **On 13 Nov:** SI's 2027/28 programme list, templates and any rule change (E1 page).<br>Each university's entry requirements (E2: LTU, SU, KAU).<br>Experience calculation: the SI row must say **"MEETS (documented)"** |
+| **Complete: ready to use** | Programme shortlist: LTU Information Security, SU Information Security, KAU Cybersecurity, and LTU Cyber Security or KAU Computer Science (section 3). Document formats (section 5). Submission guide (section 7) |
+| **You must provide** | 1. HR letters, then **SI work forms signed and stamped** (at most 3 employers).<br>2. One or two real leadership examples with a signatory.<br>3. **2 references on SI's template** (at least 1 work-based).<br>4. **DTU sends your transcript directly to UHR.**<br>5. Degree certificate and passport scans.<br>6. Your decision to pay **SEK 900** (by 1 Feb).<br>7. Your final order of the 4 programmes |
+| **Verify** | **Before 15 Jan:** each of your 4 programmes is on SI's 2027/28 PDF list; download the 3 SI templates (CV, work and leadership form, reference letter).<br>Each university's entry requirements (E2: LTU, SU, KAU).<br>Experience calculation: the SI row must say **"MEETS (documented)"** |
 | **Exact portal links** | University application: https://www.universityadmissions.se<br>SI application: the portal link on https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/ (E1) |
-| **Deadlines** | universityadmissions.se: **15 Jan 2027** (68 days).<br>Fee and documents: **1 Feb 2027**.<br>SI portal: **8–24 Feb 2027, closes 14:59 CET** (E1) |
+| **Deadlines** | universityadmissions.se: **15 Jan 2027** (17 days from 29 Dec).<br>Fee and documents: **1 Feb 2027**.<br>SI portal: **8–24 Feb 2027, closes 14:59 CET** (E1) |
 | **Final checks** | The 8 checks in section 8 |
 
 
@@ -26,7 +34,7 @@ subtitle: "University application by 15 Jan 2027 · SI scholarship 8–24 Feb 20
 
 | Purpose | URL |
 |---|---|
-| SI scholarship page (rules, templates from 13 Nov, eligible programmes) | https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/ |
+| SI scholarship page (rules, templates, eligible-programme PDF) | https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/ |
 | SI FAQ | https://si.se/en/apply/faq-scholarships-on-masters-level/ |
 | University application (programme search and apply) | https://www.universityadmissions.se |
 | Key dates | https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/ |
@@ -52,7 +60,7 @@ subtitle: "University application by 15 Jan 2027 · SI scholarship 8–24 Feb 20
   None applies to you, as far as your profile shows.
 - **English (universities):** a completely documented Ethiopian bachelor's degree meets the requirement (E1).
 
-# 3. Programmes (provisional until SI's list on 13 Nov)
+# 3. Programmes (check each against SI's 2027/28 PDF list)
 
 From `SI_Programme_Shortlist.xlsx` (application codes and tuition E1; entry requirements E2):
 
@@ -61,7 +69,7 @@ From `SI_Programme_Shortlist.xlsx` (application codes and tuition E1; entry requ
 | 1 | Luleå University of Technology: Master Programme in Information Security (MASTERHT27-LTU-97403/-97401) | You meet the stated requirement (≥ 180 ECTS in computing or equivalent); no maths requirement listed |
 | 2 | Stockholm University: Master's Programme in Information Security (MASTERHT27-SU-43004) | Any 180-ECTS bachelor's; selection includes a **motivation letter** (draft in section 4c) |
 | 3 | Karlstad University: Master's Programme in Cybersecurity (MASTERHT27-KAU-80917) | Your courses appear to cover the listed CS areas |
-| 4 | Karlstad University: Intelligent Communication Systems (MASTERHT27-KAU-80919) **or** Luleå Cyber Security | Same requirement / you meet the stated course minimums |
+| 4 | Luleå University of Technology: Master Programme in Cyber Security **or** Karlstad University: Master in Computer Science | LTU: you meet the stated course minimums (E2; check it is on SI's list). KAU Computer Science is on Karlstad's SI list (E1, 29 Dec); check its entry requirements (E2). **Not** KAU Intelligent Communication Systems: it is missing from Karlstad's SI list |
 
 **Avoid** Linköping Cybersecurity (it requires calculus, which your transcript does not show).
 
@@ -125,7 +133,7 @@ Practise once on camera.
 # 6. Outstanding items
 
 1. SantimPay + Kifiya HR letters → hours proof (blocks SI eligibility).
-2. 13 Nov: download the SI templates and the programme list; confirm the 4 programmes and their entry requirements.
+2. Now (the 13 Nov publication has happened): download the SI templates and the programme list; confirm the 4 programmes and their entry requirements before 15 Jan.
 3. Leadership example confirmed by its signatory.
 4. Two referees agree to use SI's template.
 5. DTU sends the transcript to UHR (registrar request).
@@ -151,7 +159,7 @@ Practise once on camera.
 
 # 9. Employer documentation pack (for HR with the SI form)
 
-SI's **Proof of Work and Leadership Experience 2027/2028** form is published on 13 Nov. Until then, the HR request letters already ask for the same facts.
+SI's **Proof of Work and Leadership Experience 2027/2028** form is now published on the SI page. Take it to SantimPay and Kifiya HR with the request letters: it must be typed, printed, signed and stamped, and uploaded as one PDF (E1, 8 Nov).
 
 **When the template is out, give HR:**
 
@@ -191,7 +199,7 @@ Use up to **two** examples (one leadership form each). Fill only with real event
 - leading the response to a production incident (P2)
 - Dereja co-training (civil society; P8)
 
-# 11. 13 November procedure
+# 11. Programme-list and template procedure (was planned for 13 Nov; do it now)
 
 1. **Download** from the SI programme page:
    - the 2027/2028 CV template

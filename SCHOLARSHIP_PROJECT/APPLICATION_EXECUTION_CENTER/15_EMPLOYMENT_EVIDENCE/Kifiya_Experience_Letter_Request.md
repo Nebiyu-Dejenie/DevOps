@@ -6,7 +6,7 @@ subtitle: "To: Human Resources, Kifiya Financial Technology PLC, Addis Ababa"
 [Your full name exactly as in your passport]
 [Your e-mail] · [Your phone]
 
-Date: [dd Month 2026]
+Date: [dd Month yyyy]
 
 To: The Human Resources Manager
 Kifiya Financial Technology PLC
@@ -32,7 +32,7 @@ I would be grateful if Human Resources could issue an **official letter in Engli
 
 A suggested wording is attached (**Annex: draft certificate**). Please correct anything that does not match the company's records. **The letter must reflect only what is in the official records.**
 
-I would be very grateful to receive **two signed originals and a scanned PDF copy by [25 November 2026]**. In January 2027 I may also ask the company to sign and stamp the Swedish Institute's "Proof of Work and Leadership Experience" form, which asks for the same information.
+My earliest application deadline is 15 January 2027, so I would be very grateful to receive **two signed originals and a scanned PDF copy by [8 January 2027]**. I also attach the Swedish Institute's "Proof of Work and Leadership Experience 2027/2028" form, which asks for the same information; I would be grateful if the company could complete, sign and stamp it as well.
 
 Thank you very much for your support.
 

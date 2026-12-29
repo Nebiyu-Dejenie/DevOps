@@ -14,13 +14,15 @@ subtitle: "Tick each line before you press Submit. You submit; nothing is submit
 - ☐ PDFs readable at 100%, upright, under the size limit
 - ☐ A screenshot or PDF of the confirmation saved
 
-# 1. CMU-Africa MSIT + Mastercard Foundation: **submit by 12 Dec** (deadline 15 Dec 2026)
+# 1. CMU-Africa MSIT + Mastercard Foundation: **submit by 13 Jan** (final deadline 15 Jan 2027; the 15 Dec early deadline has passed)
+
+- ☐ **Valid DET, IELTS or TOEFL result** (required for applications after 15 Dec)
 
 - ☐ Portal account created in Chrome or Firefox
 - ☐ Essay questions pasted into `07_CMU_AFRICA/CMU-Africa_SUBMISSION_PACK` and answered
 - ☐ CV ≤ **2 pages** as a PDF (`06_FINAL_CV/CV_CMU-Africa_2pages`)
 - ☐ Unofficial transcript + grading key, all years in **one** PDF
-- ☐ 3 recommenders entered (supervisor, A− lecturer, SantimPay manager)
+- ☐ 3 recommenders entered: names, titles, e-mails (supervisor, A− lecturer, SantimPay manager); no letters needed at this stage
 - ☐ Video essay practised (it **cannot be re-recorded**)
 - ☐ After submission: financial aid form; technical test when invited
 
@@ -39,13 +41,17 @@ subtitle: "Tick each line before you press Submit. You submit; nothing is submit
 
 # 3. SMACCs: **submit by 25 Jan** (deadline 1 Feb 2027)
 
-- ☐ Facts confirmed on smaccs.eu (application, instructions, deadlines pages)
+- ☐ Facts re-read on smaccs.eu just before submitting (re-read 29 Dec 2026)
+- ☐ Application form **signed**; annexes as **certified** copies in **one .zip** (PDF/JPG) at https://smaccs-apply.ihu.edu.gr/
 - ☐ Path chosen: ICT specialisation (IHU) + 2 alternative paths
-- ☐ Motivation letter (`10_SMACCs`), CV (`06_FINAL_CV/CV_Europe_Academic`)
-- ☐ 2 reference letters, **at least 1 academic**
-- ☐ English proof (IELTS, or English-medium letter if SMACCs confirms it)
+- ☐ Motivation letter **one page** (`10_SMACCs`), CV (`06_FINAL_CV/CV_Europe_Academic`; Europass recommended)
+- ☐ 2 referees, **at least 1 academic**, given your unique upload link; letters in **by 16 Feb** (15 days after the deadline)
+- ☐ English proof (official DTU English-medium letter, usually accepted; or IELTS 6.5)
 
-# 4. AISS: **submit by 30 Jan** (deadline 2 Feb 2027)
+# 4. AISS: **submit by 15–30 Jan** (deadline 2 Feb 2027; the programme advises 15 Jan for feedback)
+
+- ☐ **No recommendation letters or extra attachments** (they may count against you)
+- ☐ CV ≤ 2 pages
 
 - ☐ Video ≤ **1:30**, as a link; you on screen at least half the time; own voice
 - ☐ Portfolio: one PDF of up to 5 summaries (`09_AISS/AISS_Portfolio_Summaries`)
@@ -56,10 +62,11 @@ subtitle: "Tick each line before you press Submit. You submit; nothing is submit
 
 # 5. China CSC: DUT Type B (deadline 15 Feb 2027)
 
-- ☐ DUT confirmed an English-taught CS master's and its agency number (e-mail 2)
+- ☐ DUT confirmed an English-taught CS master's (e-mail 2)
+- ☐ A DUT supervisor has signed your study plan (≥ 1,000 words)
 - ☐ iso.dlut.edu.cn application done; DUT application number noted
-- ☐ CSC online application: **Type B**, DUT agency number
-- ☐ Study plan, 2 professor letters, notarised degree and transcript, medical form, police clearance, English proof
+- ☐ CSC online application: **Type B**, DUT agency number **10141** (E1, 29 Dec 2026); form printed, signed, kept
+- ☐ Study plan, 2 letters from (associate) professors, notarised degree and transcript, medical form (English, ≤ 6 months), police record (or signed commitment), English proof
 - ☐ **CNY 400** paid only after the above
 
 # Later

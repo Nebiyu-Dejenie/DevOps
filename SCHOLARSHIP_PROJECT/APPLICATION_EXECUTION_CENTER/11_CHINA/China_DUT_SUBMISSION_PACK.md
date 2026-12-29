@@ -1,6 +1,6 @@
 ---
 title: "China CSC via Dalian University of Technology (Type B): Submission Pack"
-subtitle: "Deadline 15 Feb 2027 (E2). University comparison: China_Application_Operation.xlsx"
+subtitle: "Deadline 15 Feb 2027 (E1, DUT page re-read 29 Dec 2026). University comparison: China_Application_Operation.xlsx"
 ---
 
 **Nothing is submitted, signed, sent or paid for you.**
@@ -10,7 +10,16 @@ subtitle: "Deadline 15 Feb 2027 (E2). University comparison: China_Application_O
 - **E1:** verified on the official site
 - **E2:** search-indexed official page, not opened from this session (confirm in your browser)
 
-**DUT and CSC sites cannot be opened from this session, so every fact is E2.**
+**29 Dec 2026 (Phase 9):** DUT's "Chinese University Program" page was read through a web-fetch tool, so the rules in the table below marked **E1** are confirmed. Other DUT pages and campuschina.org stay **E2**.
+
+**What changed since 8 Nov:**
+
+- **Agency number confirmed: DUT = 10141** (E1). Enter it in the CSC system. You no longer need to ask DUT for it.
+- The **study plan** must be at least **1,000 words** and **signed by DUT supervisors** (E1). So you need a DUT professor's agreement before you submit: write to one in your field after DUT confirms the programme.
+- The 2 recommendation letters must come from **professors or associate professors** at your graduating university (E1).
+- Physical examination form in English and non-criminal record, each valid 6 months; if the police record is not ready, a signed "No Criminal Record Commitment" is accepted for now (E1).
+- English-taught programmes ask "in principle" for TOEFL 80, IELTS 5.5 or **Duolingo 100** (E1). Ask DUT (e-mail 2) whether your DTU English-medium letter is enough.
+- Two portals: CSC (campuschina.org; print, sign and keep the form) **and** DUT's own portal iso.dlut.edu.cn, choosing the "Scholarship" project (E1).
 
 # 1. Official links (E2)
 
@@ -27,12 +36,12 @@ subtitle: "Deadline 15 Feb 2027 (E2). University comparison: China_Application_O
 
 | Item | Fact |
 |---|---|
-| Requirements | Non-Chinese citizen, bachelor's degree, under 35, good health. No minimum GPA found on any DUT page |
-| English | TOEFL 80 / IELTS 5.5, **or** an English-medium certificate from your university (page versions differ: e-mail 2 asks) |
+| Requirements | Non-Chinese citizen, bachelor's degree, **under 35**, good health (E1). No minimum GPA found on any DUT page |
+| English | English-taught: TOEFL 80 / IELTS 5.5 / Duolingo 100 "in principle" (E1). Whether an English-medium letter is enough: e-mail 2 asks |
 | Coverage | Tuition, free campus housing, CNY 3,000/month, insurance. **International travel is self-funded** |
 | Fee | **CNY 400** for CSC applicants |
-| Window | 1 Nov 2026 – **15 Feb 2027**; admission notices about Jul–Aug 2027 |
-| Agency number | Type B: DUT's own code, **to be confirmed by DUT** (e-mail 2). **Never use another country's embassy number** |
+| Window | 1 Nov 2026 – **15 Feb 2027** (E1); entry September 2027; admission notices about Jul–Aug 2027 (E2) |
+| Agency number | **10141** (DUT, E1, 29 Dec 2026). **Never use another country's embassy number** |
 | Programme | DUT's CS school lists Computer Science and Technology and Computer Technology; **which are taught in English must be confirmed** (e-mail 2) |
 
 **Not recommended:**

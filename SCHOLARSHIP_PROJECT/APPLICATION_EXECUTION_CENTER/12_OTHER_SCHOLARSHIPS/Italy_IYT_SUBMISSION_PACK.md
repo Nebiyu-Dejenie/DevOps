@@ -1,9 +1,9 @@
 ---
 title: "Italy: Invest Your Talent (IYT): Submission Pack (conditional)"
-subtitle: "The 2027/28 call is not yet published; the 2026/27 call ran 20 Apr – 11 May 2026 (E2)"
+subtitle: "The 2027/28 call is not yet published (checked 29 Dec 2026, E1); the 2026/27 call ran 20 Apr – 11 May 2026"
 ---
 
-**Evidence:** all facts are **E2**, from the official IYT call and university pages found by search (investyourtalentapplication.esteri.it cannot be opened from this session).
+**Evidence:** **29 Dec 2026:** the official current-call page (investyourtalent.esteri.it/SitoIYT/EN/current-call) was read. It is still the **2026/27** call; no 2027/28 call or date is announced. The 2026/27 rules below are now **E1**: Ethiopia listed; born on or after 1 Jan 2000; €10,800 for 9 months + tuition waived (travel, housing and insurance not covered); documents: final transcript with GPA, **English B2 or higher**, Italian certificate or a commitment to take a course, **video ≤ 59 seconds**, **CV of one page**, passport. Questions: dgce07.iyt@esteri.it. Other facts stay E2.
 
 **Nothing is submitted for you.**
 

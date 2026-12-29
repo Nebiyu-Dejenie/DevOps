@@ -1,26 +1,28 @@
 ---
 title: "CMU-Africa MSIT + Mastercard Foundation Scholars: Submission Pack"
-subtitle: "Kigali, Rwanda (African opportunity). Early deadline 15 Dec 2026: submit by 12 Dec"
+subtitle: "Kigali, Rwanda (African opportunity). Early deadline 15 Dec 2026 has passed. FINAL deadline 15 Jan 2027: a valid DET, IELTS or TOEFL score is required"
 ---
 
-# 0. Submission readiness (Phase 8, 8 Nov 2026)
+# 0. Submission readiness (Phase 9, 29 Dec 2026)
+
+**What changed since 8 Nov:** the early deadline (15 Dec) has passed. CMU-Africa still accepts applications until the **final deadline, 15 Jan 2027**, but an application after 15 Dec "will only be considered if submitted with valid DET/IELTS/TOEFL" (E1, read 29 Dec 2026). The Duolingo fee cover was for early applicants only. **So the English test is now the first blocker.**
 
 | Question | Answer |
 |--|--------|
-| **Can it be submitted today?** | **No.** Every piece of writing is drafted, but facts that only you or HR can supply are missing |
-| **Complete: ready to copy-paste** | Programme (MS Information Technology, Fall 2027, Kigali). Education (Debre Tabor University, BSc Computer Science, Extension programme, 2017/18–2021/22, awarded 14 Jul 2022). **GPA 2.62 on a 4.00 scale, exactly as printed.** English test: leave blank before 15 Dec. Mastercard Foundation interest: yes |
+| **Can it be submitted today?** | **No.** It needs an English test score, the HR-letter facts and the real essay questions from the portal |
+| **Complete: ready to copy-paste** | Programme (MS Information Technology, Fall 2027, Kigali). Education (Debre Tabor University, BSc Computer Science, Extension programme, 2017/18–2021/22, awarded 14 Jul 2022). **GPA 2.62 on a 4.00 scale, exactly as printed.** Mastercard Foundation interest: yes |
 | **Drafted: rewrite in your own words** | Essays A–D (section 4, each ≤ 300 words); video-essay practice (section 5); financial-need template (section 6); technical-test plan (section 7); interview preparation (section 11) |
-| **You must provide** | 1. The **real essay questions** from the portal (you create the account yourself).<br>2. **SantimPay and Kifiya HR letters** (titles, dates).<br>3. One real incident story and one leadership story.<br>4. **Three recommenders' agreement**: final-project supervisor, A− course lecturer, SantimPay manager (name, title, e-mail).<br>5. Transcript scan and grading key in **one PDF**.<br>6. Dereja dates and numbers, and your giving-back commitment.<br>7. Passport details, typed by you (private).<br>8. Financial figures (after submitting) |
-| **Verify in your browser (E2)** | The deadlines (15 Dec early, 15 Jan final); the number of essays and the 300-word limit; the video-essay format; Duolingo fee coverage for early applicants; tuition US$16,000; the transcript rules |
-| **Exact portal link** | Step 1, online application: https://www.africa.engineering.cmu.edu/admissions/how-to-apply/step-1.html (E2) |
-| **Deadline** | **Early deadline 15 Dec 2026, so submit by 12 Dec** (34 days from 8 Nov). Final deadline 15 Jan 2027 (E2) |
+| **You must provide** | 1. **An English test score before 15 Jan.** CMU-Africa recommends TOEFL 81, IELTS 6.5 or DET 120 (E1). One IELTS Academic also serves AISS, EDISS and SMACCs (see `13_INTERVIEW_PREPARATION/English_Test_Plan`). Booking costs money, so it is your decision.<br>2. The **real essay questions** from the portal (you create the account yourself).<br>3. **SantimPay and Kifiya HR letters** (titles, dates).<br>4. One real incident story and one leadership story.<br>5. **Three recommenders' names, titles and e-mails.** For the MSIT no letters are needed while you apply; CMU-Africa contacts them later if necessary (E1). Tell them first.<br>6. Transcript scan and grading key in **one PDF**.<br>7. Dereja dates and numbers, and your giving-back commitment.<br>8. Passport details, typed by you (private).<br>9. Financial figures (the aid form comes after you submit) |
+| **Verify in your browser** | The essay word limits and the video-essay format (shown inside the portal); tuition US$16,000 (E2); the transcript rules (E2) |
+| **Exact portal link** | Step 1, online application: https://www.africa.engineering.cmu.edu/admissions/how-to-apply/step-1.html |
+| **Deadline** | **Final deadline 15 Jan 2027** (17 days from 29 Dec). Your target: **submit by 13 Jan**, with the test result in hand |
 | **Final checks** | The 9 checks in section 10, plus: no `[…]` left anywhere, and the CV and essays use exactly the HR-letter titles and dates |
-| **Blocking items, in order** | Essay questions (15 Nov) → HR letters (25 Nov) → recommenders and transcript PDF (1 Dec) → video practice (10 Dec) |
+| **Blocking items, in order** | Book the test (by 2 Jan) → HR letters (by 5 Jan) → portal questions + recommenders (by 8 Jan) → test taken (by 8 Jan; results usually in about 2 days) → submit (13 Jan) |
 
 
 **Evidence status:**
 
-- africa.engineering.cmu.edu cannot be opened from this session, so every CMU-Africa fact below is **search-indexed (E2)**. Confirm each in your browser before submitting.
+- **29 Dec 2026:** the CMU-Africa admissions pages (how to apply, step 3, FAQ) were read through a web-fetch tool, so the deadlines, the English-test rule, the recommender rule, "no application fee" and "no GPA cut-off" are now **E1**. Tuition and transcript rules stay **E2**. Key wording: `03_SCHOLARSHIP_RESEARCH/Official_Evidence_2026-12-29/INDEX.md`.
 - Mastercard Foundation facts are **verified on the official site (E1)**.
 
 **Nothing is submitted, signed or sent for you.**
@@ -31,7 +33,7 @@ subtitle: "Kigali, Rwanda (African opportunity). Early deadline 15 Dec 2026: sub
 |---|---|---|
 | Admissions (start here) | https://www.africa.engineering.cmu.edu/admissions/index.html | E2 |
 | Step 1: online application | https://www.africa.engineering.cmu.edu/admissions/how-to-apply/step-1.html | E2 |
-| FAQ (components, tests, fees) | https://www.africa.engineering.cmu.edu/admissions/faq.html | E2 |
+| FAQ (components, tests, fees) | https://www.africa.engineering.cmu.edu/admissions/faq.html | **E1** (29 Dec 2026) |
 | Transcript requirements | https://www.africa.engineering.cmu.edu/admissions/how-to-apply/transcript-requirements.html | E2 |
 | Tuition and financial aid | https://www.africa.engineering.cmu.edu/admissions/tuition.html | E2 |
 | Mastercard Foundation Scholars at CMU-Africa | https://www.africa.engineering.cmu.edu/impact/mastercard-foundation-scholars.html | E2 |
@@ -57,10 +59,10 @@ subtitle: "Kigali, Rwanda (African opportunity). Early deadline 15 Dec 2026: sub
 | Education | GPA **2.62** on scale **4.00**, exactly as printed; do not convert or round | Transcript | READY |
 | Transcript upload | Unofficial transcript + grading key, **all years in one PDF** | Your scan | **YOU (scan)** |
 | Employment | SantimPay and Kifiya: titles, dates, duties | HR letters | **BLOCKED (HR letters)** |
-| English test | Leave blank if you apply by 15 Dec (optional); the Duolingo test fee is covered for first-time early applicants | – | READY |
-| Recommenders (3) | Name, title, organisation, e-mail, relationship: (1) final-project supervisor, (2) A− course lecturer, (3) SantimPay manager | Their agreement | **YOU (ask)** |
+| English test | **Required now** (application after 15 Dec): one valid DET, IELTS or TOEFL report. Recommended minimums: TOEFL 81, IELTS 6.5, DET 120 (E1) | Your test result | **YOU (book and take)** |
+| Recommenders (3) | Name, title, organisation, e-mail, relationship: (1) final-project supervisor, (2) A− course lecturer, (3) SantimPay manager. MSIT: no letters at this stage; CMU-Africa contacts them if needed (E1) | Their agreement | **YOU (ask)** |
 | CV | PDF, **max 2 pages** | `06_FINAL_CV/CV_CMU-Africa_2pages` | **DRAFT (needs HR facts)** |
-| Written essays | 3 questions + 1 optional, max 300 words each | Section 4 | **DRAFT: paste the real questions** |
+| Written essays | "A few questions in an essay format" in the portal (E1); 3 + 1 optional, max 300 words each (E2: check in the portal) | Section 4 | **DRAFT: paste the real questions** |
 | Video essay | Random question, about 30 s to prepare, up to 180 s to answer, no re-recording (E2/E3) | Section 5 | **PRACTISE** |
 | Mastercard Foundation interest | Tick yes if asked | – | READY |
 | Declaration + submit | Your own decision | – | **YOU** |
@@ -163,38 +165,42 @@ Aim for 90–150 seconds.
 
 | # | Item | Owner | By |
 |---|---|---|---|
-| 1 | Open the portal, create the account, **paste the real essay questions** here | You | 15 Nov |
-| 2 | SantimPay + Kifiya HR letters (titles, dates), then fill CV and essays | You → HR | 25 Nov |
-| 3 | One real incident story + one leadership story (Essays A and B) | You | 22 Nov |
-| 4 | Three recommenders agreed (names, titles, e-mails) | You | 1 Dec |
-| 5 | Transcript scan + grading key as one PDF | You | 1 Dec |
-| 6 | Dereja dates and numbers, and your giving-back commitment | You | 1 Dec |
-| 7 | Financial figures for the aid form | You | after submitting |
-| 8 | Video-essay practice (5 takes) | You | 10 Dec |
+| 1 | **Book one English test** (IELTS Academic recommended, because it also serves AISS, EDISS and SMACCs) | You (costs money) | 2 Jan |
+| 2 | SantimPay + Kifiya HR letters (titles, dates), then fill CV and essays | You → HR | 5 Jan |
+| 3 | Open the portal, create the account, **paste the real essay questions** here | You | 8 Jan |
+| 4 | One real incident story + one leadership story (Essays A and B) | You | 8 Jan |
+| 5 | Three recommenders agreed (names, titles, e-mails) | You | 8 Jan |
+| 6 | Take the test (results usually within about 2 days) | You | 8 Jan |
+| 7 | Transcript scan + grading key as one PDF | You | 10 Jan |
+| 8 | Dereja dates and numbers, and your giving-back commitment | You | 10 Jan |
+| 9 | Video-essay practice (5 takes) | You | 12 Jan |
+| 10 | Financial figures for the aid form | You | after submitting |
 
 # 9. Submission guide
 
 1. Admissions page → Step 1 → **Apply** (Chrome or Firefox).
 2. Fill the personal and education sections from section 3.
 3. Upload the transcript PDF and the 2-page CV PDF.
-4. Enter the 3 recommenders.
-5. Paste your final essays.
-6. Record the video essay (one take).
-7. Review every page, then **submit by 12 Dec**.
-8. Save the confirmation PDF in `13_FINAL_SUBMISSIONS/CMU-Africa/`.
-9. After submission: complete the financial aid form; take the technical test when invited.
+4. Enter the English test result (and send the official score report if the portal asks).
+5. Enter the 3 recommenders.
+6. Paste your final essays.
+7. Record the video essay (one take).
+8. Review every page, then **submit by 13 Jan** (final deadline 15 Jan 2027).
+9. Save the confirmation PDF in `13_FINAL_SUBMISSIONS/CMU-Africa/`.
+10. After submission: complete the financial aid form; take the technical test when invited.
 
 # 10. Final audit checklist
 
-- ☐ Name identical to the passport everywhere
+- ☐ Name identical to the passport everywhere, including on the test report
 - ☐ GPA 2.62/4.00 as printed
 - ☐ Every date and title matches the HR letters
 - ☐ CV ≤ 2 pages, PDF, no `[…]` left
-- ☐ Each essay ≤ 300 words, in your own words, no `[…]` left
-- ☐ Three recommenders informed that CMU-Africa will contact them
+- ☐ Each essay within the portal's limit, in your own words, no `[…]` left
+- ☐ Three recommenders informed that CMU-Africa may contact them
 - ☐ Transcript: all years, one PDF, grading key included
+- ☐ Valid DET, IELTS or TOEFL score entered
 - ☐ Video practised; quiet room; camera at eye level
-- ☐ Submitted on or before 12 Dec (deadline 15 Dec); confirmation saved
+- ☐ Submitted on or before 13 Jan (final deadline 15 Jan 2027); confirmation saved
 
 # 11. Interview (if invited)
 

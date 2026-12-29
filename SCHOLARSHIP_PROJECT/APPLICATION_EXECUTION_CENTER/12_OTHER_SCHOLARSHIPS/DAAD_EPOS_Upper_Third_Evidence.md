@@ -9,6 +9,7 @@ subtitle: "Phase 8, 8 Nov 2026. daad.de and the official EPOS list were blocked 
 - **Only an official DTU rank letter can decide it.** Without one, the EPOS application is not possible.
 - **Timing:** only the **Aug–Oct 2027** deadlines (2028 entry) are realistic, because your degree turns six years old on **14 Jul 2028**.
 - **Status:** next cycle; **conditional**. Label **B if the rank letter shows the upper third, otherwise D**.
+- **29 Dec 2026 (Phase 9): there is no IT course to apply to today.** DAAD's own 2027/28 deadline list (25 EPOS courses) was read and contains no computer-science, IT, software, data or information-systems course (E1; section 5). Do not spend effort on the rank letter for EPOS until a later list shows an IT course.
 
 # 2. The rule (E2/E3)
 
@@ -48,7 +49,8 @@ subtitle: "Phase 8, 8 Nov 2026. daad.de and the official EPOS list were blocked 
 
 # 5. IT-related EPOS courses (prioritised as you asked)
 
-- **No IT, information-systems or computer-science course was confirmed on the EPOS list.** The official list (DAAD "deadlines 2027/28" PDF and the EPOS brochure) was blocked here, and search results showed no ICT course (E2).
+- **29 Dec 2026 (E1): none.** DAAD's official list "List of Application Deadlines: Development-Related Postgraduate Courses (EPOS)" for 2027/28 (static.daad.de, `deadlines_2027_28.pdf`) has **25 courses and no computer-science, IT, ICT, software, data-science or information-systems course**. Its deadlines read "see website of the course".
+- The list for the next intake was not available on 29 Dec. When DAAD publishes it, repeat the search below before asking DTU for a rank letter.
 - **Nearest IT-adjacent course found:** HFT Stuttgart, MSc Photogrammetry and Geoinformatics (E2: the university publishes DAAD prerequisites).
   - It fits only if you have real GIS or remote-sensing work, and your profile shows none. Weak fit.
 - **Your step (10 minutes, in a browser):**
@@ -59,6 +61,7 @@ subtitle: "Phase 8, 8 Nov 2026. daad.de and the official EPOS list were blocked 
 
 # 6. Decision rule
 
-1. **Rank letter shows the upper third** → choose up to 3 IT-related EPOS courses and apply to the **Aug–Oct 2027** deadlines with documented work experience (≥ 24 months related, after graduation).
+0. **No IT course on the current EPOS list (true on 29 Dec 2026)** → EPOS is parked. Re-check when DAAD publishes the next list.
+1. **Rank letter shows the upper third and an IT course exists** → choose up to 3 IT-related EPOS courses and apply to the **Aug–Oct 2027** deadlines with documented work experience (≥ 24 months related, after graduation).
 2. **Rank letter shows you are not in the upper third** → **do not apply to EPOS** (label D). Spend the effort on Chevening and ASU.
 3. **DTU cannot rank you** → EPOS is not possible (the ranking letter is a stated requirement). Keep the grading-scale letter for other applications.

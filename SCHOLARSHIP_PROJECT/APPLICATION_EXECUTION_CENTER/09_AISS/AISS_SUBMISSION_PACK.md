@@ -3,17 +3,26 @@ title: "Artificial Intelligence for Sustainable Societies (SITeS-JM): Submission
 subtitle: "Erasmus Mundus Joint Master (EU catalogue: SITeS-JM, Sustainable Information Technologies for Societies Joint Masters; degree branded AISS). Window 2 Dec 2026 – 2 Feb 2027"
 ---
 
-# 0. Submission readiness (Phase 8, 8 Nov 2026)
+# 0. Submission readiness (updated 29 Dec 2026, Phase 9)
+
+**What changed since 8 Nov (E1, aissprogram.eu and tlu.ee re-read 29 Dec):**
+
+- The window is **open**: 2 Dec 2026 – **2 Feb 2027**. The programme advises submitting **by 15 Jan 2027**, because applications in the last week get no feedback.
+- Apply in **DreamApply: https://estonia.dreamapply.com/** (the "Apply here" button on aissprogram.eu).
+- **Do not attach recommendation letters** or other extra material: the official page says they "should not be included" and may count against you. The CV is at most 2 pages; the portfolio up to 5 works, each understandable without outside links.
+- The self-funding plan is still mandatory, even for scholarship applicants. Ten scholarships for the 2027 intake (€1,400/month).
+- Duolingo is not accepted; IELTS Academic (6.5, ≥ 5.5 each) is the planned test.
+
 
 | Question | Answer |
 |--|--------|
 | **Official name** | **Artificial Intelligence for Sustainable Societies (SITeS-JM)**, an Erasmus Mundus Joint Master. The EU catalogue lists the project as "Sustainable Information Technologies for Societies Joint Masters"; the degree is branded AISS. "AISS" below is the short form |
-| **Can it be submitted today?** | **No.** The window opens **2 Dec 2026**, and an English test result is required (an Ethiopian degree is not exempt) |
+| **Can it be submitted today?** | **No.** The window is open, but an English test result is required (an Ethiopian degree is not exempt), and the portfolio repos, video and HR facts are missing |
 | **Drafted: rewrite in your own words** | Motivation-video script (3a, ≤ 1:30); research interests (3b); social impact statement (3c); portfolio summaries (`AISS_Portfolio_Summaries`); self-funding plan template (3e); interview preparation (section 7) |
 | **You must provide** | 1. **English test** (IELTS 6.5 with no part below 5.5, or equivalent). Booking costs ETB 32,800 and needs your approval.<br>2. Demo repositories 3 and 4 (no employer code).<br>3. Final-year project title.<br>4. HR facts for the CV and portfolio.<br>5. The recorded video (you on screen at least half the time; your own voice).<br>6. Real self-funding figures.<br>7. Transcript, degree and passport scans |
-| **Verify** | The rules are E1 (aissprogram.eu, re-read 8 Nov 2026). On 2 Dec, open the "Apply" link (Tallinn University DreamApply) and check that nothing has changed |
-| **Exact portal link** | https://aissprogram.eu/application-procedure/, then "Apply" (DreamApply, from 2 Dec; E1) |
-| **Deadline** | **2 Feb 2027** (86 days; the window opens in 24 days); your target **30 Jan 2027** |
+| **Verify** | The rules are E1 (re-read 29 Dec 2026). In DreamApply, check the upload slots match section 4 before you start |
+| **Exact portal link** | https://estonia.dreamapply.com/ (from the "Apply here" button on aissprogram.eu; E1) |
+| **Deadline** | **2 Feb 2027** (35 days from 29 Dec). The programme advises **15 Jan** for feedback; your target **15–30 Jan 2027** |
 | **Final checks** | The 7 checks in section 8 |
 
 

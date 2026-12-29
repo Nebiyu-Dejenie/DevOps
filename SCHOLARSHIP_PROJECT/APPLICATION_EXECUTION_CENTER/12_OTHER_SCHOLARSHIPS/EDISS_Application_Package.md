@@ -5,6 +5,8 @@ subtitle: "Supersedes v1. 7 November 2026"
 
 **Programme:** Engineering of Data-intensive Intelligent Software Systems, coordinated by Åbo Akademi University. **Scholarship round (Intake 7, 2027–29):** **16 Nov 2026, 08:00 – 12 Jan 2027, 15:00 Helsinki time** (E1).
 
+**29 Dec 2026:** dates re-read on master-ediss.eu (E1). This is the **only** round with Erasmus Mundus scholarships; the later rounds (tuition waiver 25 Feb – 11 Mar, self-funded 6–15 Apr 2027) carry none. Applying needs an IELTS result before 12 Jan, so it is realistic only if your test date allows it.
+
 **Label: C (low probability).**
 
 - 70 of 100 points come from grades.

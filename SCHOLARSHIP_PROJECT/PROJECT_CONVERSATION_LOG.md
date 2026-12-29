@@ -135,3 +135,20 @@ Times are UTC, taken from commit times where available.
   - Official_Evidence_2026-11-08 (4 snapshots)
 - **Git:** every update was pushed to the clean branch and verified (local SHA = remote SHA). The commits are in the changelog's synchronisation log.
 - **Outstanding, and next actions:** see `PROJECT_STATUS.md` ("Your next 5 actions").
+
+## Session 8: 29 Dec 2026 (Phase 9)
+
+- **Your instructions:** read everything in SCHOLARSHIP_PROJECT in depth, including all progress records, find what is not complete, and continue until everything is done; report only when fully done.
+- **Where the project is:** SCHOLARSHIP_PROJECT is a folder, not a branch. The complete copy is on the sync branch `claude/amazing-pasteur-3yuhhm-clean` (Phase 8.5, 8 Nov 2026). Work continued there, through `_sync/sync.sh`.
+- **What was unfinished on my side:** 51 days had passed, so deadlines, the dashboard and the next actions were out of date; several facts were still E2 because sites could not be opened on 8 Nov; the SI programme list and templates (13 Nov) had not been compared; the EPOS IT-course search was open.
+- **Work done:**
+  - 20 official pages re-read (`03_SCHOLARSHIP_RESEARCH/Official_Evidence_2026-12-29/INDEX.md`). CMU-Africa, SMACCs and DUT rules moved from E2 to E1.
+  - **CMU-Africa:** early deadline passed; final 15 Jan 2027 needs a valid DET/IELTS/TOEFL; recommenders are names only for the MSIT; no fee. Pack, guide, checklist and referee table updated.
+  - **Sweden SI:** SI's 22 Dec notice confirms 8–24 Feb (14:59 CET). Karlstad's SI list drops Intelligent Communication Systems; KAU Computer Science added as an alternative. SI's PDF list could not be opened here (your check).
+  - **SMACCs:** one-page letter; signed form; certified copies in one .zip; referees upload within 15 days after 1 Feb; portal smaccs-apply.ihu.edu.gr.
+  - **AISS:** open; submit by 15 Jan for feedback; no recommendation letters; DreamApply link.
+  - **DUT:** agency number 10141; study plan signed by a DUT supervisor; professor letters; medical and police papers.
+  - **Italy IYT:** 2027/28 call not published. **EDISS:** dates confirmed. **DAAD EPOS:** no IT course on the 2027/28 list, so parked.
+  - English test plan, deadlines, verification register (28 verified, 12 search-indexed, 2 unverified), Command Center, e-mails 2/4/5, HR requests (new dates; SI form attached), missing-documents list, dashboard, status and START_HERE updated; Word and PDF copies rebuilt.
+- **Not done, and why:** nothing was booked, sent, signed, paid or submitted. The SI programme PDF and si.se pages could not be opened from this session.
+- **Next actions:** see `PROJECT_STATUS.md` ("Your next 5 actions").

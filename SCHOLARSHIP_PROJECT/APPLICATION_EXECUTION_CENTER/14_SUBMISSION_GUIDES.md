@@ -53,7 +53,7 @@ subtitle: "Step by step for each priority application, with copy-paste answers. 
 |---|---|---|
 | URL | https://www.universityadmissions.se | E1 |
 | Account | Create an account with your passport name and an e-mail you check daily | E1 |
-| Choose programmes | Add **up to 4** SI-eligible master's programmes (list published 13 Nov) and **rank by real preference** | E1 |
+| Choose programmes | Add **up to 4** SI-eligible master's programmes (SI's 2027/28 PDF list on si.se) and **rank by real preference** | E1 |
 | Fee | **SEK 900**, paid once per semester. **Pay right away**: the application is not reviewed until the fee arrives. Fee deadline **1 Feb 2027** | E1 |
 | Documents | Degree certificate + transcripts for all years, officially issued by the registrar. **Transcript sent directly by DTU** to verifications@uhr.se (official e-mail) or by sealed post (already in the Registrar request). Passport copy | E1 |
 | English | An Ethiopian bachelor's degree, fully documented, meets the English requirement (no test) | E1 |
@@ -99,13 +99,13 @@ subtitle: "Step by step for each priority application, with copy-paste answers. 
 
 | Step | What to do | Ev. |
 |---|---|---|
-| URL | africa.engineering.cmu.edu → Admissions → Apply (open in your browser; it does not open from here) | E2 |
+| URL | africa.engineering.cmu.edu → Admissions → How to apply → Step 1 → Apply | E1 (29 Dec 2026) |
 | Account | Create it, then **paste the exact essay prompts** into the CMU-Africa package | – |
 | Fields | GPA **as printed: 2.62 / 4.00** (do not recalculate or round); 3 recommenders (name, title, e-mail; CMU contacts them) | E2 |
 | Uploads | Unofficial transcript with grading key (all years in one PDF); CV; written essays; video essay | E2 |
-| English | Optional by 15 Dec; required (DET/IELTS/TOEFL) for later applications | E2 |
-| After submitting | Financial aid form (appears on your checklist); DET if CMU arranges it; online technical test when invited | E2 |
-| Deadline | **Early 15 Dec 2026** (your target: 12 Dec) | E2 |
+| English | **Required now**: the early deadline (15 Dec) has passed; applications by 15 Jan are considered only with a valid DET/IELTS/TOEFL. Recommended TOEFL 81 / IELTS 6.5 / DET 120 | E1 (29 Dec 2026) |
+| After submitting | Financial aid form (can be completed after submission; aid only for admitted African nationals); online technical test when invited | E1 (29 Dec 2026) |
+| Deadline | **Final 15 Jan 2027** (your target: 13 Jan). No application fee | E1 (29 Dec 2026) |
 
 # 6. China CSC: campuschina.org + university portal
 

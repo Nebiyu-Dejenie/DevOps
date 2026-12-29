@@ -47,15 +47,15 @@ opp(id="S02", pri="A", cyc="2027", country="Sweden", host="SI-eligible Swedish u
 opp(id="S30", pri="A", cyc="2027", country="Estonia / Portugal / Finland", host="Tallinn Univ. (coord.), Lusofona Univ., Tampere Univ.", prog="Artificial Intelligence for Sustainable Societies (SITeS-JM), Erasmus Mundus Joint Master",
     sch="Erasmus Mundus scholarship", fund="FULLY FUNDED", cover="Tuition waived + EUR 1,400/month for 24 months (10 scholarships)",
     gpa_rule="No GPA minimum, but the transcript is scored inside the documents part (50%)", gpa="Eligible", eng_req="IELTS (incl. Online) 6.5, >= 5.5 each; PTE 62, >= 59 each; TOEFL",
-    eng="Not started", work="Portfolio of executed projects (up to 5)", opens=date(2026, 12, 2), deadline=date(2027, 2, 2), tz="DreamApply (Tallinn) - confirm closing time",
-    status="OPENING SOON", url="https://aissprogram.eu/application-procedure/", ev="E1", disc="Yes", my="Build 2-3 public demo repos; book IELTS",
+    eng="Not started", work="Portfolio of executed projects (up to 5)", opens=date(2026, 12, 2), deadline=date(2027, 2, 2), tz="DreamApply (estonia.dreamapply.com); submit by 15 Jan for feedback",
+    status="OPEN NOW", url="https://aissprogram.eu/application-procedure/", ev="E1 (re-read 29 Dec 2026)", disc="Yes", my="Book IELTS; build 2-3 public demo repos; do NOT attach recommendation letters",
     cl="Video script, portfolio texts, interview mocks (package ready)", risk="Medium", note="Label B. Scholarships go to the 10 highest-ranked; max 10% per nationality (about 1 Ethiopian); min 35/50 per part; self-funding plan mandatory", scores=(8, 9, 7, 8, 8, 8))
 opp(id="S01", pri="A", cyc="2027", country="Rwanda (Kigali), Africa", host="Carnegie Mellon University Africa", prog="MS Information Technology",
     sch="Mastercard Foundation Scholars Program", fund="FULLY FUNDED", cover="Only if selected (need-based): tuition, fees, insurance, travel, living",
-    gpa_rule="No cut-off, but most admits >= 3.0: 2.62 is a weakness to offset (report as printed)", gpa="Eligible", eng_req="Test optional if applying by 15 Dec (E2); after that DET/IELTS/TOEFL required", eng="Not started",
-    work="Not required; leadership & giving back valued", opens=date(2026, 10, 1), deadline=date(2026, 12, 15), tz="Not stated - submit by 12 Dec",
-    status="OPEN NOW", url="https://www.africa.engineering.cmu.edu/admissions/index.html", ev="E2 (site blocked here); E1 MCF target group", disc="Yes",
-    my="Open the site in a browser; create the portal account; copy essay prompts; enter 3 referees by 1 Dec", cl="Essays v2 ready; adapt to real prompts",
+    gpa_rule="No cut-off, but most admits >= 3.0: 2.62 is a weakness to offset (report as printed)", gpa="Eligible", eng_req="Early deadline passed: a valid DET/IELTS/TOEFL is now required (recommended TOEFL 81 / IELTS 6.5 / DET 120; E1 29 Dec 2026)", eng="Not started",
+    work="Not required; leadership & giving back valued", opens=date(2026, 10, 1), deadline=date(2027, 1, 15), tz="FINAL deadline; time not stated - submit by 13 Jan",
+    status="OPEN NOW", url="https://www.africa.engineering.cmu.edu/admissions/index.html", ev="E1 (FAQ + dates, 29 Dec 2026); E1 MCF target group", disc="Yes",
+    my="Book the English test; create the portal account; copy essay prompts; enter 3 recommenders (names + e-mails only); submit by 13 Jan", cl="Essays v2 ready; adapt to real prompts",
     risk="Medium", note="Label B. Three separate decisions: admission, need-based aid (form after applying), Mastercard Foundation Scholar selection", scores=(8, 7, 10, 8, 8, 7))
 opp(id="S31", pri="A", cyc="2027", country="Finland / Spain / Italy / Sweden", host="Abo Akademi (coord.) + partners", prog="EDISS - Data-intensive Intelligent Software Systems (Erasmus Mundus)",
     sch="Erasmus Mundus + EDISS scholarships", fund="FULLY FUNDED", cover="EM scholarship if selected; later tuition-waiver round 25 Feb - 11 Mar 2027",
@@ -116,9 +116,9 @@ def n(id, cyc, country, host, prog, sch, fund, cover, gpa_rule, gpa, deadline, t
 n("S37", "monitor", "Belgium", "Flemish universities", "ICP master's (12 programmes; ICT/data TBC)", "VLIR-UOS ICP Connect", "FULLY FUNDED", "Tuition, living, lodging, insurance, travel",
   "Programme-specific", "Potentially eligible", date(2027, 2, 28), "Programme deadlines may be earlier", "OPENING SOON", "https://www.vliruos.be/", "E2/E3", "Mid-Nov: check country + programme list", "Label B/C: needs an ICT/data programme", (6, 10, 6, 6, 6, 5))
 n("S38", "2027", "Italy", "Participating Italian universities", "Engineering / high-tech master's", "Invest Your Talent in Italy (IYT)", "NEARLY FULLY FUNDED", "Tuition waiver + EUR 10,800 / 9 months",
-  "Admission to participating master's", "Potentially eligible", None, "2027-28 call expected spring 2027", "UPCOMING", "https://investyourtalentapplication.esteri.it/", "E2 (official FAQ: Ethiopia eligible)", "Shortlist ICT master's that accept 2.62", "Label B/C", (6, 8, 8, 6, 6, 6))
+  "Admission to participating master's", "Potentially eligible", None, "2027-28 call not published on 29 Dec 2026 (2026 call: 20 Apr - 11 May)", "UPCOMING", "https://investyourtalent.esteri.it/SitoIYT/EN/current-call", "E1 (2026/27 call read 29 Dec 2026: Ethiopia eligible; born on/after 1 Jan 2000)", "Shortlist ICT master's that accept 2.62", "Label B/C", (6, 8, 8, 6, 6, 6))
 n("S39", "2027", "Finland / Spain / Belgium or Greece", "Univ. of Vaasa, UPV/EHU Bilbao, UMONS or IHU Thessaloniki", "Smart Cities and Communities (Erasmus Mundus)", "Erasmus Mundus scholarship", "FULLY FUNDED", "EUR 1,400/month + fees (top-ranked)",
-  "Global merit: academic record + motivation + WORK experience + R&D + 2 references", "Eligible", date(2027, 2, 1), "Scholarship round (E3 date)", "OPENING SOON", "https://www.smaccs.eu/", "E2 (FAQ) / E3 (date)", "Third Erasmus Mundus slot", "Label B: Ethiopia eligible for regular + NDICI scholarships; ICT track at IHU; work experience scored", (5, 9, 8, 7, 5, 6))
+  "Global merit: academic record + motivation + WORK experience + R&D + 2 references", "Eligible", date(2027, 2, 1), "Scholarship round; referee letters within 15 days after", "OPEN NOW", "https://smaccs-apply.ihu.edu.gr/", "E1 (smaccs.eu re-read 29 Dec 2026)", "Third Erasmus Mundus slot; 1-page letter; certified copies in one .zip", "Label B: Ethiopia eligible for regular + NDICI scholarships; ICT track at IHU; work experience scored", (5, 9, 8, 7, 5, 6))
 n("S40", "2027", "Austria / France / Czechia (consortium)", "CDE consortium", "Copernicus Master in Digital Earth (Erasmus Mundus)", "Erasmus Mundus scholarship", "FULLY FUNDED", "EUR 1,400/month + fee waiver (best-ranked)",
   "Holistic; needs Earth-observation/GIS evidence", "Potentially eligible", date(2027, 1, 22), "23:59 CET; call open 2 Nov 2026", "OPEN NOW", "https://master-cde.eu/", "E2 (official site)", "Only with real geodata work", "Label C", (4, 9, 4, 5, 4, 5), opens=date(2026, 11, 2))
 n("S41", "monitor", "Turkiye / partners", "Kadir Has Univ. (coord.)", "CyberMACS Applied Cybersecurity (Erasmus Mundus)", "Erasmus Mundus scholarship", "FULLY FUNDED", "If selected", "Unclear (test + interview reported)",
@@ -126,7 +126,7 @@ n("S41", "monitor", "Turkiye / partners", "Kadir Has Univ. (coord.)", "CyberMACS
 n("S42", "2028", "Czech Republic", "Czech public universities", "English-taught master's", "Czech Government Scholarships (developing countries)", "FULLY FUNDED", "Tuition-free + stipend",
   "Completed bachelor's", "Potentially eligible", None, "2027/28 closed 30 Sep 2026; 2028/29 call expected Aug-Sep 2027", "CLOSED", "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries", "E2 (official: Ethiopia on 2027/28 list)", "Reminder Aug 2027", "Label B (next cycle)", (6, 9, 7, 5, 6, 6))
 n("S43", "2027", "China", "DUT (first) / CSU / NUIST / UESTC; HUST on hold; NPU excluded", "English-taught CS / SE / cybersecurity master's", "CSC Chinese University Program (Type B)", "FULLY FUNDED", "Tuition, housing, CNY 3,000/month, insurance; airfare usually not",
-  "Set by each university", "Eligibility requires university confirmation", date(2027, 2, 15), "DUT 15 Feb; HUST 25 Feb; NPU 28 Feb 2027 17:00 UTC+8", "OPEN NOW", "https://sie.dlut.edu.cn/info/1180/2485.htm", "E2 (university pages)", "Apply to 3 universities (pre-admission letters)", "Label B/C by university; under 35 (check privately)", (5, 9, 8, 6, 6, 6), opens=date(2026, 11, 1), risk="Medium")
+  "Set by each university", "Eligibility requires university confirmation", date(2027, 2, 15), "DUT 15 Feb; HUST 25 Feb; NPU 28 Feb 2027 17:00 UTC+8", "OPEN NOW", "https://sie.dlut.edu.cn/info/1180/2485.htm", "E1 DUT rules (29 Dec 2026: agency 10141, under 35, study plan signed by DUT supervisors); E2 others", "Apply to 3 universities (pre-admission letters)", "Label B/C by university; under 35 (check privately)", (5, 9, 8, 6, 6, 6), opens=date(2026, 11, 1), risk="Medium")
 n("S44", "2027", "Taiwan", "NTUT and other universities", "Master's in CS / EE", "MOE Taiwan Scholarship / university scholarships", "PARTIALLY FUNDED", "University: tuition + NT$6,000/month; MOE: tuition + NT$20,000/month",
   "University-specific", "Eligibility requires university confirmation", None, "Usually Feb-Mar", "UPCOMING", "https://oia.ntut.edu.tw/p/412-1032-13793.php?Lang=en", "E2 (NTUT official)", "Ask NTUT which route applies to Ethiopians", "Label C; MOE normally via Taiwan missions (none in Ethiopia)", (5, 5, 7, 5, 6, 5))
 n("S45", "monitor", "Brunei", "Universiti Brunei Darussalam", "Master's", "Brunei Darussalam Government Scholarship", "FULLY FUNDED", "Full (reported)", "English + academic record", "Eligibility requires university confirmation",
@@ -169,8 +169,8 @@ n("S22", "2028", "Germany", "EPOS-listed German universities (ICT/IS courses to 
   "DAAD EPOS (Development-Related Postgraduate Courses)", "FULLY FUNDED", "Monthly stipend, travel, insurance (DAAD rates; confirm per course)",
   "Upper third of your class (E2/E3) + >= 2 years related work after the bachelor's + degree <= 6 years old", "Eligibility requires university confirmation", None,
   "Course deadlines mostly Aug-Oct 2027 for 2028 entry; your degree turns 6 on 14 Jul 2028, so later windows are likely closed", "UPCOMING",
-  "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/development-related-postgraduate-courses-epos/", "E2/E3 (daad.de blocked here)",
-  "Ask the DTU Registrar for a class-rank letter (request ready)", "CONDITIONAL: realistic only if the DTU rank letter shows the upper third. 2.62 alone does not show it", (4, 10, 7, 9, 4, 4),
+  "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/development-related-postgraduate-courses-epos/", "E1 list (DAAD deadlines 2027/28: 25 courses, no IT course; 29 Dec 2026) / E2-E3 rules",
+  "Parked: wait for a list with an IT course before asking DTU for a rank letter", "CONDITIONAL: no IT course on the current list; and realistic only if a DTU rank letter shows the upper third. 2.62 alone does not show it", (4, 10, 7, 9, 4, 4),
   eng_req="Per course (often IELTS 6.0-6.5)", risk="High")
 c("S26", "Saudi Arabia", "KAUST", "MS Computer Science", "KAUST Fellowship", "Minimum GPA 3.0", "E2", url="https://admissions.kaust.edu.sa")
 c("S27", "UAE", "MBZUAI", "MSc AI", "MBZUAI funding", "Minimum CGPA 3.0 (some 3.5)", "E2", url="https://mbzuai.ac.ae")
@@ -433,11 +433,16 @@ MIL = [("ALL", "Send HR, registrar and referee requests (kit ready)", date(2026,
        ("S01", "CMU-Africa: referees entered in portal", date(2026, 12, 1), "Internal", "Internal"),
        ("S30", "AISS (SITeS-JM) application window opens", date(2026, 12, 2), "Tallinn", "E1"),
        ("S01", "CMU-Africa target submission", date(2026, 12, 12), "Internal", "Internal"),
-       ("S01", "CMU-Africa EARLY deadline (DET & test fees covered)", date(2026, 12, 15), "Not stated", "E2"),
+       ("S01", "CMU-Africa EARLY deadline (passed; DET fee cover ended)", date(2026, 12, 15), "Not stated", "E1"),
+       ("ALL", "Decide your list and book one IELTS Academic (your approval)", date(2027, 1, 2), "Internal", "Internal"),
+       ("ALL", "Take the IELTS (results usually within 2 days)", date(2027, 1, 8), "Internal", "Internal"),
+       ("S01", "CMU-Africa target submission (with test score)", date(2027, 1, 13), "Internal", "Internal"),
+       ("S30", "AISS: submit by today for feedback (programme advice)", date(2027, 1, 15), "Tallinn", "E1"),
+       ("S39", "SMACCs referee letters due (15 days after the deadline)", date(2027, 2, 16), "Check site", "E1"),
        ("S31", "EDISS target submission", date(2027, 1, 9), "Internal", "Internal"),
        ("S31", "EDISS deadline (15:00 Helsinki)", date(2027, 1, 12), "15:00 Helsinki", "E1"),
        ("S02", "universityadmissions.se deadline (rank 4 programmes)", date(2027, 1, 15), "CET", "E1"),
-       ("S01", "CMU-Africa FINAL deadline", date(2027, 1, 15), "Not stated", "E2"),
+       ("S01", "CMU-Africa FINAL deadline (valid DET/IELTS/TOEFL required)", date(2027, 1, 15), "Not stated", "E1"),
        ("S32", "University of Calgary early-review deadline", date(2027, 1, 15), "Mountain", "E1"),
        ("S09", "Stipendium Hungaricum (expected, based on 2026 pattern)", date(2027, 1, 15), "14:00 CET (2026)", "E3"),
        ("S30", "AISS (SITeS-JM) target submission", date(2027, 1, 30), "Internal", "Internal"),
@@ -450,8 +455,8 @@ MIL = [("ALL", "Send HR, registrar and referee requests (kit ready)", date(2026,
        ("S02", "University Admissions results", date(2027, 4, 1), "CET", "E1"),
        ("S02", "SI scholarship results", date(2027, 4, 22), "CET", "E1"),
        ("S40", "CDE (Erasmus Mundus) deadline", date(2027, 1, 22), "23:59 CET", "E2"),
-       ("S39", "SMACCs scholarship deadline", date(2027, 2, 1), "Check site", "E3"),
-       ("S43", "CSC Type B: DUT deadline", date(2027, 2, 15), "China", "E2"),
+       ("S39", "SMACCs scholarship deadline", date(2027, 2, 1), "Not stated", "E1"),
+       ("S43", "CSC Type B: DUT deadline (window 1 Nov - 15 Feb)", date(2027, 2, 15), "China", "E1"),
        ("S43", "CSC Type B: HUST deadline", date(2027, 2, 25), "China", "E2"),
        ("S43", "CSC Type B: NPU deadline (17:00 UTC+8)", date(2027, 2, 28), "17:00 UTC+8", "E2"),
        ("S37", "VLIR-UOS ICP Connect (expected; programme deadlines may be earlier)", date(2027, 2, 28), "Expected", "E3"),
@@ -482,16 +487,18 @@ DOCS = [("SantimPay HR employment certificate", "ALL (blocking)", "Not started",
         ("Registrar letter: CGPA, grading scale, calendar, Extension, English medium", "S31, S09, S02", "Not started", "University_Registrar_Request.docx", ""),
         ("Printed (permanent) BSc diploma", "ALL", "Not started", "University_Registrar_Request.docx", "Temporary certificate held"),
         ("Department letter: final-project title + course syllabi", "S09, S31, CV", "Not started", "University_Registrar_Request.docx (letter B)", "DR-17"),
-        ("IELTS Academic result (in-centre)", "S31, S30, S10", "Not started", "Book at BC Addis Ababa University", "EDISS: no band < 6.0"),
-        ("Duolingo English Test result", "S01", "Not started", "Via CMU-Africa early-applicant route", "Target 120"),
+        ("IELTS Academic result (in-centre)", "S01, S30, S31, S39", "Not started", "Book at BC Addis Ababa University (ETB 32,800, E1 29 Dec 2026)", "Now needed for CMU-Africa by 15 Jan; EDISS: no band < 6.0"),
+        ("Duolingo English Test result (alternative)", "S01, S43", "Not needed if IELTS", "CMU-Africa fee cover ended 15 Dec", "CMU 120 / DUT 100; not accepted by AISS or EDISS"),
         ("2 academic recommendation letters (signed)", "S31 (required), S02, S01", "Not started", "Lecturer_Recommendation_Request.docx", "EDISS accepts academic letters only"),
-        ("2 professional references (SI template, signed & stamped)", "S02, S01", "Not started", "Manager_Recommendation_Request.docx", "Template published 13 Nov"),
-        ("SI Proof of Work & Leadership forms (signed & stamped)", "S02", "Not started", "SantimPay/Kifiya HR (after 13 Nov)", "Max 5 pages total"),
+        ("2 professional references (SI template, signed & stamped)", "S02, S01", "Not started", "Manager_Recommendation_Request.docx", "SI template now published on si.se"),
+        ("SI Proof of Work & Leadership forms (signed & stamped)", "S02", "Not started", "SantimPay/Kifiya HR (template now on si.se)", "Max 5 pages total"),
         ("Portfolio: 2-3 public demo repositories + final project", "S30, S01", "Not started", "AISS package section 4", "No employer code"),
         ("Motivation videos (EDISS 2 min; AISS 90 s; CMU video essay)", "S31, S30, S01", "Not started", "Scripts in each package", ""),
         ("AISS self-funding plan", "S30", "Not started", "AISS package section 5", "Mandatory"),
         ("Passport copy (redacted for screening)", "ALL", "Have (not reviewed)", "Drive 'Passport' folder", "Number only in official portals"),
         ("Medical certificate (< 1 month old)", "S09", "Not started", "Approved clinic, when the call opens", "Szeged requirement"),
+        ("DUT: physical exam form (English) + non-criminal record (6 months valid)", "S43", "Not started", "Clinic + police; a signed commitment letter is accepted for the record at first", "E1 DUT page 29 Dec 2026"),
+        ("SMACCs: certified copies of degree + transcript, in one .zip", "S39", "Not started", "Certified by a competent municipal official", "E1 smaccs.eu 29 Dec 2026"),
         ("Certification verification IDs (CKA, AZ-900)", "CV", "Needs verification", "Vendor portals", "DR-12")]
 for i, d in enumerate(DOCS):
     r = 5 + i
@@ -573,21 +580,22 @@ rs.freeze_panes = "A5"
 ai = wb.create_sheet("Action Items")
 title(ai, "Action Items (priority order). Claude never creates accounts, pays, signs, sends or submits.", "Status = blue dropdown. The Command Center shows the top open items automatically.")
 header(ai, 4, ["Priority", "Owner", "Action", "Due", "Days left", "Status", "Where", "Open seq (YOU)", "Open seq (CLAUDE)"], [8, 9, 70, 12, 9, 13, 34, 9, 9])
-ACTS = [("YOU", "Hand in SantimPay + Kifiya HR requests and the DTU Registrar request", date(2026, 11, 12), "09_APPLICATION_DOCUMENTS/00_Document_Collection_Kit/"),
-        ("YOU", "Ask 2 lecturers + 2 managers to be referees", date(2026, 11, 12), "09_APPLICATION_DOCUMENTS/00_Document_Collection_Kit/"),
-        ("YOU", "Open the CMU-Africa portal, create the account, paste the essay questions", date(2026, 11, 15), "APPLICATION_EXECUTION_CENTER/07_CMU_AFRICA/"),
-        ("YOU", "Approve and send e-mails 1-4 (MoE, DUT, HUST, SMACCs)", date(2026, 11, 15), "APPLICATION_EXECUTION_CENTER/05_READY_TO_SEND_EMAILS.docx"),
-        ("YOU", "Choose 4 SI-eligible Swedish programmes (after the 13 Nov list)", date(2026, 11, 20), "APPLICATION_EXECUTION_CENTER/08_SWEDEN_SI/"),
-        ("YOU", "Write the 6 STAR stories", date(2026, 11, 22), "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/"),
-        ("YOU", "Build the 2 public demo repositories (no employer code)", date(2026, 11, 30), "APPLICATION_EXECUTION_CENTER/09_AISS/"),
-        ("YOU", "Book IELTS Academic (only once AISS is confirmed)", date(2026, 11, 20), "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/"),
-        ("CLAUDE", "Compare the SI 2027/28 templates and list with the package (13 Nov)", date(2026, 11, 14), "APPLICATION_EXECUTION_CENTER/08_SWEDEN_SI/"),
-        ("CLAUDE", "Fill CVs and essays from the HR letters within 48 h of receipt", date(2026, 11, 27), "APPLICATION_EXECUTION_CENTER/06_FINAL_CV/"),
-        ("CLAUDE", "Adapt CMU-Africa essays to the real questions (2 review rounds)", date(2026, 11, 28), "APPLICATION_EXECUTION_CENTER/07_CMU_AFRICA/"),
-        ("CLAUDE", "Mock interviews + video-essay feedback", date(2026, 12, 5), "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/")]
-for i, (own, act, due, where) in enumerate(ACTS):
+ACTS = [("YOU", "Decide your 2027 list; book one IELTS Academic (ETB 32,800) for a date by 8 Jan", date(2027, 1, 2), "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/", "Not started"),
+        ("YOU", "Hand in SantimPay + Kifiya HR requests (with SI's work form) and the DTU Registrar request, if not done", date(2027, 1, 5), "09_APPLICATION_DOCUMENTS/00_Document_Collection_Kit/", "Not started"),
+        ("YOU", "Ask referees: 3 names for CMU-Africa; 2 for SMACCs (1 academic); 2 on SI's template; 2 professors for DUT", date(2027, 1, 8), "APPLICATION_EXECUTION_CENTER/16_RECOMMENDATIONS/", "Not started"),
+        ("YOU", "Open the CMU-Africa portal, create the account, paste the essay questions", date(2027, 1, 8), "APPLICATION_EXECUTION_CENTER/07_CMU_AFRICA/", "Not started"),
+        ("YOU", "Open SI's 2027/28 PDF list; choose 4 Swedish programmes; apply on universityadmissions.se", date(2027, 1, 15), "APPLICATION_EXECUTION_CENTER/08_SWEDEN_SI/", "Not started"),
+        ("YOU", "Submit CMU-Africa with the test score", date(2027, 1, 13), "APPLICATION_EXECUTION_CENTER/07_CMU_AFRICA/", "Not started"),
+        ("YOU", "Approve and send e-mails 1-5 (MoE, DUT, HUST, SMACCs, CMU-Africa)", date(2027, 1, 5), "APPLICATION_EXECUTION_CENTER/05_READY_TO_SEND_EMAILS.docx", "Not started"),
+        ("YOU", "Build the 2 public demo repositories (no employer code)", date(2027, 1, 12), "APPLICATION_EXECUTION_CENTER/09_AISS/", "Not started"),
+        ("CLAUDE", "Re-read official pages; update packs, deadlines and register (Phase 9, 29 Dec)", date(2026, 12, 29), "APPLICATION_EXECUTION_CENTER/00_VERIFICATION_REGISTER.xlsx", "Done"),
+        ("CLAUDE", "Compare SI's 2027/28 templates and PDF list with the package (dates done; the PDF could not be opened here)", date(2027, 1, 5), "APPLICATION_EXECUTION_CENTER/08_SWEDEN_SI/", "Blocked"),
+        ("CLAUDE", "Fill CVs and essays from the HR letters within 48 h of receipt", date(2027, 1, 7), "APPLICATION_EXECUTION_CENTER/06_FINAL_CV/", "Blocked"),
+        ("CLAUDE", "Adapt CMU-Africa essays to the real questions (2 review rounds)", date(2027, 1, 10), "APPLICATION_EXECUTION_CENTER/07_CMU_AFRICA/", "Blocked"),
+        ("CLAUDE", "Mock interviews + video-essay feedback", date(2027, 1, 12), "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/", "Not started")]
+for i, (own, act, due, where, st) in enumerate(ACTS):
     r = 5 + i
-    for c_, v in enumerate([i + 1, own, act, due, f"=D{r}-TODAY()", "Not started", where], 1):
+    for c_, v in enumerate([i + 1, own, act, due, f"=D{r}-TODAY()", st, where], 1):
         x = ai.cell(row=r, column=c_, value=v)
         if c_ == 4: x.number_format = "dd-mmm-yyyy"
     ai.cell(row=r, column=8, value=f'=IF(AND(B{r}="YOU",F{r}<>"Done"),COUNTIFS($B$5:B{r},"YOU",$F$5:F{r},"<>Done"),"")')

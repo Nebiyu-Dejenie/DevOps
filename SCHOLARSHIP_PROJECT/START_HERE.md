@@ -13,6 +13,8 @@
 - Every update goes through `_sync/sync.sh`: sensitive-data scan, commit, ancestry check, push, verification against the remote.
 - Personal documents go in `PRIVATE/` (never committed).
 
+**Latest update: 29 Dec 2026 (Phase 9).** CMU-Africa's final deadline is 15 Jan 2027 and now needs an English test score; see the dashboard's "What changed" section.
+
 **Open `APPLICATION_EXECUTION_CENTER/00_DASHBOARD` first.** It shows your 5 tasks, the top 5 opportunities and a link to each application folder.
 
 | You want to… | Open |
@@ -29,7 +31,7 @@
 | See what is really finished | `APPLICATION_EXECUTION_CENTER/00_PHASE5_COMPLETION_AUDIT.xlsx` |
 | See the full database (57 opportunities; country of study and funder shown separately) | `DASHBOARD/Scholarship_Command_Center.xlsx` |
 | Update a fact once, everywhere | `00_MASTER_PROFILE/profile/master_profile.yaml`, then `00_MASTER_PROFILE/generator/README.md` |
-| Read the research behind the choices | `03_SCHOLARSHIP_RESEARCH/` (corrections, new opportunities, China deep-dive, official evidence) |
+| Read the research behind the choices | `03_SCHOLARSHIP_RESEARCH/` (corrections, new opportunities, China deep-dive, official evidence; newest: `Official_Evidence_2026-12-29/INDEX.md`) |
 | List every deliverable | `DELIVERABLES_MANIFEST.md` |
 
 **Rules:**

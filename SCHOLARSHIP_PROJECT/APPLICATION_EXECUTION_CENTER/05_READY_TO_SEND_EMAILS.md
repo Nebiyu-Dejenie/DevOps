@@ -1,17 +1,17 @@
 ---
 title: "Ready-to-Send E-mails"
-subtitle: "Send nothing until you have read and approved each one. Replace every [bracket]. Send from your own e-mail address."
+subtitle: "Send nothing until you have read and approved each one. Replace every [bracket]. Send from your own e-mail address. Updated 29 Dec 2026 (Phase 9)"
 ---
 
 | # | To | Why | Send when | Approved? |
 |---|---|---|---|---|
 | 1 | Ministry of Education, Scholarship Directorate | CSC Type A call + **agency number**; Stipendium Hungaricum; Thailand TIPP; Mauritius MASS | Now | ☐ |
-| 2 | DUT international admissions (dutsice@dlut.edu.cn) | Which CS master's are English-taught; fee; agency number; English-medium certificate | Now | ☐ |
+| 2 | DUT international admissions (dutsice@dlut.edu.cn) | Which CS master's are English-taught; fee; English-medium certificate; a supervisor for the study plan (agency number 10141 is now confirmed on DUT's page) | Now | ☐ |
 | 3 | HUST international office | Confirm the 2027 GPA rule **before** paying any fee | Now | ☐ |
-| 4 | SMACCs consortium (contact address on smaccs.eu) | Ethiopia's scholarship category; English-medium proof | Now | ☐ |
-| 5 | CMU-Africa admissions | Test policy for early applicants; financial-aid form timing | Optional | ☐ |
+| 4 | SMACCs consortium (contact address on smaccs.eu) | Ethiopia's scholarship category; English-medium letter (the site says it is usually accepted) | Now | ☐ |
+| 5 | CMU-Africa admissions | Final-deadline application: when the test score must reach them; financial-aid form timing | Optional, before 10 Jan | ☐ |
 | 6 | Supervisors (Manitoba / Calgary) | Only if you decide "go" | If go | ☐ |
-| – | HR, Registrar, referees | Use the prepared request letters in `09_APPLICATION_DOCUMENTS/00_Document_Collection_Kit/` | 12 Nov | ☐ |
+| – | HR, Registrar, referees | Use the prepared request letters in `09_APPLICATION_DOCUMENTS/00_Document_Collection_Kit/` | Now (planned for 12 Nov) | ☐ |
 
 ---
 
@@ -46,8 +46,9 @@ subtitle: "Send nothing until you have read and approved each one. Replace every
 >
 > 1. which master's programmes in computer science or related fields are **taught in English** in 2027;
 > 2. whether an **English-medium-of-instruction certificate** from my university is accepted instead of TOEFL/IELTS;
-> 3. the application fee for CSC applicants (I understand it is CNY 400) and **DUT's agency number** for the CSC system; and
-> 4. whether a minimum GPA applies to CSC applicants.
+> 3. the application fee for CSC applicants (I understand it is CNY 400);
+> 4. whether a minimum GPA applies to CSC applicants; and
+> 5. how I can find a supervisor in the College of Computer Science who could review and sign my study plan, as your scholarship page requires.
 >
 > Thank you for your help.
 >
@@ -78,7 +79,7 @@ subtitle: "Send nothing until you have read and approved each one. Replace every
 > I plan to apply for the September 2027 intake as a scholarship candidate (deadline 1 February 2027), choosing the ICT specialisation. Could you kindly confirm:
 >
 > 1. that Ethiopian applicants can be considered for both the regular Erasmus Mundus scholarships and the NDICI-funded additional scholarships; and
-> 2. whether an official letter from my university confirming that my BSc in Computer Science was taught in English is accepted as proof of English proficiency.
+> 2. that an official letter from my university confirming that my BSc in Computer Science was taught entirely in English will be accepted as proof of English proficiency, as your admission criteria indicate.
 >
 > Thank you.
 >
@@ -90,7 +91,7 @@ subtitle: "Send nothing until you have read and approved each one. Replace every
 
 > Dear CMU-Africa Admissions Team,
 >
-> I plan to submit my MSIT application before the 15 December early deadline. Could you confirm whether English test scores are optional for early applications, how the covered Duolingo English Test is arranged, and when the financial aid form becomes available in the portal?
+> I plan to submit my MSIT application before the 15 January final deadline. My English test is booked for [date], and I expect the result by [date]. Could you confirm whether I should wait for the result before submitting, or submit first and add the score report afterwards, and when the financial aid form becomes available in the portal?
 >
 > Thank you,
 >

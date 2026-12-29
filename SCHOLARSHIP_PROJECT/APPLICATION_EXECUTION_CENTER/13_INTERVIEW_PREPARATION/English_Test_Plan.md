@@ -1,9 +1,22 @@
 ---
 title: "English Test Plan"
-subtitle: "One test, lowest cost, earliest deadline first. Re-confirmed in Phase 6"
+subtitle: "One test, lowest cost, earliest deadline first. Updated 29 Dec 2026 (Phase 9): CMU-Africa now needs a score by 15 Jan"
 ---
 
-# Decision
+# Phase 9 update (29 Dec 2026)
+
+**The test is now urgent.** CMU-Africa's early deadline (15 Dec) has passed. An application by the final deadline, **15 Jan 2027**, "will only be considered if submitted with valid DET/IELTS/TOEFL" (E1, read 29 Dec). Recommended minimums: TOEFL 81, IELTS 6.5, DET 120.
+
+| Choice | Covers | Facts checked 29 Dec | When it fits |
+|---|---|---|---|
+| **IELTS Academic, computer-delivered, British Council AAU (6 Kilo)** | CMU-Africa, AISS, EDISS, SMACCs, DUT | **ETB 32,800**, computer only (E1, ielts.org). Results usually within 2 days (E1, 8 Nov) | **Recommended** if you will apply to AISS or EDISS, or want SMACCs without relying on the English-medium letter |
+| Duolingo English Test (online) | CMU-Africa (120), DUT (100 "in principle") | Results "in 2 days" (E1). Price not verified here. **Not accepted by AISS or EDISS**; not on SMACCs' list | Only if your list is CMU-Africa + Sweden + China |
+
+**Timing:** test **by 8 Jan** so that the result arrives before EDISS (12 Jan, optional) and CMU-Africa (15 Jan). Booking costs money, so it is your decision.
+
+**Not needed:** Sweden (an Ethiopian bachelor's meets English 6, E1). SMACCs usually accepts an official English-medium letter from your university (E1, 29 Dec).
+
+# Decision (Phase 6, still valid)
 
 **Take one IELTS Academic, computer-delivered, at a test centre:**
 
@@ -14,7 +27,7 @@ subtitle: "One test, lowest cost, earliest deadline first. Re-confirmed in Phase
   - **IELTS Online**: EDISS rejects it
   - **TOEFL**: more expensive and adds no programme
   - **PTE**: only AISS accepts it
-  - **Duolingo**: unless CMU-Africa sends you its covered test
+  - **Duolingo**: AISS and EDISS do not accept it (the CMU-Africa fee cover ended on 15 Dec)
 
 **Total planned cost: ETB 32,800.**
 
@@ -25,7 +38,7 @@ subtitle: "One test, lowest cost, earliest deadline first. Re-confirmed in Phase
 | Sweden (universityadmissions.se + SI) | – | – | – | – | – | **Yes**: a fully documented Ethiopian bachelor's meets the requirement | E1 |
 | **AISS** | **6.5, ≥ 5.5 each** | **Accepted** | 92 / no section < 20 (before 21 Jan 2026); 4 / ≥ 4 each (after) | **62, ≥ 59 each** | Not listed | No | E1 |
 | **EDISS** | **6.5, no band < 6.0** | **Not accepted** | 93 (before 21 Jan 2026); 4.5, no band < 4 (after); Home Edition not accepted | **Not accepted** | Not accepted | No (exemption only for degrees from AU, CA, NZ, UK, US, CH, EU/EEA) | E1 |
-| **CMU-Africa** | Recommended 6.5 | – | Recommended 81–93 (pages differ) | Not listed | **120**; fee covered for first-time applicants applying by 15 Dec | **Optional by 15 Dec**; required after | E2 |
+| **CMU-Africa** | Recommended 6.5 | – | Recommended 81 | Not listed | **120**; fee cover ended 15 Dec | **Required now** (final deadline 15 Jan 2027) | E1 (29 Dec) |
 | University of Manitoba | 6.5 | – | – | – | – | No | E1 |
 | Stipendium Hungaricum: ELTE / Szeged | ELTE: any B2 certificate / Szeged: 5.5 | – | Szeged: 72 | – | – | Possibly a medium-of-instruction letter (ask) | E1 |
 | CSC universities | Usually 6.0, or a medium-of-instruction letter | – | Varies | – | – | Often | E2 |
@@ -42,10 +55,12 @@ subtitle: "One test, lowest cost, earliest deadline first. Re-confirmed in Phase
 | IELTS Online | Availability in Ethiopia not verified | AISS only; **EDISS rejects it** | No |
 | TOEFL iBT | US$185 (E1, ets.org) | Same as IELTS, but costs more | No |
 | PTE Academic | Not verified in Ethiopia | AISS only among your priorities | No |
-| DET | Covered by CMU-Africa for early first-time applicants (E2) | CMU-Africa only | Only if CMU sends it |
+| DET | Price not verified here (the CMU-Africa fee cover ended 15 Dec) | CMU-Africa and DUT only | Only if you drop AISS, EDISS and SMACCs |
 | IELTS UKVI | ETB 37,500 | UK visas only (not needed) | No |
 
 # 3. Timing (earliest deadline first)
+
+**29 Dec 2026:** the November dates below have passed. Use the Phase 9 timing at the top: book by **2 Jan**, test by **8 Jan**.
 
 **Results:**
 
@@ -85,17 +100,17 @@ Daily: about 90 minutes on weekdays, 3 hours on Saturday and Sunday. The questio
 |---|---|---|
 | **AISS** | **Yes.** The exemption covers only previous studies in the USA, Canada, Australia, New Zealand, UK, Switzerland or EU/EEA, and "having studied in English does not automatically exempt" | E1 |
 | EDISS | Yes (same exemption list) | E1 |
-| SMACCs | Possibly not: English may be shown "by a standardized test or by prior instruction in English" | E2: confirm on smaccs.eu |
-| CMU-Africa | No, if you apply by 15 Dec (optional; Duolingo covered) | E2 |
+| SMACCs | Probably not: prior English-medium study "can usually" be accepted with an official university letter; otherwise IELTS 6.5 (≥ 5.5 each) or TOEFL iBT 90 | E1 (29 Dec) |
+| CMU-Africa | **Yes** (after 15 Dec): DET, IELTS or TOEFL | E1 (29 Dec) |
 | Sweden (universityadmissions.se + SI) | No: an Ethiopian bachelor's meets English 6 | E1 |
-| DUT (China) | Possibly not: TOEFL 80 / IELTS 5.5 **or** an English-medium certificate from your university (page versions differ) | E2 |
+| DUT (China) | "In principle" TOEFL 80 / IELTS 5.5 / Duolingo 100 for English-taught programmes; ask DUT whether an English-medium letter is enough (e-mail 2) | E1 (29 Dec) |
 | CSU / HUST | IELTS 6.0 (or equivalent) | E2 |
 | ICCR, Stipendium Hungaricum | Usually per university; a medium-of-instruction letter may be accepted | E2 |
 
 **Conclusion:**
 
 - **One IELTS Academic is necessary because of AISS** (your #4 priority) and EDISS.
-- **Book it only once you confirm you will apply to AISS.**
+- **29 Dec 2026:** CMU-Africa now needs a score too, so book it as soon as you have decided your list (by 2 Jan).
 - **Price, place and timing are verified (E1):**
   - ETB 32,800
   - computer-delivered, British Council, Addis Ababa University (6 Kilo)

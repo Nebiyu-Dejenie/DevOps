@@ -11,12 +11,12 @@ subtitle: "Use this to decide who to ask, which letter they write, and how it re
 
 | Programme | Letters required | Who | Format and route | Deadline | Evidence |
 |---|---|---|---|---|---|
-| **CMU-Africa MSIT** | **None uploaded.** You enter **3 recommenders' contact details**; CMU-Africa contacts them | Project supervisor, A− lecturer, SantimPay manager | Referees answer CMU-Africa's request directly | Enter by 12 Dec | E2 |
-| **Sweden SI** | **2 letters on SI's own template** (2027/2028, published 13 Nov). **At least one based on work experience**; the second may be academic or work-based (civil-society experience is a merit) | SantimPay manager + second referee | **Typed, printed, signed and stamped** (organisation stamp or notary), scanned; uploaded by you; referees must answer SI e-mails until 22 Apr 2027 | 24 Feb 2027 | E1 |
-| **SMACCs** | **2 reference letters, at least 1 academic** | Project supervisor + SantimPay manager (or 2nd academic) | As the application system specifies (check the Instructions page) | 1 Feb 2027 | E2 |
-| **AISS** | None listed in the official checklist | – | – | – | E1 |
+| **CMU-Africa MSIT** | **None uploaded.** You enter **3 recommenders' names, titles and e-mails**; CMU-Africa contacts them later if necessary | Project supervisor, A− lecturer, SantimPay manager | Referees answer CMU-Africa's request directly | Enter by 13 Jan (final deadline 15 Jan 2027) | E1 (29 Dec 2026) |
+| **Sweden SI** | **2 letters on SI's own template** (2027/2028, now published on si.se). **At least one based on work experience**; the second may be academic or work-based (civil-society experience is a merit) | SantimPay manager + second referee | **Typed, printed, signed and stamped** (organisation stamp or notary), scanned; uploaded by you; referees must answer SI e-mails until 22 Apr 2027 | 24 Feb 2027 | E1 |
+| **SMACCs** | **2 reference letters, at least 1 academic** | Project supervisor + SantimPay manager (or 2nd academic) | **Referees upload them** through the unique link you receive after applying (a .docx template is offered); no receipt is sent | **Within 15 days after 1 Feb (by 16 Feb 2027)** | E1 (29 Dec 2026) |
+| **AISS** | **None. Do not attach any:** the official page says recommendation letters "should not be included" and may count against you | – | – | – | E1 (29 Dec 2026) |
 | **EDISS** (optional) | **2 academic letters** | Project supervisor + A− lecturer | Uploaded by you **or** e-mailed by the referee to ediss@abo.fi | 12 Jan 2027 | E1 |
-| **China CSC (DUT)** | **2 letters from professors or associate professors** | DTU academics with that rank | Signed originals scanned; check DUT's portal | 15 Feb 2027 | E2 |
+| **China CSC (DUT)** | **2 letters from professors or associate professors** at your graduating university | DTU academics with that rank | Signed originals scanned; check DUT's portal | 15 Feb 2027 | E1 (29 Dec 2026) |
 | **Italy IYT** | None listed in the 2026/27 call documents | – | – | Next call about Apr–May 2027 | E2 |
 
 **Files in this folder:**

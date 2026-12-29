@@ -7,7 +7,7 @@ subtitle: "To: Human Resources, SantimPay Financial Solution S.C., Addis Ababa"
 [Your department / current job title]
 [Your e-mail] · [Your phone]
 
-Date: [dd Month 2026]
+Date: [dd Month yyyy]
 
 To: The Human Resources Manager
 SantimPay Financial Solution S.C.
@@ -33,9 +33,9 @@ I would be grateful if Human Resources could issue an **official letter in Engli
 
 For convenience, a suggested wording is attached (**Annex: draft certificate**). Please change anything that does not match the company's records. **The letter must reflect only what is in the official records.**
 
-**Later step.** In January 2027 I will also ask the company to complete, sign and stamp the Swedish Institute's own form, "Proof of Work and Leadership Experience 2027/2028", which is published on 13 November 2026. It asks for the same information as above.
+**Swedish Institute form.** I also attach the Swedish Institute's own form, "Proof of Work and Leadership Experience 2027/2028" (published by the Swedish Institute in November 2026). It asks for the same information as above. I would be grateful if the company could complete, sign and stamp it as well.
 
-**Timing.** My earliest application deadline is 15 December 2026. I would therefore be very grateful to receive **two signed originals and a scanned PDF copy by [25 November 2026]**.
+**Timing.** My earliest application deadline is 15 January 2027. I would therefore be very grateful to receive **two signed originals and a scanned PDF copy by [8 January 2027]**.
 
 Thank you very much for your support.
 

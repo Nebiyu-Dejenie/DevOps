@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dtk-devops-toolkit"
+version = "1.0.0"
+description = "100 small command-line tools for daily DevOps and cloud work"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["PyYAML>=6"]
+
+[project.scripts]
+dtk = "dtk.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dtk*"]

@@ -25,6 +25,7 @@ A study library for mobile money maintenance, enterprise infrastructure, DevOps 
 | Payments are wrong or missing | [Mobile money troubleshooting](17_Mobile_Money_Fintech/23_Mobile_Money_Production_Troubleshooting.md) |
 | My morning checks | [Daily handbook](10_Daily_Operations_Handbook/10_Daily_DevOps_Operations_Handbook.md) and [forms](10_Daily_Operations_Handbook/29_Daily_Checklist_and_Reports.md) |
 | An error message, a port, a term | [Quick reference](14_Glossary_Quick_Reference/14_Glossary_and_Quick_Reference.md) |
+| A quick job in the terminal: JSON, cron, a subnet, a certificate, a manifest | [dtk, 100 DevOps tools](../devops-toolkit/README.md) |
 | A task that I never did, or 200 alarms | [Cloud core operations](20_Telecom_Cloud_Core/58_Cloud_Core_Operations_and_Communication.md) |
 | A capture of SIP, SS7, Diameter, 5G | [Signaling](20_Telecom_Cloud_Core/53_Signaling_Protocols_and_Call_Flows.md) and [telecom labs](20_Telecom_Cloud_Core/labs/README.md) |
 | A trainer who asks and corrects | `/mentor` in Claude Code ([rules](../.claude/skills/mentor/SKILL.md)) |

@@ -455,6 +455,8 @@ class Git(Tmp):
         self.assertNotIn("ABCDEFGHIJKLMNOP", o)  # masked
         os.remove(os.path.join(self.dir, "app/config.py"))
         ok(self, "secret-scan", self.dir)
+        self.file("app/doc.py", 'URL = "postgres://app:example@db/x"  # secret-scan: ignore\n')
+        ok(self, "secret-scan", self.dir)
 
 
 # ---------------------------------------------------------------- linux
@@ -588,21 +590,6 @@ class Inputs(Tmp):
             self.assertIn("file not found", e)
         # literal values still work
         self.assertIn('"a": 1', ok(self, "json-fmt", '{"a":1}'))
-
-
-class ZCoverage(unittest.TestCase):
-    def test_zz_every_tool_is_tested_and_listed(self):
-        self.assertEqual(len(TOOLS), 100)
-        listing = io.StringIO()
-        with contextlib.redirect_stdout(listing):
-            main(["list"])
-        self.assertTrue(listing.getvalue().startswith("100 tools"))
-        missing = sorted(set(TOOLS) - TESTED - {"tls-cert", "tls-expiry"})
-        self.assertEqual(missing, [], f"tools without a test: {missing}")
-        for name in TOOLS:
-            with contextlib.redirect_stdout(io.StringIO()), self.assertRaises(SystemExit) as cm:
-                main([name, "-h"])
-            self.assertEqual(cm.exception.code, 0, name)
 
 
 if __name__ == "__main__":

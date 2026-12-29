@@ -17,6 +17,11 @@ CATEGORIES = [
     ("git", "Git and CI"),
     ("linux", "Linux and servers"),
     ("cloud", "Cloud, Terraform and reliability"),
+    ("obs", "Monitoring and logs"),
+    ("sec", "Security"),
+    ("iac", "Terraform, Ansible and Helm"),
+    ("db", "Databases"),
+    ("cicd", "CI/CD and release"),
 ]
 
 

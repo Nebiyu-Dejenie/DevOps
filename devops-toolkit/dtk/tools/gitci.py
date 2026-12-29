@@ -296,7 +296,8 @@ SECRET_PATTERNS = [
 SKIP_DIRS = {".git", "node_modules", ".venv", "venv", "__pycache__", ".terraform", "dist", "build", ".tox"}
 
 
-@tool("secret-scan", "git", "Scan files for leaked keys, tokens and passwords (exit 1 if any found)",
+@tool("secret-scan", "git", "Scan files for leaked keys, tokens and passwords (exit 1 if any found; "
+      "a line with 'secret-scan: ignore' is skipped)",
       arg("paths", nargs="*", default=["."]), arg("--max-size", type=int, default=1024 * 1024),
       example="dtk secret-scan . && git push")
 def secret_scan(a):
@@ -320,6 +321,8 @@ def secret_scan(a):
                 files += 1
                 text = raw.decode("utf-8", "replace")
                 for n, line in enumerate(text.splitlines(), 1):
+                    if "secret-scan: ignore" in line or "gitleaks:allow" in line:
+                        continue
                     for label, rx in pats:
                         m = rx.search(line)
                         if m:

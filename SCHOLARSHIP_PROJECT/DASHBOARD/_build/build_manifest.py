@@ -46,7 +46,7 @@ P = {
  "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Stipendium_Hungaricum_Package": ("Hungary package: 2027/28 call open, deadline 15 Jan 2027", "Draft ready; call open"),
  "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Research_MSc_Canada/Supervisor_Contact_System": ("Manitoba/Calgary supervisor drafts", "Manitoba closed (1 Dec passed); Calgary only with a supervisor"),
  "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Research_MSc_Canada/Supervisor_Contact_Tracker": ("Supervisor contact log", "Ready to use"),
- "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/Interview_Bank": ("6 core stories + hard questions + practice plan", "Template: needs your stories"),
+ "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/Interview_Bank": ("6 core stories + hard questions + practice plan + mock-interview kit (scorecard, 3 drills)", "Template: needs your stories; kit ready to use"),
  "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/English_Test_Plan": ("One-test plan; necessity check; study plan", "Complete"),
  "APPLICATION_EXECUTION_CENTER/14_SUBMISSION_CHECKLIST": ("Final checks before each submission", "Complete"),
  "APPLICATION_EXECUTION_CENTER/14_SUBMISSION_GUIDES": ("Portal-by-portal steps with copy-paste answers", "Complete (E1/E2)"),

@@ -48,7 +48,7 @@ Every deliverable (Phases 1–9): where it is, what it is for, and its status.
 | Stipendium_Hungaricum_Package | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS | Hungary package: 2027/28 call open, deadline 15 Jan 2027 | – | md docx | Draft ready; call open | Yes | No | No |
 | Supervisor_Contact_System | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Research_MSc_Canada | Manitoba/Calgary supervisor drafts | – | md docx | Manitoba closed (1 Dec passed); Calgary only with a supervisor | Yes | No | No |
 | Supervisor_Contact_Tracker | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Research_MSc_Canada | Supervisor contact log | – | xlsx | Ready to use | Yes | No | No |
-| Interview_Bank | APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION | 6 core stories + hard questions + practice plan | – | md docx pdf | Template: needs your stories | Yes | No | No |
+| Interview_Bank | APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION | 6 core stories + hard questions + practice plan + mock-interview kit (scorecard, 3 drills) | – | md docx pdf | Template: needs your stories; kit ready to use | Yes | No | No |
 | English_Test_Plan | APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION | One-test plan; necessity check; study plan | – | md docx | Complete | Yes | No | No |
 | 14_SUBMISSION_CHECKLIST | APPLICATION_EXECUTION_CENTER | Final checks before each submission | – | md docx pdf | Complete | Yes | No | No |
 | 14_SUBMISSION_GUIDES | APPLICATION_EXECUTION_CENTER | Portal-by-portal steps with copy-paste answers | – | md docx | Complete (E1/E2) | Yes | No | No |

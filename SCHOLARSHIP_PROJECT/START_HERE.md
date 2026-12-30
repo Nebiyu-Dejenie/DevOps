@@ -10,6 +10,7 @@
 
 - Repository `Nebiyu-Dejenie/DevOps` is **public**.
 - The synchronisation branch is `claude/amazing-pasteur-3yuhhm-clean`.
+- The repository's default branch `claude/amazing-pasteur-3yuhhm` gets this work only when you merge a pull request from the synchronisation branch (you merged #1 on 30 Dec 2026).
 - Every update goes through `_sync/sync.sh`: sensitive-data scan, commit, ancestry check, push, verification against the remote.
 - Personal documents go in `PRIVATE/` (never committed).
 

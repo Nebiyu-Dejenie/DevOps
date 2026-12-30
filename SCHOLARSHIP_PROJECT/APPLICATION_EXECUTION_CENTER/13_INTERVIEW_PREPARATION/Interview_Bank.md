@@ -36,6 +36,10 @@ Write each story from real events only. Every interview below draws on these six
   - 10-minute presentation + 5 minutes of questions.
   - Do not read from the screen.
 - **SMACCs:** `10_SMACCs/SMACCs_SUBMISSION_PACK`, section 8 (interviews 7–18 April 2027).
+- **Stipendium Hungaricum (Óbuda University, MSc Artificial Intelligence Engineering):** an entrance exam or interview between mid-March and late May 2027 (E1, call text); Óbuda's own format is not checked yet. Prepare:
+  - 2 minutes on why AI engineering after DevOps work (your motivation letter, paragraph 2)
+  - one basic machine-learning question you can explain on a whiteboard (training vs test data, overfitting, evaluation metrics)
+  - one course from the programme you most want and why
 - **DUT / CSC:** possible call with a supervisor. Prepare:
   - 2 minutes on the study plan
   - 2 minutes on your work
@@ -54,3 +58,46 @@ Write each story from real events only. Every interview below draws on these six
 | After submitting CMU-Africa | Technical-test drills (CMU pack, section 7) |
 | January | AISS 10-minute presentation: 3 recorded rehearsals |
 | March–April | SMACCs and AISS mock interviews if you are shortlisted |
+| March–May | Stipendium Hungaricum entrance interview practice (section 5, script C) |
+
+# 5. Mock-interview kit (use it alone or with a friend)
+
+Send me a recording or a written transcript of any take and I will give written feedback against the scorecard below.
+
+## Scorecard (score each take, 0–2 per line, 10 is the best)
+
+| Line | 0 | 1 | 2 |
+|---|---|---|---|
+| Answer first | Starts with background | Answer in the second half | One-sentence answer in the first 15 seconds |
+| Real example | None | Vague ("I often…") | One real event with what *you* did |
+| Result | None | Feeling only | A real result, a number only if HR or a record confirms it |
+| Link to the programme | None | Generic | Names the programme or a course |
+| Time and delivery | Over time or under half | Within time, reads from notes | Within time, eye contact with the camera |
+
+## Script A: CMU-Africa video-essay drill (about 20 minutes)
+
+1. Ask someone to pick one question from the list in the CMU pack, section 5, without telling you which.
+2. Start a 30-second timer to think, then record up to 180 seconds. Aim for 90–150.
+3. Score the take. Repeat with a new question until you have five takes.
+4. Extra questions to draw from:
+   - What is a technical decision you would change if you could?
+   - How do you keep learning while working full time?
+   - What problem in Ethiopia would you like to solve in ten years?
+   - Tell us about a time you disagreed with your manager.
+   - How do you explain a technical problem to a non-technical person?
+
+## Script B: AISS 10-minute presentation (about 25 minutes)
+
+1. Present your portfolio slides for 10 minutes with a timer. Do not read from the screen.
+2. A friend asks 5 minutes of questions from section 2 of this bank.
+3. Score the presentation and each answer. Record three rehearsals in January.
+
+## Script C: entrance or supervisor interview (Stipendium Hungaricum, DUT, Canadian research MSc) (about 15 minutes)
+
+1. "Introduce yourself in two minutes."
+2. "Why this programme and this university?"
+3. "Your GPA is 2.62. How will you manage the master's courses?" (use the honest outline in section 2)
+4. "Explain one project or system you worked on." (story S1 or S2)
+5. Programme question: Óbuda, a basic machine-learning question; DUT, two minutes on the study plan; Canada, the paper you read.
+6. "Do you have questions for us?" Ask two prepared questions.
+

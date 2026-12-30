@@ -590,7 +590,7 @@ ACTS = [("YOU", "Decide your 2027 list; book one IELTS Academic (ETB 32,800) for
         ("CLAUDE", "Compare SI's 2027/28 templates and PDF list with the package (dates done; the PDF could not be opened here)", date(2027, 1, 5), "APPLICATION_EXECUTION_CENTER/08_SWEDEN_SI/", "Blocked"),
         ("CLAUDE", "Fill CVs and essays from the HR letters within 48 h of receipt", date(2027, 1, 7), "APPLICATION_EXECUTION_CENTER/06_FINAL_CV/", "Blocked"),
         ("CLAUDE", "Adapt CMU-Africa essays to the real questions (2 review rounds)", date(2027, 1, 10), "APPLICATION_EXECUTION_CENTER/07_CMU_AFRICA/", "Blocked"),
-        ("CLAUDE", "Mock interviews + video-essay feedback", date(2027, 1, 12), "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/", "Not started")]
+        ("CLAUDE", "Mock interviews + video-essay feedback (kit ready in Interview_Bank section 5; feedback once you send takes)", date(2027, 1, 12), "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/", "In progress")]
 for i, (own, act, due, where, st) in enumerate(ACTS):
     r = 5 + i
     for c_, v in enumerate([i + 1, own, act, due, f"=D{r}-TODAY()", st, where], 1):

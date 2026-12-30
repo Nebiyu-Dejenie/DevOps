@@ -183,3 +183,10 @@ Times are UTC, taken from commit times where available.
 - **Your instruction:** write the motivation letter for Óbuda University, MSc Artificial Intelligence Engineering (Stipendium Hungaricum portal: 1,500–4,000 characters; goals; why the university and programme; qualifications, experience and qualities; conclusion).
 - **Work done:** `APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/SH_Obuda_AI_Engineering_Motivation_Letter` (.txt to paste, .md, .docx): 3,255 characters with spaces, built only from facts in this project and the official programme page (read 30 Dec 2026). Hungary package updated with your programme choice.
 - **Still yours:** check the programme's entry requirements in the portal; confirm the duties in the letter match the HR letters; paste and submit.
+
+## Phase 9.3 (30 Dec 2026): continue the open items
+
+- **Your instruction:** continue the project's open items and push everything.
+- **Checked:** every branch of the repository. Your merge of pull request #1 brought Phases 9 to 9.2 into the default branch; the other Claude branch holds no newer scholarship work. Nothing was left uncommitted.
+- **Finished:** mock-interview kit (Interview Bank section 5: scorecard, CMU video-essay drill, AISS presentation drill, entrance and supervisor interview script, Stipendium Hungaricum questions); Phase 5 audit gained a "Status on 30 Dec 2026" column; Command Center action "Mock interviews" moved to In progress; GitHub notes in START_HERE and PROJECT_STATUS describe the merge.
+- **Still yours:** the items in `APPLICATION_EXECUTION_CENTER/00_FACTS_I_NEED_FROM_YOU` and the deadlines in `PROJECT_STATUS.md`.

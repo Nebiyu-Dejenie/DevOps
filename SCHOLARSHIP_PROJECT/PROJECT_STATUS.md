@@ -56,7 +56,8 @@
 
 - **Repository:** github.com/Nebiyu-Dejenie/DevOps (**public**, verified 8 Nov 2026; still public on 29 Dec 2026).
 - **Sync branch:** `claude/amazing-pasteur-3yuhhm-clean`.
-- The original branch is never pushed, because it contains the private commit a5c7983.
+- The original local branch is never pushed, because it contains the private commit a5c7983.
+- **30 Dec 2026:** you merged pull request #1 (the sync branch) into the repository's default branch `claude/amazing-pasteur-3yuhhm`. Work pushed after that merge sits on the sync branch only, so the default branch is behind it until you merge again.
 - **Every push is recorded** in `PROJECT_CHANGELOG.md` (local SHA = remote SHA).
 
 ## Privacy

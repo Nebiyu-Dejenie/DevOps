@@ -133,3 +133,7 @@
 - Manitoba closed (1 Dec passed); EDISS status open; old internal milestones removed; referee dates; verified-on dates
 - Broken path fixed; SI motivation length label; manifest heading
 - Audit: figures consistent, essay limits met, Word/PDF copies match sources, spreadsheets 0 errors |
+| 2026-12-30 06:48 UTC | f044ee1 | f044ee1 | PUSHED + VERIFIED (9 files) | Stipendium Hungaricum: Óbuda University MSc AI Engineering motivation letter (3,255 characters)
+
+- SH_Obuda_AI_Engineering_Motivation_Letter .txt (paste-ready), .md, .docx
+- Hungary package: programme choice recorded; manifest; conversation log |

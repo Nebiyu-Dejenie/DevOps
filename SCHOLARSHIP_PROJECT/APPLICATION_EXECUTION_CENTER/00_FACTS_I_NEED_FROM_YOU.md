@@ -35,7 +35,7 @@ subtitle: "30 Dec 2026. Every draft is written. What is left in them is about 20
 
 | # | Choice | Used in |
 |---|---|---|
-| 15 | Which applications you will make (CMU-Africa, Sweden SI, SMACCs, AISS, China DUT, EDISS) | Decides whether you need IELTS or only Duolingo |
+| 15 | Which applications you will make (CMU-Africa, Sweden SI, Stipendium Hungaricum, SMACCs, AISS, China DUT, EDISS) | Decides whether you need IELTS or only Duolingo |
 | 16 | Your 4 Swedish programmes, in order, after checking SI's 2027/28 list | universityadmissions.se; SI motivation |
 | 17 | SMACCs mobility path name, exactly as on the form | SMACCs letter |
 | 18 | Your referees: names, titles, e-mails, and whether each has agreed | CMU-Africa portal; SMACCs link; SI templates; DUT |

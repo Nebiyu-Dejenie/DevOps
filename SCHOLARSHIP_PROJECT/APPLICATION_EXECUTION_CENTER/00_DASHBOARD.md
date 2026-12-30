@@ -12,6 +12,7 @@ subtitle: "Status 29 Dec 2026 (Phase 9). Nothing has been submitted, sent, signe
 - **China DUT:** agency number **10141** confirmed; the study plan needs a DUT supervisor's signature (E1).
 - **DAAD EPOS:** DAAD's 2027/28 list has **no IT course**: parked.
 - **Italy IYT:** 2027/28 call not yet published (E1).
+- **Stipendium Hungaricum (checked 30 Dec):** the 2027/28 call is **open**, deadline **15 Jan 2027, 14:00 CET**; Ethiopia is listed. Ask the Ministry of Education for its local deadline (e-mail 1).
 
 # Ready for submission
 
@@ -38,6 +39,7 @@ subtitle: "Status 29 Dec 2026 (Phase 9). Nothing has been submitted, sent, signe
 | **SMACCs** (Erasmus Mundus) | B | **1 Feb 2027** (target 25 Jan); letters by 16 Feb | 2 referees (at least 1 academic); HR facts in the CV; certified copies; English-medium letter or test; one-page letter | `10_SMACCs/SMACCs_SUBMISSION_PACK` |
 | **Artificial Intelligence for Sustainable Societies (SITeS-JM)** (Erasmus Mundus) | B | **2 Feb 2027** (open now; submit by 15 Jan for feedback) | English test; demo repositories; video; self-funding figures | `09_AISS/AISS_SUBMISSION_PACK` |
 | **China CSC via DUT** (Type B) | B | **15 Feb 2027** | DUT reply (English-taught CS programme); a DUT supervisor to sign the study plan; 2 professor letters; medical form and police record | `11_CHINA/China_DUT_SUBMISSION_PACK` |
+| **Stipendium Hungaricum** (Hungary) | B | **15 Jan 2027, 14:00 CET** (Ministry may set earlier) | Ministry nomination; 2 programmes chosen; English proof; letter of at least 1 page | `12_OTHER_SCHOLARSHIPS/Stipendium_Hungaricum_Package` |
 | **Italy IYT** | Conditional | Call about Apr–May 2027 (not published on 29 Dec) | **Age rule (born on/after 1 Jan 2000): check privately**; 2027/28 call | `12_OTHER_SCHOLARSHIPS/Italy_IYT_SUBMISSION_PACK` |
 | Germany / USA / Canada / UK | – | Next cycle:<br>- Chevening about Aug–Oct 2027<br>- ASU Mastercard Foundation (MS IT) about Sep 2027<br>- EPOS: no IT course on DAAD's 2027/28 list; parked | No open fully funded 2027 option whose rules you clearly meet. UBC and McGill (Mastercard Foundation) are closed and offer no CS route | `12_OTHER_SCHOLARSHIPS/Germany_USA_Canada_UK_Assessment` |
 
@@ -110,7 +112,7 @@ subtitle: "Status 29 Dec 2026 (Phase 9). Nothing has been submitted, sent, signe
 | 2 Jan 2027 | Book the IELTS (your target) | – |
 | 8 Jan 2027 | Take the IELTS; CMU-Africa portal questions and recommenders ready (your target) | – |
 | 12 Jan 2027 | EDISS Erasmus Mundus round closes, 15:00 Helsinki (optional) | E1 |
-| **15 Jan 2027** | **CMU-Africa final deadline** (test score required); **Swedish university applications**; AISS feedback cut-off | E1 |
+| **15 Jan 2027** | **CMU-Africa final deadline** (test score required); **Swedish university applications**; **Stipendium Hungaricum (14:00 CET)**; AISS feedback cut-off | E1 |
 | **1 Feb 2027** | **SMACCs**; Sweden SEK 900 fee + documents | E1 |
 | **2 Feb 2027** | **AISS (SITeS-JM)** | E1 |
 | 8 Feb 2027 | SI portal opens | E1 |

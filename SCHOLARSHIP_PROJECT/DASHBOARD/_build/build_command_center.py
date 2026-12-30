@@ -60,20 +60,20 @@ opp(id="S01", pri="A", cyc="2027", country="Rwanda (Kigali), Africa", host="Carn
 opp(id="S31", pri="A", cyc="2027", country="Finland / Spain / Italy / Sweden", host="Abo Akademi (coord.) + partners", prog="EDISS - Data-intensive Intelligent Software Systems (Erasmus Mundus)",
     sch="Erasmus Mundus + EDISS scholarships", fund="FULLY FUNDED", cover="EM scholarship if selected; later tuition-waiver round 25 Feb - 11 Mar 2027",
     gpa_rule="Academic merit = 70 of 100 points from grades; IT experience does not compensate", gpa="Eligible", eng_req="IELTS 6.5, no band < 6.0 (online not accepted); TOEFL 93 / new 4.5",
-    eng="Not started", work="Not required", opens=date(2026, 11, 16), deadline=date(2027, 1, 12), tz="15:00 Helsinki time", status="OPENING SOON",
+    eng="Not started", work="Not required", opens=date(2026, 11, 16), deadline=date(2027, 1, 12), tz="15:00 Helsinki time", status="OPEN NOW",
     url="https://www.master-ediss.eu/upcoming-application-rounds-ediss-intake-7/", ev="E1", disc="Yes",
     my="Ask 2 lecturers (ACADEMIC letters only); book IELTS (in-centre)", cl="Motivation video script + grading statement ready", risk="High",
     note="Label C (low probability): EDISS-area grade average 2.72. Apply in round 1 only if IELTS and letters are ready anyway", scores=(4, 9, 9, 7, 5, 7))
 opp(id="S09", pri="A", cyc="2027", country="Hungary", host="ELTE / Univ. of Szeged", prog="MSc Computer Science", sch="Stipendium Hungaricum",
     fund="NEARLY FULLY FUNDED", cover="Tuition-free; HUF 43,700/month; dorm or HUF 40,000/month; insurance", gpa_rule="ELTE: entrance exam; Szeged: 100-pt score (>= 50)",
-    gpa="Potentially eligible", eng_req="B2 (ELTE: any certificate; Szeged: IELTS 5.5 / TOEFL 72)", eng="Not started", work="Not required", opens=None, deadline=None,
-    tz="2026/27 was 15 Jan, 14:00 CET", status="OPENING SOON", url="https://stipendiumhungaricum.hu/", ev="E1 (2026/27 terms; 2027/28 call pending)", disc="Yes",
-    my="Ask MoE about nomination steps", cl="Watch for the 2027/28 call; adapt motivation letter", risk="Low", note="Stipend officially a partial contribution", scores=(8, 6, 8, 5, 8, 7))
+    gpa="Potentially eligible", eng_req="B2 (ELTE: any certificate; Szeged: IELTS 5.5 / TOEFL 72)", eng="Not started", work="Not required", opens=date(2026, 12, 15), deadline=date(2027, 1, 15),
+    tz="14:00 CET (Ethiopian Sending Partner may set an earlier date)", status="OPEN NOW", url="https://apply.stipendiumhungaricum.hu/", ev="E1 (2027/28 call PDF + portal news, read 30 Dec 2026)", disc="Yes",
+    my="Ask MoE about the local deadline; choose 2 programmes; motivation letter >= 1 page", cl="Package ready; adapt the letter to the 2 programmes", risk="Low", note="Stipend officially a partial contribution", scores=(8, 6, 8, 5, 8, 7))
 opp(id="S10", pri="B", cyc="2027", country="Canada", host="University of Manitoba", prog="MSc Computer Science (thesis)", sch="Department funding (min CAD 20,000/yr x 2)",
     fund="PARTIALLY FUNDED", cover="CAD 20,000/yr minimum; gap vs proof of funds + tuition", gpa_rule="3.0 (B) over the last two years", gpa="Eligibility requires university confirmation",
-    eng_req="IELTS 6.5", eng="Not started", work="Supervisor support letter BEFORE applying", opens=None, deadline=date(2026, 12, 1), tz="International deadline",
-    status="OPEN NOW", url="https://umanitoba.ca/graduate-studies/admissions/programs-of-study/computer-science-msc", ev="E1", disc="Yes",
-    my="Go/no-go by 12 Nov; email 3-5 professors if go", cl="Outreach kit ready", risk="High", note="Your last-two-years GPA 2.98 (E0 calc) vs 3.0", scores=(5, 6, 8, 6, 4, 4))
+    eng_req="IELTS 6.5", eng="Not started", work="Supervisor support letter BEFORE applying", opens=None, deadline=date(2026, 12, 1), tz="International deadline (passed)",
+    status="CLOSED", url="https://umanitoba.ca/graduate-studies/admissions/programs-of-study/computer-science-msc", ev="E1", disc="Yes",
+    my="Deadline 1 Dec 2026 passed without a supervisor; future cycle only", cl="Outreach kit ready", risk="High", note="Your last-two-years GPA 2.98 (E0 calc) vs 3.0", scores=(5, 6, 8, 6, 4, 4))
 opp(id="S32", pri="B", cyc="2027", country="Canada", host="University of Calgary", prog="MSc Computer Science (thesis)", sch="Departmental awards / assistantships",
     fund="PARTIALLY FUNDED", cover="Funding mostly awarded Feb-Mar; guarantee not confirmed on the page read", gpa_rule="'Competitiveness of academic record including GPA'",
     gpa="Eligibility requires university confirmation", eng_req="Per FGS rules (check)", eng="Not started", work="List >= 1 willing supervisor", opens=date(2026, 11, 1),
@@ -202,6 +202,9 @@ c("S60", "China", "Huazhong Univ. of Science and Technology", "MSc Computer Scie
 
 for _o in O:
     if _o["id"] in ("S17", "S62", "S22"): _o["ver"] = date(2026, 11, 8)
+for _o in O:  # Phase 9 re-verification (official pages read 29-30 Dec 2026)
+    if _o["id"] in ("S01", "S02", "S30", "S31", "S38", "S39", "S43", "S22"): _o["ver"] = date(2026, 12, 29)
+    if _o["id"] == "S09": _o["ver"] = date(2026, 12, 30)
 N = len(O)
 wb = Workbook()
 
@@ -423,28 +426,22 @@ pri_cf(el, f"C{E0}:C{EL}"); el.freeze_panes = "C6"
 # ============================ Application Deadlines ============================
 dls = wb.create_sheet("Application Deadlines", 2)
 title(dls, "Deadline & Milestone Calendar", "Days remaining recalculates daily. Official deadlines carry an evidence code; 'Internal' = your target date.")
-MIL = [("ALL", "Send HR, registrar and referee requests (kit ready)", date(2026, 11, 12), "Internal", "Internal"),
-       ("S10", "Manitoba go / no-go decision", date(2026, 11, 12), "Internal", "Internal"),
-       ("S02", "SI templates + eligible programme list published", date(2026, 11, 13), "CET", "E1"),
+MIL = [("S02", "SI templates + eligible programme list published", date(2026, 11, 13), "CET", "E1"),
        ("S31", "EDISS scholarship round opens (08:00 Helsinki)", date(2026, 11, 16), "Helsinki", "E1"),
-       ("ALL", "Book IELTS Academic (in-centre, ETB 32,800)", date(2026, 11, 20), "Internal", "Internal"),
-       ("S10", "Supervisor confirmation needed for Manitoba", date(2026, 11, 25), "Internal", "Internal"),
        ("S10", "University of Manitoba MSc CS deadline (international)", date(2026, 12, 1), "Central", "E1"),
-       ("S01", "CMU-Africa: referees entered in portal", date(2026, 12, 1), "Internal", "Internal"),
        ("S30", "AISS (SITeS-JM) application window opens", date(2026, 12, 2), "Tallinn", "E1"),
-       ("S01", "CMU-Africa target submission", date(2026, 12, 12), "Internal", "Internal"),
        ("S01", "CMU-Africa EARLY deadline (passed; DET fee cover ended)", date(2026, 12, 15), "Not stated", "E1"),
        ("ALL", "Decide your list and book one IELTS Academic (your approval)", date(2027, 1, 2), "Internal", "Internal"),
        ("ALL", "Take the IELTS (results usually within 2 days)", date(2027, 1, 8), "Internal", "Internal"),
        ("S01", "CMU-Africa target submission (with test score)", date(2027, 1, 13), "Internal", "Internal"),
        ("S30", "AISS: submit by today for feedback (programme advice)", date(2027, 1, 15), "Tallinn", "E1"),
        ("S39", "SMACCs referee letters due (15 days after the deadline)", date(2027, 2, 16), "Check site", "E1"),
-       ("S31", "EDISS target submission", date(2027, 1, 9), "Internal", "Internal"),
+       ("S31", "EDISS target submission (only if IELTS and letters are ready)", date(2027, 1, 11), "Internal", "Internal"),
        ("S31", "EDISS deadline (15:00 Helsinki)", date(2027, 1, 12), "15:00 Helsinki", "E1"),
        ("S02", "universityadmissions.se deadline (rank 4 programmes)", date(2027, 1, 15), "CET", "E1"),
        ("S01", "CMU-Africa FINAL deadline (valid DET/IELTS/TOEFL required)", date(2027, 1, 15), "Not stated", "E1"),
        ("S32", "University of Calgary early-review deadline", date(2027, 1, 15), "Mountain", "E1"),
-       ("S09", "Stipendium Hungaricum (expected, based on 2026 pattern)", date(2027, 1, 15), "14:00 CET (2026)", "E3"),
+       ("S09", "Stipendium Hungaricum 2027/28 deadline (call open)", date(2027, 1, 15), "14:00 CET", "E1"),
        ("S30", "AISS (SITeS-JM) target submission", date(2027, 1, 30), "Internal", "Internal"),
        ("S02", "UA Sweden: fee SEK 900 + documents (transcript from DTU) deadline", date(2027, 2, 1), "CET", "E1"),
        ("S30", "AISS (SITeS-JM) deadline", date(2027, 2, 2), "Tallinn", "E1"),
@@ -516,9 +513,9 @@ rdoc.freeze_panes = "C5"
 rt = wb.create_sheet("Recommendation Tracking")
 title(rt, "Recommendation Tracking", "Referees write and sign their own letters. [Brackets] = replace with real names.")
 header(rt, 4, ["Referee", "Type", "Relationship (verified)", "For", "Request sent", "Agreed?", "Status", "Deadline", "Notes"], [34, 12, 34, 18, 12, 10, 14, 12, 40])
-REFS = [["[Final-project supervisor, DTU]", "Academic", "Final Project I & II (A-, A-)", "S31, S01, S02", "No", "No", "Not requested", date(2026, 12, 1), "EDISS academic letter #1"],
-        ["[Lecturer: Compiler Design / Adv. Programming / Complexity]", "Academic", "A- course", "S31, S01", "No", "No", "Not requested", date(2026, 12, 1), "EDISS academic letter #2"],
-        ["[SantimPay line manager]", "Professional", "Direct supervisor", "S02, S01", "No", "No", "Not requested", date(2026, 12, 1), "SI work-based reference (template)"],
+REFS = [["[Final-project supervisor, DTU]", "Academic", "Final Project I & II (A-, A-)", "S31, S01, S02", "No", "No", "Not requested", date(2027, 1, 8), "SMACCs academic letter (upload by 16 Feb); CMU-Africa name; EDISS if applying"],
+        ["[Lecturer: Compiler Design / Adv. Programming / Complexity]", "Academic", "A- course", "S31, S01", "No", "No", "Not requested", date(2027, 1, 8), "CMU-Africa name; EDISS if applying; DUT needs 2 (associate) professors"],
+        ["[SantimPay line manager]", "Professional", "Direct supervisor", "S02, S01", "No", "No", "Not requested", date(2027, 1, 8), "SI work-based reference (template); CMU-Africa name; SMACCs second letter"],
         ["[Second professional referee]", "Professional", "Kifiya supervisor or senior colleague", "S02", "No", "No", "Not requested", date(2027, 2, 15), "SI template"]]
 for i, row in enumerate(REFS):
     for c_, v in enumerate(row, 1):
@@ -587,6 +584,7 @@ ACTS = [("YOU", "Decide your 2027 list; book one IELTS Academic (ETB 32,800) for
         ("YOU", "Open SI's 2027/28 PDF list; choose 4 Swedish programmes; apply on universityadmissions.se", date(2027, 1, 15), "APPLICATION_EXECUTION_CENTER/08_SWEDEN_SI/", "Not started"),
         ("YOU", "Submit CMU-Africa with the test score", date(2027, 1, 13), "APPLICATION_EXECUTION_CENTER/07_CMU_AFRICA/", "Not started"),
         ("YOU", "Approve and send e-mails 1-5 (MoE, DUT, HUST, SMACCs, CMU-Africa)", date(2027, 1, 5), "APPLICATION_EXECUTION_CENTER/05_READY_TO_SEND_EMAILS.docx", "Not started"),
+        ("YOU", "Stipendium Hungaricum: ask the Ministry for its local deadline; choose 2 programmes; apply by 15 Jan 14:00 CET", date(2027, 1, 10), "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/", "Not started"),
         ("YOU", "Build the 2 public demo repositories (no employer code)", date(2027, 1, 12), "APPLICATION_EXECUTION_CENTER/09_AISS/", "Not started"),
         ("CLAUDE", "Re-read official pages; update packs, deadlines and register (Phase 9, 29 Dec)", date(2026, 12, 29), "APPLICATION_EXECUTION_CENTER/00_VERIFICATION_REGISTER.xlsx", "Done"),
         ("CLAUDE", "Compare SI's 2027/28 templates and PDF list with the package (dates done; the PDF could not be opened here)", date(2027, 1, 5), "APPLICATION_EXECUTION_CENTER/08_SWEDEN_SI/", "Blocked"),

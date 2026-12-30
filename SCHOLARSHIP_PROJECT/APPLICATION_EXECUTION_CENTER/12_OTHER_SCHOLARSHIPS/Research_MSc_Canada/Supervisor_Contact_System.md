@@ -3,6 +3,8 @@ title: "Supervisor and University Contact System v1"
 subtitle: "Verified candidates, customised e-mail drafts, follow-up rules. 8 November 2026"
 ---
 
+**Status on 30 Dec 2026:** the **Manitoba deadline (1 Dec 2026) has passed** and no supervisor was secured, so Manitoba is closed for 2027. **Calgary** remains possible only if a professor has already agreed to supervise you (early review 15 Jan, final 1 Mar 2027, E1 on 7 Nov). The Manitoba drafts below are kept for a future cycle.
+
 **Rules:**
 
 - **Nothing is sent without your approval.** You send every e-mail yourself, from your own address.
@@ -16,7 +18,7 @@ subtitle: "Verified candidates, customised e-mail drafts, follow-up rules. 8 Nov
 
 | Programme | Supervisor needed? | Official rule | Deadline |
 |---|---|---|---|
-| **University of Manitoba MSc CS (thesis)** | **Yes, before applying** | "Must have secured supervisor support before applying; supervisor support letter will be requested within the application" (E1) | **1 Dec 2026**. Go/no-go by 12 Nov |
+| **University of Manitoba MSc CS (thesis)** | **Yes, before applying** | "Must have secured supervisor support before applying; supervisor support letter will be requested within the application" (E1) | **1 Dec 2026: passed** |
 | **University of Calgary MSc CS (thesis)** | **List at least one** | "We only consider students for which at least one of our professors has indicated that they will supervise the student." Contacting them is not required (E1) | Early review **15 Jan 2027**; final 1 Mar 2027; fee CAD 145 |
 | CSC universities (China) | Helpful, not always required | Pre-admission letter from the university is required (E2) | University deadlines Feb 2027 |
 | University of Saskatchewan (optional) | Not required to apply (E2) | – | Check |
@@ -68,7 +70,7 @@ Profiles are on profiles.ucalgary.ca. Take the e-mail address from the profile p
 
 ## 2c. Chinese universities (CSC Type B)
 
-Write to the **international admissions office first** (draft 2a in `China_CSC/11_CHINA/China_DUT_SUBMISSION_PACK`). Write to a professor only after you find one whose recent work matches the study plan (draft 2b).
+Write to the **international admissions office first** (draft 2a in `11_CHINA/China_DUT_SUBMISSION_PACK`). Write to a professor only after you find one whose recent work matches the study plan (draft 2b).
 
 # 3. E-mail drafts (customise; send only after approval)
 

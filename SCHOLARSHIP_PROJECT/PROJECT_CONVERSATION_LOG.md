@@ -164,3 +164,16 @@ Times are UTC, taken from commit times where available.
   - Master profile dates updated and CVs regenerated (CMU-Africa, Europe academic, SI blocks).
   - Second try at SI's eligible-programme PDF: still blocked. Luleå's own pages confirm entry requirements and the 15 Jan deadline, but not SI eligibility.
 - **Not done, and why:** every remaining blank is a fact only you, HR or DTU can give, or a step that is yours (booking, signing, sending, submitting).
+
+## Session 8, continued: 30 Dec 2026 (Phase 9.2, full audit)
+
+- **Your instruction:** check everything in depth and make it all correct.
+- **Checks run:** every active file for old dates and day counts; GPA and grade figures across essays, CVs, letters and records (all consistent: 2.62, final year 3.20, last two years 2.98); essay lengths (CMU-Africa essays all under 300 words; AISS video script about 180 words, under 1:30; SMACCs one-page letter about 430 words); every file path named inside the documents; Word and PDF copies against their Markdown sources (git history plus a text comparison); doubled words, unbalanced bold marks; spreadsheets recalculated (0 formula errors).
+- **Found and fixed:**
+  - **Stipendium Hungaricum 2027/28 is open** (news 15 Dec 2026; call PDF read 30 Dec): deadline **15 Jan 2027, 14:00 CET**, Ethiopia listed, 2 programmes, letter of at least 1 page. Package, deadlines, Command Center, register, status, dashboard and e-mail 1 updated.
+  - Old November plans replaced in the English test plan (nine-day plan to a test by 8 Jan), EDISS timeline, interview practice plan, portfolio build date and AISS steps.
+  - Manitoba (deadline 1 Dec 2026, passed) still showed "open" in the Command Center: now closed; supervisor file marked.
+  - EDISS showed "opening soon" though open since 16 Nov: fixed. Old November internal milestones and 1 Dec referee dates removed or re-dated; "verified on" dates updated for re-checked programmes.
+  - One broken file path in the supervisor file; the SI motivation length label (400 words, not 520); manifest heading.
+- **No mismatch found** between Word/PDF copies and their sources, apart from the files edited today (rebuilt).
+- **Still needs you:** see `APPLICATION_EXECUTION_CENTER/00_FACTS_I_NEED_FROM_YOU` and PROJECT_STATUS "Your next 5 actions".

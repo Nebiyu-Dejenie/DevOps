@@ -1,6 +1,6 @@
-# Deliverables Manifest (8 Nov 2026, after Phase 6)
+# Deliverables Manifest (updated 30 Dec 2026, Phase 9)
 
-Every Phase 1–5 deliverable: where it is, what it is for, and its status.
+Every deliverable (Phases 1–9): where it is, what it is for, and its status.
 
 - **Reviewed by you** stays "No" until you confirm that you have read the document.
 - **Final** stays "No" until the facts are complete and you approve it.
@@ -44,8 +44,8 @@ Every Phase 1–5 deliverable: where it is, what it is for, and its status.
 | China_Study_Plan_and_Emails | 14_ARCHIVE/phase6_superseded | DUT study plan, e-mails, step-by-step | – | md docx | Draft ready for your review | Yes | No | No |
 | Backups_and_Financial_Gap | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS | Backups and real funding gaps | – | md docx | Complete | Yes | No | No |
 | EDISS_Application_Package | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS | EDISS (optional, label C) | – | md docx | Draft | Yes | No | No |
-| Stipendium_Hungaricum_Package | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS | Hungary package | – | md docx | Draft: call pending | Yes | No | No |
-| Supervisor_Contact_System | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Research_MSc_Canada | Manitoba/Calgary supervisor drafts | – | md docx | Ready (approve before sending) | Yes | No | No |
+| Stipendium_Hungaricum_Package | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS | Hungary package: 2027/28 call open, deadline 15 Jan 2027 | – | md docx | Draft ready; call open | Yes | No | No |
+| Supervisor_Contact_System | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Research_MSc_Canada | Manitoba/Calgary supervisor drafts | – | md docx | Manitoba closed (1 Dec passed); Calgary only with a supervisor | Yes | No | No |
 | Supervisor_Contact_Tracker | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Research_MSc_Canada | Supervisor contact log | – | xlsx | Ready to use | Yes | No | No |
 | Interview_Bank | APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION | 6 core stories + hard questions + practice plan | – | md docx pdf | Template: needs your stories | Yes | No | No |
 | English_Test_Plan | APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION | One-test plan; necessity check; study plan | – | md docx | Complete | Yes | No | No |

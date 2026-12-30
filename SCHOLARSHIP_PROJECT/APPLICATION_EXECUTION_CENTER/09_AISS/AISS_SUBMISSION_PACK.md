@@ -43,7 +43,7 @@ subtitle: "Erasmus Mundus Joint Master (EU catalogue: SITeS-JM, Sustainable Info
 - **Application procedure:** https://aissprogram.eu/application-procedure/ (the application itself is filed in Tallinn University's DreamApply; follow the "Apply" link on that page from 2 Dec)
 - **Scholarships:** https://aissprogram.eu/scholarships/
 
-# 2. Eligibility and scholarship rules (E1, re-read 8 Nov 2026)
+# 2. Eligibility and scholarship rules (E1, read 8 Nov and re-read 29 Dec 2026)
 
 - **Admission:**
   - a recognised bachelor's degree plus an academic, professional or project background that supports the study path
@@ -145,7 +145,7 @@ The portfolio document is `09_AISS/AISS_Portfolio_Summaries` (5 executed project
 
 # 6. Submission guide
 
-1. From **2 Dec**, open the Application procedure page → DreamApply (Tallinn University) and create the account.
+1. Open https://estonia.dreamapply.com/ (the "Apply here" button on aissprogram.eu; open since 2 Dec) and create the account.
 2. Choose AISS; **tick the Erasmus Mundus scholarship**.
 3. Upload every document in section 4; submit the video link.
 4. **Submit by 30 Jan** (deadline 2 Feb). AISS reviewers may give feedback on early applications.

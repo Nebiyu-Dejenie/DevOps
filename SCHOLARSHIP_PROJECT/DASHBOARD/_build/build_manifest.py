@@ -42,8 +42,8 @@ P = {
  "14_ARCHIVE/phase6_superseded/China_Study_Plan_and_Emails": ("DUT study plan, e-mails, step-by-step", "Draft ready for your review"),
  "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Backups_and_Financial_Gap": ("Backups and real funding gaps", "Complete"),
  "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/EDISS_Application_Package": ("EDISS (optional, label C)", "Draft"),
- "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Stipendium_Hungaricum_Package": ("Hungary package", "Draft: call pending"),
- "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Research_MSc_Canada/Supervisor_Contact_System": ("Manitoba/Calgary supervisor drafts", "Ready (approve before sending)"),
+ "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Stipendium_Hungaricum_Package": ("Hungary package: 2027/28 call open, deadline 15 Jan 2027", "Draft ready; call open"),
+ "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Research_MSc_Canada/Supervisor_Contact_System": ("Manitoba/Calgary supervisor drafts", "Manitoba closed (1 Dec passed); Calgary only with a supervisor"),
  "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/Research_MSc_Canada/Supervisor_Contact_Tracker": ("Supervisor contact log", "Ready to use"),
  "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/Interview_Bank": ("6 core stories + hard questions + practice plan", "Template: needs your stories"),
  "APPLICATION_EXECUTION_CENTER/13_INTERVIEW_PREPARATION/English_Test_Plan": ("One-test plan; necessity check; study plan", "Complete"),
@@ -93,8 +93,8 @@ extra = [("Official evidence (46 snapshots + 3 data files)", "03_SCHOLARSHIP_RES
          ("Archive of superseded versions", "14_ARCHIVE", "Older versions (kept, never deleted; NOT in the download)", "–", "mixed", "Historical", "–", "–", "–")]
 rows += extra
 H = ["File", "Location", "Purpose", "Version", "Formats", "Completion status", "Editable", "Reviewed by you", "Final"]
-md = ["# Deliverables Manifest (8 Nov 2026, after Phase 6)", "",
-      "Every Phase 1–5 deliverable: where it is, what it is for, and its status.",
+md = ["# Deliverables Manifest (updated 30 Dec 2026, Phase 9)", "",
+      "Every deliverable (Phases 1–9): where it is, what it is for, and its status.",
       "",
       "- **Reviewed by you** stays \"No\" until you confirm that you have read the document.",
       "- **Final** stays \"No\" until the facts are complete and you approve it.",

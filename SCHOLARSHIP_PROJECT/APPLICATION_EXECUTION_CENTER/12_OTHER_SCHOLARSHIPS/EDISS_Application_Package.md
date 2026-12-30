@@ -36,7 +36,7 @@ subtitle: "Supersedes v1. 7 November 2026"
 # 2. Documents checklist (E1)
 
 - [ ] Online application on **Studyinfo.fi** (you cannot save drafts, so prepare everything first)
-- [ ] EDISS CV template (download from master-ediss.eu on 16 Nov)
+- [ ] EDISS CV template (download from master-ediss.eu; the round has been open since 16 Nov)
 - [ ] Certified copy of the degree certificate + colour scan
 - [ ] Transcript + **grading statement** (section 7)
 - [ ] **IELTS Academic in a test centre: 6.5, no band below 6.0** (IELTS Online is **not** accepted). Test Report Form number in the form
@@ -110,16 +110,16 @@ The general recommender pack is `10_RECOMMENDATIONS/Recommender_Briefing_Pack_v1
 
 - **Test:** IELTS Academic **in a test centre** (British Council, Addis Ababa University, 6 Kilo; ETB 32,800, E1).
 - **Target:** 7.0 overall, no band below 6.5 (EDISS needs 6.5 with no band below 6.0).
-- **Timing:** book by **20 Nov** for a test in early to mid December. The Test Report Form number must be in the form by **12 Jan**.
+- **Timing (updated 30 Dec 2026):** the Test Report Form number must be in the form by **12 Jan, 15:00 Helsinki**. With a test on or before 8 Jan and results in about 2 days, it is just possible, but with no room for a retake.
 - **TOEFL:** not needed (also accepted, but it costs more and covers fewer of your programmes).
 
 # 9. Timeline
 
+**Updated 30 Dec 2026.** The original plan assumed November steps that have not happened. EDISS is optional (label C), so apply only if all of this is true by 10 Jan: IELTS result in hand, two academic letters ready, HR letter for the experience points.
+
 | Date | Task |
 |---|---|
-| by 12 Nov | Lecturer requests sent; Registrar request submitted |
-| 16 Nov | Round opens: read the Studyinfo form; download the CV template |
-| by 20 Nov | IELTS booked |
-| by 20 Dec | CV, video and grading statement final (after HR letters) |
-| 5 Jan | Referee letters received |
-| **by 9 Jan 2027** | **Submit** (deadline 12 Jan, 15:00 Helsinki) |
+| by 2 Jan | IELTS booked; ask the two lecturers at once (they must send letters by 12 Jan) |
+| by 8 Jan | IELTS taken; CV on the EDISS template; 2-minute video recorded |
+| by 10 Jan | Results and letters in hand: decide go or no-go |
+| **by 11 Jan 2027** | **Submit** (deadline 12 Jan, 15:00 Helsinki) |

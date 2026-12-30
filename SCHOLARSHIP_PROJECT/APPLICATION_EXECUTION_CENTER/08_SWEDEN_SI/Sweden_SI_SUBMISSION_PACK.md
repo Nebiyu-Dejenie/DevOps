@@ -28,7 +28,7 @@ subtitle: "University application by 15 Jan 2027 · SI scholarship 8–24 Feb 20
 
 **Evidence:**
 
-- SI and University Admissions facts are **verified on the official sites (E1)**, re-read on 8 Nov 2026.
+- SI and University Admissions facts are **verified on the official sites (E1)**, read on 8 Nov 2026; SI's dates re-confirmed by SI's notice of 22 Dec 2026.
 - University programme requirements are **search-indexed (E2)**: confirm them on each university page.
 
 # 1. Official links (E1)
@@ -78,7 +78,7 @@ From `SI_Programme_Shortlist.xlsx` (application codes and tuition E1; entry requ
 
 # 4. Written responses (complete drafts; rewrite in your own words)
 
-## 4a. SI motivation (portal text, about 520 words)
+## 4a. SI motivation (portal text, about 400 words before the facts are filled; check the portal limit)
 
 > **My work and why it matters.** Ethiopia is moving quickly from cash to digital payments. For merchants, schools and families, a reliable payment service is part of economic participation, and every failure pushes people back to cash. Since [month year] I have worked at SantimPay Financial Solution S.C. in Addis Ababa, a fintech company that provides POS, QR, school-payment and payment-gateway services with Ethiopian banks. As [title(s) from the HR letter], I [two or three verified responsibilities]. Before that / in parallel I worked at Kifiya Financial Technology PLC as [title], where I [verified duty].
 >

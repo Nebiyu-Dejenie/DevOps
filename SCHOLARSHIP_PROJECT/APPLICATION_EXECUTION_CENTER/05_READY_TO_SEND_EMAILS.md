@@ -24,7 +24,7 @@ subtitle: "Send nothing until you have read and approved each one. Replace every
 > I am an Ethiopian graduate (BSc Computer Science, Debre Tabor University, 2022) preparing master's scholarship applications for the 2027/28 academic year. Could you kindly advise:
 >
 > 1. when the Ministry will announce the **2027/28 Chinese Government Scholarship (Type A, Bilateral Program)**, the required documents, and the **agency number** to select in the CSC online system;
-> 2. whether nominations for **Stipendium Hungaricum 2027/28** will be announced, and the expected dates;
+> 2. the **local deadline and documents for Stipendium Hungaricum 2027/28** (the international deadline is 15 January 2027), and how the Ministry's nomination works;
 > 3. whether the Ministry nominates Ethiopian candidates for the **Thailand International Postgraduate Programme (TIPP)** and the **Mauritius–Africa Scholarship Scheme (MASS) 2027**; and
 > 4. whether my documents must be authenticated by the Ministry before submission abroad.
 >

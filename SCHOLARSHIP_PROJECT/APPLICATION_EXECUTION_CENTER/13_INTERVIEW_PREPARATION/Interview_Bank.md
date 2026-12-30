@@ -49,8 +49,8 @@ Write each story from real events only. Every interview below draws on these six
 
 | When | Session |
 |---|---|
-| Week of 16 Nov | Write S1–S6 (I review them) |
-| By 5 Dec | CMU video-essay practice: 5 recorded takes, 60–90 s each |
-| By 10 Dec | Technical-test drills (CMU pack, section 7) |
+| By 8 Jan | Write S1–S6 (I review them) |
+| By 12 Jan | CMU video-essay practice: 5 recorded takes, 60–90 s each |
+| After submitting CMU-Africa | Technical-test drills (CMU pack, section 7) |
 | January | AISS 10-minute presentation: 3 recorded rehearsals |
 | March–April | SMACCs and AISS mock interviews if you are shortlisted |

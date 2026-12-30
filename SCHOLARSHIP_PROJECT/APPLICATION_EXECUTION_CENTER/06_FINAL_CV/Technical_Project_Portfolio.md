@@ -149,5 +149,5 @@ subtitle: "Nebyu Dejenie Tilahun. Real projects only. 7 November 2026"
 1. Find the final-year project title and report (P1).
 2. HR letters (P2, P7), then fill in the "Your responsibilities" rows exactly as the letters state.
 3. Write one incident story and one automation story (P2) using the STAR template.
-4. Build P5 and P6 by **30 Nov** (about 5 evenings in total).
+4. Build P5 and P6 by **12 Jan 2027** (about 5 evenings in total), in time for AISS (advised by 15 Jan).
 5. Confirm P3, P4 and P8 roles, and ask the employer's permission before naming any client.

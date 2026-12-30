@@ -1,6 +1,18 @@
-# Hungary: Stipendium Hungaricum, Application Package v1
+# Hungary: Stipendium Hungaricum, Application Package v1 (status updated 30 Dec 2026)
 
-**Status (E1, 7 Nov 2026):** "Application is closed for the 2026/27 academic year". The **2027/28 call is not yet published**. Last cycle ran 14 Nov 2025 – **15 Jan 2026, 14:00 CET**. Expect a similar window (an assumption, not confirmed).
+**Status (E1, 30 Dec 2026): the 2027/28 call is OPEN.** The application system opened by 15 Dec 2026 (news item dated 15 Dec). **Deadline: 15 January 2027, 2 p.m. CET** (Tempus Public Foundation). The Ethiopian Sending Partner may set an **earlier** deadline, so ask the Ministry of Education now (e-mail 1).
+
+**What the 2027/28 call says (E1, call PDF):**
+
+- Ethiopia ("Federal Democratic Republic of Ethiopia") is listed for full-time programmes. You must be nominated by the Sending Partner (nomination lists by 28 Feb 2027).
+- **At most two programmes**, ranked; they cannot be changed after the deadline.
+- Motivation letter of **at least one page**, in the programme's language. Scan of your language proof at the host institution's minimum level.
+- Medical certificate only if you win, dated no earlier than 1 Nov 2026, brought to Hungary.
+- Entrance exams mid-March to late May 2027 (at least 56 of 100 points); results from late June; accept by 1 Aug; arrive by 30 Sep 2027.
+- Master's benefits: tuition exempt; HUF 43,700/month (about €120); free dormitory if available or HUF 40,000/month; medical insurance.
+- Application portal: https://apply.stipendiumhungaricum.hu/
+
+**Programme pages (section 2) were read on 7 Nov 2026 for 2026/27.** Re-open each programme page in the portal before you choose, because entry rules can change.
 
 ## 1. Verified facts
 
@@ -29,7 +41,7 @@
 - [ ] Recommendation letters: optional at Szeged (2 from academics).
 - [ ] Course syllabuses: Szeged "might" request them. Included in the Department request letter.
 
-## 4. Motivation letter draft (1 page; adapt per university after the call opens)
+## 4. Motivation letter draft (at least 1 page; adapt per university now that the call is open)
 
 > Dear Admissions Committee,
 >
@@ -48,5 +60,5 @@
 
 ## 5. Ethiopian nomination: actions
 
-1. Ask the Ministry of Education scholarship office whether Ethiopia participates in 2027/28 and what **local documents and deadline** apply. They may be earlier than the international deadline.
+1. **Now:** ask the Ministry of Education scholarship office about the **local documents and deadline** for 2027/28 (e-mail 1). They may be earlier than 15 Jan 2027.
 2. Keep paper copies of your degree, transcript and passport ready for any authentication the ministry requires.

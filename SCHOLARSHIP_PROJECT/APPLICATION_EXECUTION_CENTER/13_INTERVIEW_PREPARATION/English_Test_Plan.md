@@ -9,7 +9,7 @@ subtitle: "One test, lowest cost, earliest deadline first. Updated 29 Dec 2026 (
 
 | Choice | Covers | Facts checked 29 Dec | When it fits |
 |---|---|---|---|
-| **IELTS Academic, computer-delivered, British Council AAU (6 Kilo)** | CMU-Africa, AISS, EDISS, SMACCs, DUT | **ETB 32,800**, computer only (E1, ielts.org). Results usually within 2 days (E1, 8 Nov) | **Recommended** if you will apply to AISS or EDISS, or want SMACCs without relying on the English-medium letter |
+| **IELTS Academic, computer-delivered, British Council AAU (6 Kilo)** | CMU-Africa, AISS, EDISS, SMACCs, DUT, Stipendium Hungaricum (B2; Szeged asks 5.5) | **ETB 32,800**, computer only (E1, ielts.org). Results usually within 2 days (E1, 8 Nov) | **Recommended** if you will apply to AISS or EDISS, or want SMACCs without relying on the English-medium letter |
 | Duolingo English Test (online) | CMU-Africa (120), DUT (100 "in principle") | Results "in 2 days" (E1). Price not verified here. **Not accepted by AISS or EDISS**; not on SMACCs' list | Only if your list is CMU-Africa + Sweden + China |
 
 **Timing:** test **by 8 Jan** so that the result arrives before EDISS (12 Jan, optional) and CMU-Africa (15 Jan). Booking costs money, so it is your decision.
@@ -71,26 +71,26 @@ subtitle: "One test, lowest cost, earliest deadline first. Updated 29 Dec 2026 (
 - EDISS needs the **Test Report Form number in the form by 12 Jan 2027**.
 - AISS needs the result by **2 Feb 2027**.
 
-| If… | Book by | Test date | Why |
+| Need | Book by | Test date | Why |
 |---|---|---|---|
-| Manitoba = **go** | **13 Nov** | **by 24 Nov** | Results in about 2 days, before the 1 Dec deadline |
-| Manitoba = **no** (recommended unless a supervisor agrees this week) | **20 Nov** | **1–12 Dec** | Leaves time for one retake before EDISS's 12 Jan deadline |
+| CMU-Africa (15 Jan), and EDISS (12 Jan) if you apply | **2 Jan** | **by 8 Jan** | Results in about 2 days; leaves 4–5 days before 15 Jan |
+| AISS and SMACCs only | 2 Jan is still best | by 20 Jan | AISS closes 2 Feb; SMACCs 1 Feb |
 
 **Retake buffer:**
 
 - If one band is below 6.5, ask the centre whether **IELTS One Skill Retake** is available for computer-delivered tests in Addis (it exists on ielts.org; local availability not confirmed).
-- Otherwise retake the full test by **5 Jan**.
+- A retake before 15 Jan is unlikely to fit; a retake by about 25 Jan still serves AISS and SMACCs.
 
-# 4. Four-week study plan (9 Nov – test week)
+# 4. Nine-day study plan (30 Dec – test on or before 8 Jan)
 
-Daily: about 90 minutes on weekdays, 3 hours on Saturday and Sunday. The question bank is in `English_Test_and_Interview_Plan_v1`.
+Updated 30 Dec 2026: the four-week November plan has run out of time. About 2–3 hours a day. The question bank is in `English_Test_and_Interview_Plan_v1`.
 
-| Week | Focus | Concrete tasks |
+| Days | Focus | Concrete tasks |
 |---|---|---|
-| 1 (9–15 Nov) | Diagnostic + test format | One full official practice test **on a computer**. Record band per skill. Learn the computer interface (highlighting, word count). Book the test |
-| 2 (16–22 Nov) | Writing + Reading | 3 Task 1 reports (charts, processes) and 3 Task 2 essays, timed (20 + 40 min). Rewrite each after feedback. Reading: 2 passages a day, 20 min each; practise True/False/Not Given and headings |
-| 3 (23–29 Nov) | Listening + Speaking | 2 listening sections a day. Speaking: record Parts 1–3 daily on work, education and technology. Remove fillers; extend answers with reasons and examples |
-| 4 (30 Nov – test) | Full mocks | 2 full timed mocks on a computer; review only your weakest skill; sleep and logistics (ID, arrival time) |
+| 30–31 Dec | Diagnostic + format | One full official practice test **on a computer**. Record the band per skill. Learn the interface (highlighting, word count). Book the test |
+| 1–3 Jan | Writing + Reading | 2 Task 1 reports and 2 Task 2 essays, timed (20 + 40 min); rewrite each once. Reading: 2 passages a day, 20 min each |
+| 4–6 Jan | Listening + Speaking | 2 listening sections a day. Speaking: record Parts 1–3 daily on work, education and technology |
+| 7 Jan – test | Full mock + rest | 1 full timed mock on a computer; review only your weakest skill; ID, route and arrival time |
 
 **Keep your passport valid and the name identical** on the booking, test and every application.
 

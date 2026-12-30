@@ -11,6 +11,7 @@ subtitle: "University application by 15 Jan 2027 · SI scholarship 8–24 Feb 20
 - SI's own notice of **22 Dec 2026** confirms the dates: portal **8–24 Feb 2027, closes 14:59 CET**; results 22 Apr; offers 23–25 Apr; accept by 29 Apr (E1). Karlstad University's page says 9–25 Feb: go by SI's notice.
 - Karlstad University lists its SI-eligible programmes (E1, 29 Dec): Computer Science, **Cybersecurity**, Information Systems, plus non-IT programmes. **Intelligent Communication Systems is not on that list**, so it is dropped from the shortlist below.
 - The university deadline is **15 Jan 2027** (17 days from 29 Dec).
+- **30 Dec 2026:** a second try at SI's PDF list failed the same way. Luleå's own pages confirm the entry requirements and the 15 Jan 2027 deadline for **Information Security** (≥ 180 ECTS in information systems, computer science or equivalent; English 6) and **Cyber Security** (≥ 7.5 ECTS programming, 5 ECTS networks, 5 ECTS machine learning/AI; English 6) (E1), but neither page says whether SI funds it. Stockholm's page sends readers to SI's list. **So SI's own PDF remains the only proof: open it before you rank your 4 programmes.**
 
 
 | Question | Answer |

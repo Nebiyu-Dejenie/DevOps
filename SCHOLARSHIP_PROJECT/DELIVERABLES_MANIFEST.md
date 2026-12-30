@@ -30,6 +30,9 @@ Every Phase 1–5 deliverable: where it is, what it is for, and its status.
 | Germany_USA_Canada_UK_Assessment | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS | DE/US/CA/UK: country of study vs funder; Chevening (E1 2,800 h rule), ASU/UBC/McGill Mastercard Foundation status, EPOS | – | md docx pdf | Complete (Phase 8 corrections, 8 Nov 2026) | Yes | No | No |
 | DAAD_EPOS_Upper_Third_Evidence | APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS | EPOS upper-third rule, what DTU can issue, rank-letter paragraph, decision rule | – | md docx pdf | Complete; parked: no IT course on the 2027/28 list | Yes | No | No |
 | INDEX | 03_SCHOLARSHIP_RESEARCH/Official_Evidence_2026-12-29 | Phase 9: 20 official pages re-read 29 Dec 2026 (key wording, no full copies) | – | md | Complete | Yes | No | No |
+| 00_FACTS_I_NEED_FROM_YOU | APPLICATION_EXECUTION_CENTER | The 21 facts that still block the drafts, and where each one goes | – | md docx pdf | Waiting for your answers | Yes | No | No |
+| DUT_Study_Plan_full | APPLICATION_EXECUTION_CENTER/11_CHINA | DUT study plan, full version (about 1,150 words) with signature lines | – | md docx pdf | Draft: needs your facts and a DUT supervisor's signature | Yes | No | No |
+| SMACCs_Motivation_Letter_one_page | APPLICATION_EXECUTION_CENTER/10_SMACCs | SMACCs motivation letter, one page as required | – | md docx pdf | Draft: needs your facts | Yes | No | No |
 | Privacy_Audit_Git_History | DASHBOARD | Full Git history privacy audit (masked findings) + protections | – | md | Complete | Yes | No | No |
 | CMU-Africa_Application_Draft | 14_ARCHIVE/phase6_superseded | Complete CMU-Africa draft: essays, need, leadership, video, test, interview | – | md docx pdf | Draft ready for your review | Yes | No | No |
 | SI_Application_Package | 14_ARCHIVE/phase6_superseded | SI + universityadmissions.se package with the 13 Nov procedure | – | md docx | Draft: templates due 13 Nov | Yes | No | No |

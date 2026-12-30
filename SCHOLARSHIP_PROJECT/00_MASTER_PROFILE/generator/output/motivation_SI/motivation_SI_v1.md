@@ -1,9 +1,9 @@
 ---
-title: "Motivation: [programme chosen after 13 Nov]"
+title: "Motivation: [one of your 4 programmes on SI's 2027/28 list]"
 subtitle: "Generated draft. Rewrite every paragraph in your own words before use."
 ---
 
-**Programme:** [programme chosen after 13 Nov] ([Swedish university])
+**Programme:** [one of your 4 programmes on SI's 2027/28 list] ([Swedish university])
 
 **1. The problem I work on.** At SantimPay Financial Solution S.C. I work on digital payments (POS, QR, school payments, payment gateway, loyalty) with partner banks. [⏳ titles and dates exactly as in the HR letter (DR-06)]. When these services fail, merchants and customers lose money and trust.
 

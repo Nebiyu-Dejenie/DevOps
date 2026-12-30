@@ -82,7 +82,7 @@ certifications:
 languages:
   - {v: "Amharic (native)", ev: E4}
   - {v: "English (bachelor's degree taught in English)", ev: E0}
-english_test: {v: null, ev: Pending, note: "IELTS Academic result (planned December 2026)"}
+english_test: {v: null, ev: Pending, note: "IELTS Academic result (test planned by 8 Jan 2027)"}
 
 leadership:
   - {v: null, ev: Pending, note: "a real leadership example (STAR)"}
@@ -92,8 +92,8 @@ giving_back:
 portfolio:
   - {v: "Final-year project (A−/A−)", ev: E0}
   - {v: "Payment-infrastructure operations at SantimPay", ev: E4}
-  - {v: "Public demo: CI/CD + configuration automation", ev: Pending, note: "build by 30 Nov"}
-  - {v: "Public demo: monitoring and alerting stack", ev: Pending, note: "build by 30 Nov"}
+  - {v: "Public demo: CI/CD + configuration automation", ev: Pending, note: "build by 12 Jan 2027"}
+  - {v: "Public demo: monitoring and alerting stack", ev: Pending, note: "build by 12 Jan 2027"}
 
 research_interests:
   main: {v: "reliable data-intensive systems: using monitoring and log data from distributed services to detect degradation early", ev: E4}
@@ -107,5 +107,5 @@ programmes:
   AISS: {name: "AISS: Artificial Intelligence for Sustainable Societies (Erasmus Mundus)", university: "Tallinn University, Lusófona University, Tampere University", focus: "AI, sustainability and participatory design", interest_key: ai_social}
   EDISS: {name: "EDISS: Engineering of Data-intensive Intelligent Software Systems (Erasmus Mundus)", university: "Åbo Akademi University and partners", focus: "software engineering, data engineering and intelligent systems", interest_key: main}
   CMU: {name: "MS in Information Technology", university: "Carnegie Mellon University Africa", focus: "applied information technology for African markets", interest_key: main}
-  SI: {name: "[programme chosen after 13 Nov]", university: "[Swedish university]", focus: "resilient, secure computer systems", interest_key: main}
+  SI: {name: "[one of your 4 programmes on SI's 2027/28 list]", university: "[Swedish university]", focus: "resilient, secure computer systems", interest_key: main}
   CSC: {name: "[English-taught master's in computer science]", university: "[Chinese university]", focus: "large-scale distributed and reliable systems", interest_key: main}

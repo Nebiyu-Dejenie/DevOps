@@ -53,6 +53,14 @@ subtitle: "Status 29 Dec 2026 (Phase 9). Nothing has been submitted, sent, signe
 
 # Completed (prepared and checked)
 
+**Phase 9.1 (30 Dec 2026):**
+
+- **`00_FACTS_I_NEED_FROM_YOU`:** the 21 facts that still block the drafts, in one list. Send them in any order.
+- **DUT study plan, full version** (about 1,150 words; DUT asks for at least 1,000) with signature lines: `11_CHINA/DUT_Study_Plan_full`.
+- **SMACCs one-page motivation letter:** `10_SMACCs/SMACCs_Motivation_Letter_one_page`.
+- **Registrar, lecturer and manager request letters and the Personal Information form** re-dated for January 2027, with SMACCs and DUT referee rules added.
+- **CVs** regenerated with the new dates. SI's programme PDF still could not be opened (second try).
+
 **Phase 9 (29 Dec 2026):**
 
 - **20 official pages re-read** (`03_SCHOLARSHIP_RESEARCH/Official_Evidence_2026-12-29/INDEX.md`): CMU-Africa, SMACCs and DUT moved from E2 to E1.

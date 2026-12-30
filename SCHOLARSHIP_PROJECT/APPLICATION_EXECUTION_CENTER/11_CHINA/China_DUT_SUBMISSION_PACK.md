@@ -74,7 +74,7 @@ subtitle: "Deadline 15 Feb 2027 (E1, DUT page re-read 29 Dec 2026). University c
 >
 > **7. Language and adaptation.** My bachelor's degree was taught in English [⏳ IELTS result if taken]. I will also study basic Chinese during my first year to take part fully in university life.
 
-**Word count:** about 650 words in the core text. Expand sections 4 and 5 for each university to reach the length it requires (often at least 800 words).
+**Word count:** about 650 words here. **DUT requires at least 1,000 words, signed by DUT supervisors** (E1, 29 Dec 2026). The full version, about 1,150 words with a semester-by-semester plan and signature lines, is `11_CHINA/DUT_Study_Plan_full` (Word copy ready).
 
 ## 3b. E-mails (admissions and optional professor)
 

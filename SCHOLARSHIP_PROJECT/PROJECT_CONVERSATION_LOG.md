@@ -152,3 +152,15 @@ Times are UTC, taken from commit times where available.
   - English test plan, deadlines, verification register (28 verified, 12 search-indexed, 2 unverified), Command Center, e-mails 2/4/5, HR requests (new dates; SI form attached), missing-documents list, dashboard, status and START_HERE updated; Word and PDF copies rebuilt.
 - **Not done, and why:** nothing was booked, sent, signed, paid or submitted. The SI programme PDF and si.se pages could not be opened from this session.
 - **Next actions:** see `PROJECT_STATUS.md` ("Your next 5 actions").
+
+## Session 8, continued: 30 Dec 2026 (Phase 9.1)
+
+- **Your instruction:** finish the whole scholarship project and push.
+- **Work done:**
+  - `00_FACTS_I_NEED_FROM_YOU`: one list of the 21 facts that still block the drafts (HR letters, final-year project, real examples, choices, portal and DUT replies), and where each one goes.
+  - DUT study plan, full version (about 1,150 words; DUT requires at least 1,000, signed by DUT supervisors), with data-ethics and risk sections and signature lines.
+  - SMACCs motivation letter cut to one page, as SMACCs requires.
+  - Registrar, lecturer and manager request letters and the Personal Information form: dates moved to January 2027; SMACCs and DUT referee rules added; IELTS and Italy questions updated.
+  - Master profile dates updated and CVs regenerated (CMU-Africa, Europe academic, SI blocks).
+  - Second try at SI's eligible-programme PDF: still blocked. Luleå's own pages confirm entry requirements and the 15 Jan deadline, but not SI eligibility.
+- **Not done, and why:** every remaining blank is a fact only you, HR or DTU can give, or a step that is yours (booking, signing, sending, submitting).

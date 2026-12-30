@@ -7,7 +7,7 @@ subtitle: "Scholarship deadline 1 Feb 2027 (E1, re-read 29 Dec 2026). Submit by 
 
 **What changed since 8 Nov:** smaccs.eu was read on 29 Dec (Deadlines, Instructions, Admission criteria, Scholarships, Application), so the facts below are now **E1**. Four rules change your preparation:
 
-1. The motivation letter must be **one page** (the draft in section 4 is about 540 words: cut it to one page).
+1. The motivation letter must be **one page**. A one-page version is ready: `SMACCs_Motivation_Letter_one_page`.
 2. All annexes go in **one .zip file of PDF/JPG**, and they must be **certified copies** (by a competent municipal official); anything not in English needs a sworn translation.
 3. The **application form must be signed**. The portal is **https://smaccs-apply.ihu.edu.gr/**.
 4. **Referees upload their letters themselves** through a unique link that you receive after applying. Letters are due **within 15 calendar days after the deadline** (so by 16 Feb 2027 for the 1 Feb deadline); later letters are not processed and you get no receipt.
@@ -15,7 +15,7 @@ subtitle: "Scholarship deadline 1 Feb 2027 (E1, re-read 29 Dec 2026). Submit by 
 | Question | Answer |
 |--|--------|
 | **Can it be submitted today?** | **No.** The references, the HR facts and certified copies are missing |
-| **Drafted: rewrite in your own words** | Motivation letter for the ICT path at International Hellenic University (section 4, cut to one page); path strategy (section 3); interview strategy (section 8); `06_FINAL_CV/CV_Europe_Academic` (needs HR facts; Europass is recommended, not required) |
+| **Drafted: rewrite in your own words** | One-page motivation letter for the ICT path at International Hellenic University (`SMACCs_Motivation_Letter_one_page`; longer draft in section 4); path strategy (section 3); interview strategy (section 8); `06_FINAL_CV/CV_Europe_Academic` (needs HR facts; Europass is recommended, not required) |
 | **Official requirements (E1, 29 Dec 2026)** | **Admission:** bachelor's in engineering or science (computer science is named), at least 180 ECTS; merit score from academic records, motivation letter, work experience, R&D experience and 2 references (at least 1 academic). **English:** prior English-medium study "can usually" be accepted with an official letter from the university; otherwise IELTS 6.5 (≥ 5.5 each), TOEFL iBT 90, TOEIC 850 or a Cambridge pass.<br>**Scholarship:** €1,400/month for up to 24 months + tuition waived; 95 scholarships across the Sep 2024 – Sep 2027 intakes (60 Heading 2, 35 Heading 6); at most 10% per nationality; previous EMJM holders excluded |
 | **You must provide** | 1. HR letters (for the CV and the work-experience score).<br>2. **2 referees, at least 1 academic** (final-project supervisor, plus the SantimPay manager), willing to upload by 16 Feb.<br>3. **DTU letter confirming English as the medium of instruction** (registrar request, item 4f), or a test result.<br>4. **Certified copies** of your degree and transcript; passport identity page.<br>5. Professional-experience certificates (the HR letters).<br>6. Your path choice plus 2 alternatives, and your signature on the form |
 | **Exact portal link** | https://smaccs-apply.ihu.edu.gr/ (from smaccs.eu/practical/application, E1) |
@@ -94,7 +94,7 @@ subtitle: "Scholarship deadline 1 Feb 2027 (E1, re-read 29 Dec 2026). Submit by 
 
 # 4. Written response: motivation letter (complete draft; rewrite in your own words)
 
-**One page only (E1, 29 Dec).** This draft is about 540 words with placeholders. To fit one page at 11 pt, keep about 450 words: turn the three "Why SMACCs" points into two sentences, and keep only the GPA, the final-year trend and three courses in the academic paragraph.
+**One page only (E1, 29 Dec).** This draft is about 540 words with placeholders. **The one-page version is ready: `10_SMACCs/SMACCs_Motivation_Letter_one_page`** (about 430 words). The longer draft below is kept for reference and for other programmes.
 
 > **Subject: Application to the Erasmus Mundus Joint Master in Smart Cities and Communities (SMACCs), September 2027, ICT specialisation**
 >
@@ -133,7 +133,7 @@ subtitle: "Scholarship deadline 1 Feb 2027 (E1, re-read 29 Dec 2026). Submit by 
 | CV | Europass template recommended | `06_FINAL_CV/CV_Europe_Academic` (needs HR facts) |
 | Copies of awarded degrees + academic transcripts | Certified copies | You (certify, then scan) |
 | Copies of professional experience / certificates | The HR letters | Requests in `15_EMPLOYMENT_EVIDENCE` |
-| Motivation letter | **1 page** | Section 4 (cut to one page) |
+| Motivation letter | **1 page** | `SMACCs_Motivation_Letter_one_page` (ready; fill the facts) |
 | **2 reference letters (at least 1 academic)** | Uploaded by the referees through your unique link (a .docx template is offered); due within 15 days after the deadline | Drafts in `16_RECOMMENDATIONS/` |
 | English proof | Official English-medium letter from DTU (usually accepted), **or** a test certificate | Registrar request item 4f |
 | Passport | Copy of the identity page | You |
@@ -144,7 +144,7 @@ subtitle: "Scholarship deadline 1 Feb 2027 (E1, re-read 29 Dec 2026). Submit by 
 2. Two referees agreed (supervisor + SantimPay manager); tell them the upload link arrives after you apply and the deadline is 16 Feb.
 3. Registrar letter confirming English medium of instruction (or a test result).
 4. Certified copies of the degree and transcript.
-5. Cut the motivation letter to one page.
+5. Fill the facts in the one-page letter (`SMACCs_Motivation_Letter_one_page`).
 6. Choose the path names exactly as in the form.
 
 # 7. Submission guide

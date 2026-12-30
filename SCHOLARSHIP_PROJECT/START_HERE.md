@@ -20,6 +20,7 @@
 | You want to… | Open |
 |---|---|
 | See what to do now | `APPLICATION_EXECUTION_CENTER/00_DASHBOARD` (PDF or MD) |
+| Give me the facts that finish every draft | `APPLICATION_EXECUTION_CENTER/00_FACTS_I_NEED_FROM_YOU` (21 facts) |
 | Work on an application | `APPLICATION_EXECUTION_CENTER/07_CMU_AFRICA`, `08_SWEDEN_SI`, `09_AISS`, `10_SMACCs`, `11_CHINA`, `12_OTHER_SCHOLARSHIPS` |
 | Check deadlines | `APPLICATION_EXECUTION_CENTER/03_APPLICATION_DEADLINES.xlsx` |
 | Compare opportunities, readiness and funding gaps | `APPLICATION_EXECUTION_CENTER/02_TOP_SCHOLARSHIPS.xlsx` |

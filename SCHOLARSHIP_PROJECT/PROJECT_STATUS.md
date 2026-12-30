@@ -1,6 +1,6 @@
 # Project Status
 
-**Updated:** 29 Dec 2026 (Phase 9: official pages re-read; packs, deadlines and records brought up to date).
+**Updated:** 30 Dec 2026 (Phase 9.1). Every draft I can write is written. What remains is in `APPLICATION_EXECUTION_CENTER/00_FACTS_I_NEED_FROM_YOU` (21 facts only you, HR or DTU can give) and in your next 5 actions below.
 
 - **Nothing has been submitted, e-mailed, signed or paid.** These files show no HR letter, referee or test result yet. If you already have any of them, send me the facts and I will fill them in.
 - **GPA used everywhere:** 2.62/4.00 (transcript, final).

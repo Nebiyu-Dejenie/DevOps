@@ -47,8 +47,8 @@ Addis Ababa, Ethiopia · [e-mail] · [phone] · [LinkedIn] · [GitHub]
 
 - Final-year project (A−/A−)
 - Payment-infrastructure operations at SantimPay
-- [⏳ build by 30 Nov]
-- [⏳ build by 30 Nov]
+- [⏳ build by 12 Jan 2027]
+- [⏳ build by 12 Jan 2027]
 
 # Skills
 
@@ -69,7 +69,7 @@ Addis Ababa, Ethiopia · [e-mail] · [phone] · [LinkedIn] · [GitHub]
 
 - Amharic (native)
 - English (bachelor's degree taught in English)
-- English test: [⏳ IELTS Academic result (planned December 2026)]
+- English test: [⏳ IELTS Academic result (test planned by 8 Jan 2027)]
 
 # Social activities and training
 
@@ -79,6 +79,6 @@ Addis Ababa, Ethiopia · [e-mail] · [phone] · [LinkedIn] · [GitHub]
 
 **Generator check (delete before submitting):**
 
-- Pending facts (10): education.final_project_title: final-year project title (DR-17); english_test: IELTS Academic result (planned December 2026); experience[0].results[0]: one measurable result you can defend; experience[0].titles_and_dates: titles and dates exactly as in the HR letter (DR-06); experience[1].duties[0]: security tooling you configured yourself; experience[1].titles_and_dates: title, dates and contract type (DR-07); identity.display_name: passport name, kept in private_overlay.yaml; portfolio[2]: build by 30 Nov; portfolio[3]: build by 30 Nov; skills.observability: Prometheus / Grafana / Splunk: which ones
+- Pending facts (10): education.final_project_title: final-year project title (DR-17); english_test: IELTS Academic result (test planned by 8 Jan 2027); experience[0].results[0]: one measurable result you can defend; experience[0].titles_and_dates: titles and dates exactly as in the HR letter (DR-06); experience[1].duties[0]: security tooling you configured yourself; experience[1].titles_and_dates: title, dates and contract type (DR-07); identity.display_name: passport name, kept in private_overlay.yaml; portfolio[2]: build by 12 Jan 2027; portfolio[3]: build by 12 Jan 2027; skills.observability: Prometheus / Grafana / Splunk: which ones
 - Based on your confirmation only (E4), check before use (16): certifications[0]: Microsoft Azure Fundamentals (2021) (verification link); certifications[1]: Certified Kubernetes Administrator, Linux Foundation (2022–2025, expired) (certificate ID); certifications[2]: Fortinet NSE 1–3 (2023, expired 2025); experience[0].duties[0]: Operate Linux-based production infrastructure for payment services (confirm scope); experience[0].duties[1]: Maintain CI/CD pipelines (tool and period); experience[0].duties[2]: Automate server configuration with Ansible; experience[0].duties[3]: Monitor service health and respond to incidents (tools); giving_back[0]: Co-trainer, Dereja (2022): supported trainees on the learning platform and prepared weekly progress reports (dates, numbers, certificate); identity.city: Addis Ababa, Ethiopia; languages[0]: Amharic (native); portfolio[1]: Payment-infrastructure operations at SantimPay; research_interests.ai_social: designing AI-assisted fraud and anomaly detection in digital payments together with the merchants it affects; research_interests.main: reliable data-intensive systems: using monitoring and log data from distributed services to detect degradation early; skills.automation: Ansible, Git, Docker, Kubernetes operations, CI/CD; skills.security: IAM/MFA, WAF/WAAP, PAM/DAM, firewall rules (configured yourself vs supported); skills.systems: Linux administration, Bash, Python scripting (keep only what you can demonstrate)
 - E5 facts are never included.

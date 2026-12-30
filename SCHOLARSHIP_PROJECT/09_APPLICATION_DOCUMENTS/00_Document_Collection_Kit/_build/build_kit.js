@@ -1,5 +1,5 @@
 // Builds the Document Collection Kit (.docx). Run: node build_kit.js  (from this _build folder)
-// All factual statements reflect verified evidence (E0/E1) as of 7 Nov 2026. [Brackets] = applicant must fill.
+// All factual statements reflect verified evidence (E0/E1) as of 7 Nov 2026; dates and programme rules refreshed 30 Dec 2026 (Phase 9). [Brackets] = applicant must fill.
 const fs = require("fs");
 const path = require("path");
 const {
@@ -264,6 +264,7 @@ const registrar = [
     ["Sweden: University Admissions (SI scholarship)", "Send the **official transcript directly**: from an official registrar e-mail to **verifications@uhr.se**, **or** in a sealed envelope to: PostNord Strålfors AB, Att: University Admissions in Sweden, SE-190 81 Rosersberg, Sweden. Envelope must contain only the transcript; no cover sheet. Transcripts must be dated. Supporting-document deadline **1 Feb 2027**.", "E1 universityadmissions.se"],
     ["EDISS (Erasmus Mundus)", "For African degrees, an **official transcript mailed by the university**, stamped and signed, in an envelope sealed with the **university's official stamp across the back flap** (generic \"sealed\" stamps rejected) to: Åbo Akademi University / Kiinteistöpalvelut, EDISS programme office, Dept. of Information Technology – Bldg. Arken, Porthaninkatu 3, FIN-20500 Turku, Finland. Arrival by 30 Jul 2027.", "E1 master-ediss.eu"],
     ["EDISS application form", "You must state your **CGPA, the maximum CGPA and the grading scale** (highest/lowest, pass/fail).", "E1 master-ediss.eu"],
+    ["SMACCs (Erasmus Mundus)", "An **official letter confirming English as the medium of instruction** is usually accepted as English proof.", "E1 smaccs.eu (29 Dec 2026)"],
     ["Korea GKS", "A rank/percentile certificate helps only if you are in the **top 20%**.", "E1 studyinkorea.go.kr"],
     ["Univ. of Manitoba / Calgary", "GPA of the most recent two years is assessed. A certified last-two-years GPA helps.", "E1 umanitoba.ca"],
     ["Hungary (Szeged)", "May request **detailed course syllabuses**.", "E1 stipendiumhungaricum.hu"],
@@ -290,7 +291,7 @@ const registrar = [
     "6. If possible: a certified statement of my GPA for the last two academic years (2020/2021 and 2021/2022).",
     "7. Guidance on whether my documents require authentication by the Ministry of Education or other authority for use abroad, and the procedure.",
     "Later in the process, I may also request that an official transcript be mailed directly to one admitting university in Finland. I will provide the address and form at that time.",
-    "Because the first deadlines fall in December 2026 and January 2027, I would be very grateful if items 2–4 could be completed by [5 December 2026].",
+    "Because my first deadlines fall in January and February 2027, I would be very grateful if items 2–4 could be completed by [8 January 2027].",
     "Thank you for your assistance.",
     "Respectfully,",
     "[Signature]",
@@ -345,7 +346,9 @@ const lecturer = [
   GRID(["Programme", "Requirement", "Deadline guidance"], [
     ["EDISS (Erasmus Mundus)", "**Two academic letters**, signed; university letterhead and stamp preferred. You may upload them, or the referee may e-mail them to ediss@abo.fi within the deadline (follow EDISS's subject-line rule).", "Before 12 Jan 2027 (15:00 Helsinki)"],
     ["Sweden SI", "Two references on the **SI 2027/28 template**, typed, printed, signed and **stamped**; one must be work-based; the second may be academic. The referee must answer SI e-mails until 22 Apr 2027.", "By 15 Feb 2027 (portal closes 24 Feb)"],
-    ["CMU-Africa", "Three referees submit through the online portal (you enter their contact details).", "Enter by 1 Dec 2026 (early deadline 15 Dec)"],
+    ["CMU-Africa", "You enter three referees' names, titles and e-mails; CMU-Africa contacts them later if necessary (no letter at application stage).", "Enter by 13 Jan 2027 (final deadline 15 Jan)"],
+    ["SMACCs (Erasmus Mundus)", "Two letters, **at least one academic**. The referee uploads it through the unique link you send after applying (a .docx template is offered).", "Within 15 days after 1 Feb 2027 (by 16 Feb)"],
+    ["China CSC (DUT)", "Two letters from **professors or associate professors** at your graduating university.", "With the application (deadline 15 Feb 2027)"],
     ["Hungary (Szeged)", "Optionally two letters from recognised academics.", "With the SH application (expected Jan 2027)"],
   ], [2300, 5000, 2338]),
   H1("A. Request e-mail (personalise for each lecturer)"),
@@ -353,8 +356,8 @@ const lecturer = [
     "**Subject:** Request for an academic recommendation – NEBYU DEJENIE TILAHUN (BSc Computer Science, 2022)",
     "Dear [Dr./Mr./Ms. Name],",
     "I hope you are well. I was your student in [course name, academic year] at Debre Tabor University (BSc Computer Science, graduated July 2022). Since graduating I have worked in Ethiopia's fintech sector on [your verified role, e.g. IT infrastructure and operations].",
-    "I am applying for fully funded master's programmes for 2027, including [EDISS (Erasmus Mundus, Finland/Spain/Italy/Sweden), the Swedish Institute Scholarship, and Carnegie Mellon University Africa]. Would you be willing to write an academic recommendation letter for me?",
-    "The letter would need your signature and, if possible, university letterhead and stamp. The first deadline is [1 December 2026 for the online referee form] and the last is [15 February 2027]. I attach a one-page information sheet with my grades in your course, the programmes and deadlines, and how the letter is submitted.",
+    "I am applying for fully funded master's programmes for 2027, including [SMACCs (Erasmus Mundus), the Swedish Institute Scholarship, Carnegie Mellon University Africa and the Chinese Government Scholarship at Dalian University of Technology]. Would you be willing to write an academic recommendation letter for me?",
+    "The letter would need your signature and, if possible, university letterhead and stamp. The first step is [13 January 2027, when I enter your name for Carnegie Mellon University Africa] and the last letter is due by [16 February 2027]. I attach a one-page information sheet with my grades in your course, the programmes and deadlines, and how the letter is submitted.",
     "I would be grateful if the letter reflected only what you personally observed of my work.",
     "Thank you very much for considering this.",
     "With respect,",
@@ -396,16 +399,17 @@ const manager = [
   ]),
   H1("What the scholarship bodies look for (verified)"),
   GRID(["Programme", "Requirement", "Evidence"], [
-    ["Sweden SI", "Two references on the SI 2027/28 template (published 13 Nov 2026), typed, printed, signed and stamped. **One must be work-based.** Leadership means leading colleagues, allocating tasks, influencing strategy or decisions. The referee must reply to SI e-mails until 22 Apr 2027.", "E1 si.se"],
+    ["Sweden SI", "Two references on the SI 2027/28 template (now published on si.se), typed, printed, signed and stamped. **One must be work-based.** Leadership means leading colleagues, allocating tasks, influencing strategy or decisions. The referee must reply to SI e-mails until 22 Apr 2027.", "E1 si.se"],
     ["Sweden SI (separate form)", "Proof of Work and Leadership Experience form: signed and stamped by someone who can confirm your work on behalf of the employer (HR or head of organisation acceptable).", "E1 si.se FAQ"],
-    ["CMU-Africa / Mastercard Foundation", "3 referees via portal; the scholarship values leadership and giving back.", "E2 / E1"],
+    ["CMU-Africa / Mastercard Foundation", "You enter 3 referees' names and e-mails; CMU-Africa contacts them if necessary. The scholarship values leadership and giving back.", "E1 (29 Dec 2026)"],
+    ["SMACCs (Erasmus Mundus)", "Two letters, at least one academic; the second can be from your manager. Uploaded by the referee through a link, by 16 Feb 2027.", "E1 (29 Dec 2026)"],
   ], [2300, 5600, 1738]),
   H1("A. Request e-mail"),
   BOX("EMAIL: copy and paste", [
     "**Subject:** Request for a professional reference – master's scholarship applications",
     "Dear [Name],",
     "I am applying for fully funded master's programmes for 2027, including the Swedish Institute Scholarship for Global Professionals and Carnegie Mellon University Africa. These scholarships require references from supervisors who know my work. Would you be willing to act as one of my professional referees?",
-    "It would involve: (1) completing and signing the Swedish Institute's reference template (with the company stamp) after it is published on 13 November; (2) answering a short online form from Carnegie Mellon University Africa; and (3) possibly replying to a verification e-mail from the Swedish Institute by April 2027.",
+    "It would involve: (1) completing and signing the Swedish Institute's reference template (with the company stamp), which I will bring you; (2) possibly answering a short request from Carnegie Mellon University Africa; and (3) possibly replying to a verification e-mail from the Swedish Institute by April 2027.",
     "I attach a one-page summary of the work you supervised, so you can check the facts. Please include only what you have observed yourself.",
     "Thank you very much for considering this.",
     "Best regards,",
@@ -475,14 +479,15 @@ const personal = [
   H1("6. Certifications"),
   FORM([["CKA certificate ID / verification link", ""], ["Azure Fundamentals transcript link", ""], ["Other (name, issuer, ID)", ""]]),
   H1("7. English tests"),
-  FORM([["Any English test taken before? (which, score, date)", ""], ["Can you sit IELTS Academic in early to mid December 2026? (ETB 32,800 at BC Addis Ababa University)", ""]], 4600),
+  FORM([["Any English test taken before? (which, score, date)", ""], ["Can you sit IELTS Academic by 8 January 2027? (ETB 32,800 at BC Addis Ababa University; needed for CMU-Africa by 15 Jan)", ""]], 4600),
   H1("8. Finances (needed for need-based Mastercard Foundation consideration; answer honestly)"),
   FORM([["Could you or your family pay any part of tuition or living costs? (approximate)", ""], ["Dependants you support (number)", ""], ["Budget available now for tests and fees (ETB)", ""]], 4600),
   H1("9. Preferences"),
   FORM([
     ["Countries you accept (Sweden, Finland/Estonia/Portugal, Rwanda, Hungary, China, Korea, Canada …)", ""],
     ["Do you accept a commitment to return home after study? (Mastercard Foundation, Chevening, Fulbright)", ""],
-    ["Pursue Manitoba (deadline 1 Dec; needs a supervisor) – Yes/No", ""],
+    ["Which will you apply to? CMU-Africa / Sweden SI / SMACCs / AISS / China DUT / EDISS (tick each)", ""],
+    ["Italy IYT only: are you born on or after 1 January 2000? (answer Yes or No only)", ""],
   ], 4600),
   H1("10. Referees"),
   GRID(["Name", "Title / organisation", "E-mail", "Relationship / course", "Agreed?"], [["", "", "", "", ""], ["", "", "", "", ""], ["", "", "", "", ""], ["", "", "", "", ""]],

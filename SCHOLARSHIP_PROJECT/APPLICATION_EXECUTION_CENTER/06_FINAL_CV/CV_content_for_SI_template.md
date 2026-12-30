@@ -1,6 +1,6 @@
 ---
 title: "Content blocks for the SI CV template 2027/2028"
-subtitle: "Paste into SI's official template only (published 13 Nov). Europass or any other format is disqualified. Maximum 3 pages."
+subtitle: "Paste into SI's official 2027/28 template only (now published on si.se). Europass or any other format is disqualified. Maximum 3 pages."
 ---
 
 **Rules:**

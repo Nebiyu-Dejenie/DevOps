@@ -22,6 +22,10 @@
 | Funding (2026/27) | Tuition-free; **HUF 43,700/month** (contribution); free dorm **or** HUF 40,000/month; medical insurance. A Hungarian language course is compulsory in year 1 (the stipend is affected if you skip it) | E1 |
 | Process | DreamApply application → technical check and nomination → institutional admission (exam or interview Mar–May) → results June/July → visa → arrival by 30 Sept | E1 |
 
+## 2a. Your choice (30 Dec 2026): Óbuda University, MSc Artificial Intelligence Engineering
+
+The motivation letter for the portal form (1,500–4,000 characters) is ready: `SH_Obuda_AI_Engineering_Motivation_Letter.txt` (3,255 characters, plain text to paste). The entry requirements for this programme were not checked here: open the course page in the portal before you apply. You may add a second programme (at most two).
+
 ## 2. Recommended programmes (Ethiopian citizens accepted on all, E1)
 
 | Programme | Admission | English | Why |

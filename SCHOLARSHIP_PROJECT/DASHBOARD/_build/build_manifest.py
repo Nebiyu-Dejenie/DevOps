@@ -31,6 +31,7 @@ P = {
  "APPLICATION_EXECUTION_CENTER/00_FACTS_I_NEED_FROM_YOU": ("The 21 facts that still block the drafts, and where each one goes", "Waiting for your answers"),
  "APPLICATION_EXECUTION_CENTER/11_CHINA/DUT_Study_Plan_full": ("DUT study plan, full version (about 1,150 words) with signature lines", "Draft: needs your facts and a DUT supervisor's signature"),
  "APPLICATION_EXECUTION_CENTER/10_SMACCs/SMACCs_Motivation_Letter_one_page": ("SMACCs motivation letter, one page as required", "Draft: needs your facts"),
+ "APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/SH_Obuda_AI_Engineering_Motivation_Letter": ("Óbuda University MSc AI Engineering motivation letter (3,255 characters, paste-ready .txt)", "Draft ready for your review"),
  "DASHBOARD/Privacy_Audit_Git_History": ("Full Git history privacy audit (masked findings) + protections", "Complete"),
  "14_ARCHIVE/phase6_superseded/CMU-Africa_Application_Draft": ("Complete CMU-Africa draft: essays, need, leadership, video, test, interview", "Draft ready for your review"),
  "14_ARCHIVE/phase6_superseded/SI_Application_Package": ("SI + universityadmissions.se package with the 13 Nov procedure", "Draft: templates due 13 Nov"),

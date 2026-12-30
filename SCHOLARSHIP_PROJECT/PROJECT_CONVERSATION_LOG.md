@@ -177,3 +177,9 @@ Times are UTC, taken from commit times where available.
   - One broken file path in the supervisor file; the SI motivation length label (400 words, not 520); manifest heading.
 - **No mismatch found** between Word/PDF copies and their sources, apart from the files edited today (rebuilt).
 - **Still needs you:** see `APPLICATION_EXECUTION_CENTER/00_FACTS_I_NEED_FROM_YOU` and PROJECT_STATUS "Your next 5 actions".
+
+## Session 8, continued: 30 Dec 2026 (Óbuda motivation letter)
+
+- **Your instruction:** write the motivation letter for Óbuda University, MSc Artificial Intelligence Engineering (Stipendium Hungaricum portal: 1,500–4,000 characters; goals; why the university and programme; qualifications, experience and qualities; conclusion).
+- **Work done:** `APPLICATION_EXECUTION_CENTER/12_OTHER_SCHOLARSHIPS/SH_Obuda_AI_Engineering_Motivation_Letter` (.txt to paste, .md, .docx): 3,255 characters with spaces, built only from facts in this project and the official programme page (read 30 Dec 2026). Hungary package updated with your programme choice.
+- **Still yours:** check the programme's entry requirements in the portal; confirm the duties in the letter match the HR letters; paste and submit.

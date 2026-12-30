@@ -126,3 +126,10 @@
 - Master profile dates; CVs regenerated
 - SI eligible-programme PDF: second try still blocked; LTU requirements noted
 - Dashboard, status, START_HERE, conversation log, manifest |
+| 2026-12-30 06:15 UTC | 29bc947 | 29bc947 | PUSHED + VERIFIED (38 files) | Phase 9.2: full audit; Stipendium Hungaricum 2027/28 open (deadline 15 Jan); old November plans and statuses fixed
+
+- Stipendium Hungaricum call open (15 Jan 2027 14:00 CET, Ethiopia listed): package, deadlines, Command Center, register, status, dashboard, e-mail 1
+- English test plan (9-day plan), EDISS timeline, interview practice, portfolio date, AISS steps re-dated
+- Manitoba closed (1 Dec passed); EDISS status open; old internal milestones removed; referee dates; verified-on dates
+- Broken path fixed; SI motivation length label; manifest heading
+- Audit: figures consistent, essay limits met, Word/PDF copies match sources, spreadsheets 0 errors |

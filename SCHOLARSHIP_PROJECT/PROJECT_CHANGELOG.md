@@ -117,3 +117,12 @@
 - Italy IYT 2027/28 call not published; EDISS dates confirmed; DAAD EPOS 2027/28 list has no IT course (parked)
 - English test plan, deadlines, verification register, Command Center, e-mails, HR requests, checklists, dashboard, status, START_HERE, conversation log, manifest
 - md2pdf.sh: LibreOffice fallback when Chromium is unavailable |
+| 2026-12-30 05:20 UTC | 1f807b2 | 1f807b2 | PUSHED + VERIFIED (48 files) | Phase 9.1: every writable draft finished; one list of the facts still needed
+
+- 00_FACTS_I_NEED_FROM_YOU: the 21 facts that block the drafts and where each goes
+- DUT study plan full version (~1,150 words, DUT minimum 1,000) with signature lines
+- SMACCs motivation letter cut to one page
+- Registrar, lecturer, manager requests and Personal Information form re-dated for Jan 2027; SMACCs and DUT referee rules
+- Master profile dates; CVs regenerated
+- SI eligible-programme PDF: second try still blocked; LTU requirements noted
+- Dashboard, status, START_HERE, conversation log, manifest |
